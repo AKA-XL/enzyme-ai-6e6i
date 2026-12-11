@@ -1,0 +1,190 @@
+<title>6E6I Coverage Audit</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Inter:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<style>
+/* Layout: single measured column; a 64-cell coverage strip per assay is the spine of the page. */
+:root{
+  --bg:#f7f8f7; --surface:#ffffff; --fg:#14201c; --muted:#5e6f68; --line:#dce3e0;
+  --done:#2f7d6b; --gap:#c4701c; --void:#e4e8e6; --accent:#2f7d6b;
+  --font-display:"Space Grotesk",system-ui,sans-serif;
+  --font-body:"Inter",system-ui,sans-serif;
+  --font-mono:"IBM Plex Mono",ui-monospace,monospace;
+}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){
+  --bg:#101614; --surface:#18211e; --fg:#e8efec; --muted:#93a59e; --line:#2a3733;
+  --done:#54b89f; --gap:#e0953f; --void:#242f2c; --accent:#54b89f; color-scheme:dark;
+}}
+:root[data-theme="dark"]{
+  --bg:#101614; --surface:#18211e; --fg:#e8efec; --muted:#93a59e; --line:#2a3733;
+  --done:#54b89f; --gap:#e0953f; --void:#242f2c; --accent:#54b89f; color-scheme:dark;
+}
+*{box-sizing:border-box}
+body{background:var(--bg);color:var(--fg);font-family:var(--font-body);line-height:1.6;
+  padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));
+  padding-block:0}
+.wrap{max-width:62rem;margin:0 auto}
+header{padding-block:3rem 2rem;border-bottom:1px solid var(--line)}
+.eyebrow{font-family:var(--font-mono);font-size:.72rem;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);margin:0 0 .9rem}
+h1{font-family:var(--font-display);font-weight:700;font-size:clamp(1.85rem,5vw,2.9rem);line-height:1.1;margin:0 0 .9rem;text-wrap:balance}
+.lede{font-size:1.06rem;color:var(--muted);max-width:46rem;margin:0}
+h2{font-family:var(--font-display);font-weight:700;font-size:1.3rem;margin:2.8rem 0 .4rem;text-wrap:balance}
+h3{font-family:var(--font-display);font-weight:500;font-size:1rem;margin:1.8rem 0 .5rem}
+p{margin:.7rem 0}
+a{color:var(--accent)}
+.verdict{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:1px;background:var(--line);
+  border:1px solid var(--line);border-radius:6px;overflow:hidden;margin:2rem 0 0}
+.verdict div{background:var(--surface);padding:1.05rem 1.1rem}
+.verdict .n{font-family:var(--font-mono);font-size:1.7rem;font-weight:500;line-height:1;display:block;margin-bottom:.4rem;font-variant-numeric:tabular-nums}
+.verdict .k{font-size:.8rem;color:var(--muted);line-height:1.35;display:block}
+.verdict .ok .n{color:var(--done)} .verdict .bad .n{color:var(--gap)}
+
+/* coverage strip */
+.strip-head{display:flex;flex-wrap:wrap;gap:.5rem 1.2rem;align-items:baseline;margin:2rem 0 .8rem}
+.legend{display:flex;gap:1rem;flex-wrap:wrap;font-size:.78rem;color:var(--muted);font-family:var(--font-mono)}
+.legend span{display:flex;align-items:center;gap:.4rem}
+.sw{width:11px;height:11px;border-radius:2px;display:inline-block}
+.matrix{border:1px solid var(--line);border-radius:6px;background:var(--surface);overflow-x:auto}
+.mrow{display:grid;grid-template-columns:minmax(132px,13rem) 1fr minmax(52px,auto);gap:.75rem;align-items:center;
+  padding:.4rem .85rem;border-bottom:1px solid var(--line);min-width:0}
+.mrow:last-child{border-bottom:0}
+.mrow.sect{background:var(--bg);font-family:var(--font-mono);font-size:.7rem;letter-spacing:.12em;
+  text-transform:uppercase;color:var(--muted);padding-block:.5rem;grid-template-columns:1fr}
+.mlabel{font-size:.84rem;min-width:0;overflow-wrap:break-word}
+.cells{display:flex;gap:1.5px;min-width:0}
+.cells i{flex:1 1 0;min-width:2px;height:15px;border-radius:1.5px;background:var(--void)}
+.cells i.y{background:var(--done)} .cells i.n{background:var(--gap)}
+.mcount{font-family:var(--font-mono);font-size:.78rem;text-align:right;font-variant-numeric:tabular-nums;color:var(--muted);white-space:nowrap}
+.mcount.full{color:var(--done)} .mcount.thin{color:var(--gap)}
+.famkey{display:flex;gap:.75rem;flex-wrap:wrap;font-family:var(--font-mono);font-size:.68rem;color:var(--muted);
+  padding:.55rem .85rem;border-top:1px solid var(--line);background:var(--bg)}
+
+table{width:100%;border-collapse:collapse;font-size:.88rem;margin:.9rem 0}
+th,td{text-align:left;padding:.5rem .6rem;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-family:var(--font-mono);font-size:.7rem;letter-spacing:.1em;text-transform:uppercase;color:var(--muted);font-weight:500}
+td.num{font-family:var(--font-mono);font-variant-numeric:tabular-nums;white-space:nowrap}
+.tw{overflow-x:auto}
+.pill{font-family:var(--font-mono);font-size:.7rem;padding:.12rem .42rem;border-radius:3px;white-space:nowrap}
+.pill.ok{background:color-mix(in srgb,var(--done) 16%,transparent);color:var(--done)}
+.pill.no{background:color-mix(in srgb,var(--gap) 18%,transparent);color:var(--gap)}
+code{font-family:var(--font-mono);font-size:.84em;background:var(--void);padding:.1rem .3rem;border-radius:3px}
+.note{border-left:2px solid var(--gap);padding:.15rem 0 .15rem 1rem;margin:1.2rem 0;color:var(--muted);font-size:.93rem}
+ol.pri{list-style:none;counter-reset:p;padding:0;margin:1rem 0}
+ol.pri li{counter-increment:p;display:grid;grid-template-columns:auto 1fr;gap:.9rem;padding:.85rem 0;border-bottom:1px solid var(--line);min-width:0}
+ol.pri li:last-child{border-bottom:0}
+ol.pri li::before{content:counter(p);font-family:var(--font-mono);font-size:.78rem;color:var(--muted);
+  border:1px solid var(--line);border-radius:50%;width:1.6rem;height:1.6rem;display:grid;place-items:center;margin-top:.1rem}
+ol.pri b{font-weight:600;display:block}
+ol.pri .cost{font-family:var(--font-mono);font-size:.72rem;color:var(--muted);display:block;margin-top:.25rem}
+footer{border-top:1px solid var(--line);margin-top:3rem;padding-block:1.5rem 3rem;font-size:.82rem;color:var(--muted)}
+</style>
+<div class="wrap">
+<header>
+  <p class="eyebrow">Handover audit · 10 Dec 2026</p>
+  <h1>Where the 6E6I pipeline actually stands</h1>
+  <p class="lede">Every static assay is finished for all 64 designs. Every gap sits in the molecular-dynamics stage, where 2 of 64 designs have a catalytic measurement — and neither is a design the pipeline itself ranked first.</p>
+  <div class="verdict">
+    <div class="ok"><span class="n">9/9</span><span class="k">static assays complete, 64/64 designs</span></div>
+    <div class="bad"><span class="n">2/64</span><span class="k">designs with an f<sub>NAC</sub> number</span></div>
+    <div class="bad"><span class="n">0/32</span><span class="k">RFdiffusion3 designs with any MD</span></div>
+    <div><span class="n">13, 16</span><span class="k">composite rank of the two simulated designs</span></div>
+  </div>
+</header>
+
+<h2>Coverage by assay</h2>
+<div class="strip-head">
+  <div class="legend">
+    <span><i class="sw" style="background:var(--done)"></i>done</span>
+    <span><i class="sw" style="background:var(--gap)"></i>missing</span>
+    <span><i class="sw" style="background:var(--void)"></i>out of scope</span>
+  </div>
+</div>
+<div class="matrix" id="matrix"></div>
+
+<h2>RFdiffusion2 — 32 designs</h2>
+<p>The nine-stage static pipeline is complete end to end: LigandMPNN sequences, Chai-1 structures, active-site Cα and ligand RMSD, Vina, AD4Zn, DeepTMHMM, Protein-Sol, SAP, composite ranking. Single-replicate CHARMM36m holo MD at 50 ns is also complete for all 32, with <code>analysis_summary.csv</code> carrying RMSD, RMSF, radius of gyration, secondary structure and Zn–His geometry per design.</p>
+<p>The catalytic stage is where it stops. Three replicates, the gem-diol TSA protocol and the GAFF2 keto near-attack-conformation assay exist for <code>T100_d0_s3</code> and (for NAC only) <code>cp_d1_s3</code>. That leaves 30 designs with no f<sub>NAC</sub>.</p>
+<div class="note">The two simulated designs were chosen on AD4Zn rank — 1st and 4th. On the project's own composite score they sit 13th and 16th. The composite top three, <code>T100_d0_s0</code> (0.825), <code>T100_d0_s6</code> (0.810) and <code>cp_d0_s2</code> (0.745), have never been simulated catalytically. Both designs that were measured turned out to have a geometrically strained Zn site, which is exactly the confound a higher-ranked design might not carry.</div>
+
+<h2>RFdiffusion3 — 32 designs</h2>
+<p>Complete static pipeline, zero MD. This is the single largest block of outstanding work, and the cheapest per nanosecond: the RFD3 backbones are 189 aa (T100) and 153 aa (cp) against 242–250 aa for RFD2.</p>
+
+<h2>Controls and validation arms</h2>
+<div class="tw"><table>
+<thead><tr><th>Arm</th><th>Scope</th><th>Status</th><th>What is missing</th></tr></thead>
+<tbody>
+<tr><td>Native 6E6I, restrained keto</td><td class="num">3 × 50 ns</td><td><span class="pill ok">done</span></td><td>f<sub>NAC</sub> 2.8%</td></tr>
+<tr><td>Native, no α-keto restraint</td><td class="num">3 × 50 ns</td><td><span class="pill ok">done</span></td><td>f<sub>NAC</sub> 3.5% — finished 24 Nov</td></tr>
+<tr><td>Native gem-diol (TSA)</td><td class="num">—</td><td><span class="pill no">missing</span></td><td>the TSA arm has no positive control</td></tr>
+<tr><td>Native apo</td><td class="num">—</td><td><span class="pill no">missing</span></td><td>no substrate-free reference anywhere</td></tr>
+<tr><td>LigY mutant series</td><td class="num">4 variants</td><td><span class="pill no">partial</span></td><td>AD4Zn for all 4 — the scorer designs are ranked on is never validated here</td></tr>
+<tr><td>MBL docking vs kinetics</td><td class="num">11 variants</td><td><span class="pill no">partial</span></td><td>Chai-1, RMSD and holo docking for NDM-4, SPM-1, GIM-1, VIM-1, VIM-4</td></tr>
+</tbody>
+</table></div>
+<p>The no-α-keto control answers the question it was built for. f<sub>NAC</sub> went <em>up</em>, 2.8% to 3.5%, and Zn–O2 relaxed from ~3.0 Å to ~4.4 Å, but the system did not collapse onto the <code>cp_d1_s3</code> geometry: O2–C6 stayed near 5.4 Å against 3.2–3.7 Å, and waters-in-cone 1.4–2.2 against 0.1–0.8. The 2.8% benchmark was not manufactured by that restraint. It survives.</p>
+
+<h2>Gaps that are not per-candidate</h2>
+<div class="tw"><table>
+<thead><tr><th>Issue</th><th>Consequence</th></tr></thead>
+<tbody>
+<tr><td><b>No matched-restraint comparison set.</b> Native, <code>T100_d0_s3</code> and <code>cp_d1_s3</code> each ran with a different colvars set — native has an α-keto restraint, <code>cp_d1_s3</code> has none and adds a <code>zn_c6</code> guard.</td><td>No two designs are directly comparable. This undermines every f<sub>NAC</sub> difference claimed so far.</td></tr>
+<tr><td><b>Substrate rotamer rebuild never done.</b> <code>cp_d1_s3</code>'s substrate is frozen in the wrong O=C–C=O torsion, bite 3.55 Å against 2.61 Å native, inherited from the Chai-1 build.</td><td>50 ns of restrained MD cannot cross that barrier, so the design was tested on an inherited torsion rather than on its own Zn site.</td></tr>
+<tr><td><b>His-triplet result never propagated.</b> The <code>h10</code> variant (His10/141/188, residual 2.30) gave 0.7% against 0.4% for His36/141/188 (residual 16.91).</td><td>Triplet choice moves the answer. No other design's triplet was optimised, so every other Zn site may rest on a suboptimal triplet.</td></tr>
+<tr><td><b>Three replicates is underpowered.</b> Native 2.8% against <code>cp_d1_s3</code> 1.3% gives Welch p = 0.48; NAC is carried by a single replicate in both cases.</td><td>The design cannot resolve the differences it is trying to measure. A future campaign needs ≥5 replicates or longer sampling.</td></tr>
+</tbody>
+</table></div>
+
+<h2>If two weeks is all there is</h2>
+<p>Ordered by information gained per GPU-hour.</p>
+<ol class="pri">
+<li><div><b>Zn-site viability survey across all 64 designs</b>Rank every design by best-fit His-triplet residual. Tells you which designs are even buildable as a Zn enzyme, and would have ruled out <code>T100_d0_s2</code> before any compute was spent on it. The survey scripts were scratchpad-only and need rewriting from the method note.<span class="cost">minutes of CPU · no MD · highest value</span></div></li>
+<li><div><b>AD4Zn on the four LigY variants</b>Receptors are already prepared in <code>phase4/vina_results/*_receptor.pdbqt</code>. Closes the only mutant-series validation of the production scorer.<span class="cost">minutes · inputs already staged</span></div></li>
+<li><div><b>Chai-1, RMSD and holo docking for the five missing MBL variants</b>Completes the Spearman validation table. The kinetics half of those five rows is a literature gap, not a compute gap.<span class="cost">hours</span></div></li>
+<li><div><b>NAC MD for the composite top three, on one matched restraint set</b><code>T100_d0_s0</code>, <code>T100_d0_s6</code>, <code>cp_d0_s2</code>. This is the experiment that tests the pipeline's own prediction, and it has never been run.<span class="cost">9 × 50 ns ≈ 3 GPU-days at 40–90 ns/day · only if started immediately</span></li></div>
+<li><div><b><code>cp_d1_s3</code> substrate-rotamer rebuild</b>The outstanding item from the last diagnosis. A build problem before it is a compute problem.<span class="cost">build first, then 3 × 50 ns</span></div></li>
+</ol>
+<p>Items 1–3 are finishable in the remaining time. Item 4 is feasible only if it starts now. Item 5 needs the build fixed first.</p>
+
+<footer>
+  Audited against the contents of <code>~/RFdiffusion2</code> on Queen's CAC (Frontenac), 10 December 2026. Counts are taken from the result tables themselves — <code>results_summary.csv</code>, <code>ad4zn_summary.json</code>, <code>analysis_summary.csv</code> and siblings — not from job logs, so "done" means the output exists and carries a row for that design.
+</footer>
+</div>
+<script>
+const FAM=[["T100 d0",8],["T100 d1",8],["cp d0",8],["cp d1",8],["rfd3 T100 m0",8],["rfd3 T100 m1",8],["rfd3 cp m0",8],["rfd3 cp m1",8]];
+const ALL=[...Array(64).keys()], RFD2=[...Array(32).keys()];
+const ROWS=[
+ ["sect","Static pipeline — all 64 designs"],
+ ["LigandMPNN sequences",ALL,ALL],
+ ["Chai-1 structure",ALL,ALL],
+ ["Active-site + ligand RMSD",ALL,ALL],
+ ["AutoDock Vina",ALL,ALL],
+ ["AD4Zn (Zn-aware)",ALL,ALL],
+ ["DeepTMHMM",ALL,ALL],
+ ["Protein-Sol",ALL,ALL],
+ ["SAP aggregation",ALL,ALL],
+ ["Composite ranking",ALL,ALL],
+ ["sect","Molecular dynamics"],
+ ["CHARMM holo 50 ns ×1",RFD2,RFD2],
+ ["CHARMM holo 3 × 50 ns",ALL,[3]],
+ ["TSA gem-diol MD",ALL,[3]],
+ ["GAFF2 keto NAC 3 × 50 ns",ALL,[3,27]],
+ ["Zn-site viability survey",ALL,[2,3,27]],
+];
+const m=document.getElementById("matrix");
+for(const r of ROWS){
+  if(r[0]==="sect"){const d=document.createElement("div");d.className="mrow sect";d.textContent=r[1];m.appendChild(d);continue}
+  const [label,scope,have]=r, S=new Set(scope), H=new Set(have);
+  const row=document.createElement("div");row.className="mrow";
+  const lab=document.createElement("div");lab.className="mlabel";lab.textContent=label;
+  const cells=document.createElement("div");cells.className="cells";
+  for(const i of ALL){const c=document.createElement("i");
+    c.className=!S.has(i)?"":(H.has(i)?"y":"n");cells.appendChild(c)}
+  const n=document.createElement("div");
+  const got=have.length,tot=scope.length;
+  n.className="mcount "+(got===tot?"full":(got/tot<0.2?"thin":""));
+  n.textContent=got+"/"+tot;
+  row.append(lab,cells,n);m.appendChild(row);
+}
+const k=document.createElement("div");k.className="famkey";
+for(const [name] of FAM){const s=document.createElement("span");s.textContent=name;k.appendChild(s)}
+m.appendChild(k);
+</script>

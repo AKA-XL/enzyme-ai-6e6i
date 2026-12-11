@@ -1,0 +1,29 @@
+defaults:
+  - enzyme_bench_n41
+  - _self_
+
+in_proc: True
+sweep:
+  retries: 2
+  command_args: >
+    --config-name=aa
+    inference.ckpt_path=REPO_ROOT/rf_diffusion/model_weights/RFD_173.pt
+    inference.deterministic=True
+    inference.seed_offset=0
+    diffuser.T=5
+    ++transforms.configs.CenterPostTransform.center_type='all'
+    contigmap.intersperse='10-100'
+    contigmap.reintersperse=True
+
+  num_per_condition: 2
+  num_per_job: 1
+  benchmark_json: 6E6I_config.json
+  benchmarks: 6E6I_active_site_design
+
+  slurm:
+    p: gpu-bf
+    gres: gpu:1
+
+start_step: mpnn
+stop_step: mpnn
+outdir: ${hydra:runtime.cwd}/pipeline_outputs/${now:%Y-%m-%d}_${now:%H-%M-%S}_6E6I_design

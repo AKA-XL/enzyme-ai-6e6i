@@ -3,6 +3,13 @@
 # Production trajectories (*.dcd) are tracked through Git LFS - see .gitattributes.
 # Only the three categories below are deliberately absent; see MANIFEST.md.
 
+# 0. Production trajectories - DEFERRED, not a permanent exclusion.
+# .gitattributes already routes *.dcd through Git LFS. They stay ignored only
+# until an LFS data pack is added to the account (24.4 GB needed, 1 GB free
+# quota). To start tracking them, delete the single line below and run:
+#   git lfs install && git add '*.dcd'
+*.dcd
+
 # 1. Superseded backup duplicates of files that are themselves tracked
 *.BAK
 *.old
