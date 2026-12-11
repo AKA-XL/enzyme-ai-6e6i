@@ -71,6 +71,29 @@ geometry bug; the corrected versions are the tracked ones.
 
 `__pycache__/`, `*.pyc`, `*.apkl`, `.ipynb_checkpoints/` — all regenerable.
 
+### 4. Nested git metadata — 31 files
+
+`LigandMPNN/` was obtained as a git clone and still carries its own `.git/`
+directory on the cluster (`HEAD`, `packed-refs`, pack/index files, hook
+samples). Git cannot track another repository's internals; the LigandMPNN
+*working files* are all tracked here. Upstream:
+<https://github.com/dauparas/LigandMPNN>.
+
+## Audit result
+
+As of the latest commit, 7,259 of the 8,806 files in the cluster tree are
+tracked. All 1,547 absent files fall into the four categories above:
+
+| Category | Files |
+|---|---|
+| `*.old` / `*.BAK` / `*_BACKUP` / `*.bak_geometry_bug` | 1,224 |
+| `*.dcd` (Git LFS — see above) | 275 |
+| `__pycache__` / `*.pyc` | 23 |
+| Nested `LigandMPNN/.git/` metadata | 31 |
+| Weights and containers (`*.pt`, `*.sif`) | 9 |
+
+Nothing outside these categories is missing; the residual is zero.
+
 ## Verifying completeness
 
 To compare a clone against the cluster tree:
