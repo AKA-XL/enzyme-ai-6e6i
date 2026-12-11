@@ -1,0 +1,8 @@
+  5) libfabric/1.18.0 => libfabric/1.21.0
+
+Running with charmrun +p16...
+
+Running as 16 OS processes: /cvmfs/soft.computecanada.ca/easybuild/software/2023/x86-64-v3/Compiler/gcc13/namd-ucx/3.0.2/namd3 /tmp/min500.conf
+charmrun> srun --mpi=pmi2 -n 16 /cvmfs/soft.computecanada.ca/easybuild/software/2023/x86-64-v3/Compiler/gcc13/namd-ucx/3.0.2/namd3 /tmp/min500.conf
+srun: error: Unable to create step for job 12067725: More processors requested than permitted
+Exit: 0

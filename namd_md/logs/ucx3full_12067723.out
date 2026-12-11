@@ -1,0 +1,9 @@
+GPU: NVIDIA A100-PCIE-40GB
+  5) libfabric/1.18.0 => libfabric/1.21.0
+
+Running NAMD3...
+To use multiple processors, you must run this program as:
+ > charmrun +p8 /cvmfs/soft.computecanada.ca/easybuild/software/2023/x86-64-v3/Compiler/gcc13/namd-ucx/3.0.2/namd3 <args>
+or build the ucx-linux-x86_64-smp version of Charm++.
+NAMD exit: 0
+---

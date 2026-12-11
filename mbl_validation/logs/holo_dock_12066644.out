@@ -1,0 +1,88 @@
+Job started: Fri Aug  7 01:58:57 AM EDT 2026
+Running on: frnt152.frontenac.local
+numpy: 1.26.4
+Vina:   AutoDock Vina v1.2.7
+Autogrid: 
+
+--- Step 12: Holo Vina + AD4Zn docking (6 original variants) ---
+
+==================================================
+[NDM-1 / 3SPU]
+  Crystal → Chai-1 alignment: 232 Cα pairs, RMSD=0.88 Å
+  Crystal Zn found: 2, transplanted to Chai-1 frame
+  [Vina]
+    Vina: -8.76 kcal/mol
+  [AD4Zn]
+    Transplanted 2 Zn, 6 Zd dummies
+    AD4Zn: -9.68 kcal/mol
+
+==================================================
+[CcrA / 1ZNB]
+  Crystal → Chai-1 alignment: 228 Cα pairs, RMSD=0.58 Å
+  Crystal Zn found: 2, transplanted to Chai-1 frame
+  [Vina]
+    Vina: -8.69 kcal/mol
+  [AD4Zn]
+    Transplanted 2 Zn, 6 Zd dummies
+    AD4Zn: -9.18 kcal/mol
+
+==================================================
+[VIM-2 / 1KO3]
+  Crystal → Chai-1 alignment: 230 Cα pairs, RMSD=0.49 Å
+  Crystal Zn found: 2, transplanted to Chai-1 frame
+  [Vina]
+    Vina: -10.06 kcal/mol
+  [AD4Zn]
+    Transplanted 2 Zn, 6 Zd dummies
+    AD4Zn: -11.69 kcal/mol
+
+==================================================
+[IMP-1 / 1DDK]
+  Crystal → Chai-1 alignment: 220 Cα pairs, RMSD=0.58 Å
+  Crystal Zn found: 2, transplanted to Chai-1 frame
+  [Vina]
+    Vina: -9.57 kcal/mol
+  [AD4Zn]
+    Transplanted 2 Zn, 5 Zd dummies
+    AD4Zn: -10.24 kcal/mol
+
+==================================================
+[L1 / 1SML]
+  Crystal → Chai-1 alignment: 266 Cα pairs, RMSD=2.62 Å
+  Crystal Zn found: 2, transplanted to Chai-1 frame
+  [Vina]
+    Vina: -8.24 kcal/mol
+  [AD4Zn]
+    Transplanted 2 Zn, 5 Zd dummies
+    AD4Zn: -10.22 kcal/mol
+
+==================================================
+[BcII / 1BMC]
+  Crystal → Chai-1 alignment: 213 Cα pairs, RMSD=0.58 Å
+  Crystal Zn found: 1, transplanted to Chai-1 frame
+  [Vina]
+    Vina: -7.53 kcal/mol
+  [AD4Zn]
+    Transplanted 1 Zn, 3 Zd dummies
+    AD4Zn: -8.88 kcal/mol
+
+============================================================
+HOLO DOCKING RESULTS vs kcat/KM
+
+Variant     kcat/KM  Vina_holo  AD4Zn_holo  Vina_crys  AD4Zn_crys kcat_conf 
+----------------------------------------------------------------------------
+NDM-1      2.60e+06      -8.76       -9.68      -8.15       -8.71  HIGH
+CcrA       4.29e+05      -8.69       -9.18      -7.60       -8.38  MEDIUM
+VIM-2      2.86e+05     -10.06      -11.69      -7.91       -9.10  HIGH
+IMP-1      2.00e+05      -9.57      -10.24      -7.54       -8.50  MEDIUM
+L1         1.43e+06      -8.24      -10.22      -7.63      -10.32  HIGH
+BcII       1.00e+05      -7.53       -8.88      -6.98       -8.24  MEDIUM
+
+  Vina  holo   vs log(kcat/KM) n=6  ρ = -0.086
+  AD4Zn holo   vs log(kcat/KM) n=6  ρ = -0.086
+  Vina  crystal vs log(kcat/KM) n=6  ρ = -0.829
+  AD4Zn crystal vs log(kcat/KM) n=6  ρ = -0.600
+
+Summary → /global/home/hpc4763/RFdiffusion2/mbl_validation/results/holo_docking_summary.json
+
+Job finished: Fri Aug  7 02:18:55 AM EDT 2026

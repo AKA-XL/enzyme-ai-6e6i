@@ -1,0 +1,34 @@
+Design : T100_d1_s5
+DCDs   : ['prod.dcd', 'prod_gpu.dcd', 'prod_gpu2.dcd']
+Logs   : ['prod.log', 'prod_gpu.log', 'prod_gpu2.log']
+Output : /global/home/hpc4763/RFdiffusion2/namd_md/systems/6E6I_T100_d1_s5/analysis
+Zn atom# 3672,  His NE2: [(3435, 'Zn_HSD236_NE2')]
+
+[1/6] Thermodynamics...
+  System: 36122 atoms, 222500.2 amu
+  Steps parsed: 5001  time 0.00–50.00 ns
+  Saved thermo_plot.png
+
+Loading trajectory...
+  Frames: 1001, residues: 249, time 0.050–50.0 ns
+
+[2/6] Backbone RMSD...
+  RMSD mean 2.15 ± 0.43 Å  max 3.57 Å
+  Saved rmsd_plot.png
+
+[3/6] RMSF...
+  RMSF mean 10.76 ± 1.96 Å  max 17.14 Å
+  Saved rmsf_plot.png
+
+[4/6] Radius of gyration...
+  Rg mean 18.52 ± 0.15 Å
+  Saved rg_plot.png
+
+[5/6] DSSP (this may take several minutes)...
+  DSSP: helix 56.8%  sheet 13.3%  other 29.9%
+  Saved dssp_plot.png
+
+[6/6] Zn coordination angles...
+  Saved zn_angles_plot.png
+
+✅  All analyses complete for T100_d1_s5. Output in /global/home/hpc4763/RFdiffusion2/namd_md/systems/6E6I_T100_d1_s5/analysis/

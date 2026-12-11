@@ -1,31 +1,22 @@
-# bulk trajectory / checkpoint data (see README)
-*.dcd
-*.coor
-*.vel
-*.xsc
-*.xst
-*.restart.*
+# This repository is the COMPLETE archive of the 6E6I de novo enzyme design
+# project (cluster source: /global/home/hpc4763/RFdiffusion2).
+# Production trajectories (*.dcd) are tracked through Git LFS - see .gitattributes.
+# Only the three categories below are deliberately absent; see MANIFEST.md.
+
+# 1. Superseded backup duplicates of files that are themselves tracked
 *.BAK
 *.old
 *_BACKUP
 *.bak_geometry_bug
 
-# downloaded weights & containers
+# 2. Redownloadable model weights and containers (provenance in MANIFEST.md)
 *.pt
 *.sif
 chai_weights/
 LigandMPNN/model_params/
 
-# regenerable build products
-*.psf
-*.map
-*.apkl
-
-# scheduler noise
-*.err
-*.out
-
-# python
+# 3. Python / notebook scratch
 __pycache__/
 *.pyc
 .ipynb_checkpoints/
+*.apkl

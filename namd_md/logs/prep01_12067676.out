@@ -1,0 +1,6 @@
+Job started: Sun Aug  9 10:24:10 PM EDT 2026
+torchtext 0.18.0+computecanada requires torch>=2.3.0, which is not installed.
+torchvision 0.18.1+torch23.computecanada requires torch==2.3.1, which is not installed.
+numpy: 1.26.4
+Reference PDB: /global/home/hpc4763/RFdiffusion2/pipeline_outputs/6E6I_chainC_AD4Zn.pdb
+Job finished: Sun Aug  9 10:24:30 PM EDT 2026

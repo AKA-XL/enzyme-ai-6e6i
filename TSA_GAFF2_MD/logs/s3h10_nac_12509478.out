@@ -1,0 +1,21 @@
+NAC analysis started: Tue Nov 24 05:34:15 AM EST 2026
+rep1 final TIMING: TIMING: 25000000  CPU: 57659.2, 0.00243699/step  Wall: 57956.9, 0.002449/step, 70.5594 ns/days, 0 hours remaining, 0.000000 MB of memory in use.
+rep2 final TIMING: TIMING: 25000000  CPU: 103481, 0.00416707/step  Wall: 104013, 0.00418603/step, 41.2801 ns/days, 0 hours remaining, 0.000000 MB of memory in use.
+rep3 final TIMING: TIMING: 25000000  CPU: 94584.2, 0.00379707/step  Wall: 94967.5, 0.00381152/step, 45.3362 ns/days, 0 hours remaining, 0.000000 MB of memory in use.
+--- NAC analysis (all 3 reps, full 50 ns) ---
+rep1: 500 frames, discarding first 50 (C6=1, O3=1, WAT-O=9682)
+  → 0 frames had no water within 5.0 Å of C6
+rep2: 500 frames, discarding first 50 (C6=1, O3=1, WAT-O=9682)
+  → 2 frames had no water within 5.0 Å of C6
+rep3: 500 frames, discarding first 50 (C6=1, O3=1, WAT-O=9682)
+  → 0 frames had no water within 5.0 Å of C6
+
+=== NAC fractions (O_w–C6 ≤ 3.2 Å AND BD angle 77–137°) ===
+  rep1:   1.8%  (8/450 frames)
+  rep2:   0.0%  (0/448 frames)
+  rep3:   0.2%  (1/450 frames)
+  overall: 0.7%
+
+Plot: /global/home/hpc4763/RFdiffusion2/TSA_GAFF2_MD/systems/T100_d0_s3_keto_h10/analysis/nac_analysis.png
+CSV:  /global/home/hpc4763/RFdiffusion2/TSA_GAFF2_MD/systems/T100_d0_s3_keto_h10/analysis/nac_analysis.csv
+NAC analysis finished: Tue Nov 24 05:34:46 AM EST 2026

@@ -1,0 +1,10 @@
+Rep 2 started: Mon Nov 23 12:01:45 AM EST 2026
+Node: frnt142.frontenac.local
+GPU:  NVIDIA A30
+NVIDIA A30
+--- Minimization ---
+--- Heating ---
+--- Equilibration ---
+--- Production (50 ns) ---
+Rep 2 finished: Tue Nov 24 05:33:46 AM EST 2026
+TIMING: 25000000  CPU: 103481, 0.00416707/step  Wall: 104013, 0.00418603/step, 41.2801 ns/days, 0 hours remaining, 0.000000 MB of memory in use.

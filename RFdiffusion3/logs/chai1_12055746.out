@@ -1,0 +1,65 @@
+Job started: Tue Jul 28 02:48:46 AM EDT 2026
+Running on node: frnt153.frontenac.local
+Tue Jul 28 02:48:46 2026       
++-----------------------------------------------------------------------------------------+
+| NVIDIA-SMI 580.65.06              Driver Version: 580.65.06      CUDA Version: 13.0     |
++-----------------------------------------+------------------------+----------------------+
+| GPU  Name                 Persistence-M | Bus-Id          Disp.A | Volatile Uncorr. ECC |
+| Fan  Temp   Perf          Pwr:Usage/Cap |           Memory-Usage | GPU-Util  Compute M. |
+|                                         |                        |               MIG M. |
+|=========================================+========================+======================|
+|   0  Quadro RTX 6000                On  |   00000000:06:00.0 Off |                    0 |
+| N/A   16C    P8             12W /  250W |       0MiB /  23040MiB |      0%      Default |
+|                                         |                        |                  N/A |
++-----------------------------------------+------------------------+----------------------+
+|   1  Quadro RTX 6000                On  |   00000000:2F:00.0 Off |                    0 |
+| N/A   16C    P8             12W /  250W |       0MiB /  23040MiB |      0%      Default |
+|                                         |                        |                  N/A |
++-----------------------------------------+------------------------+----------------------+
+|   2  Quadro RTX 6000                On  |   00000000:86:00.0 Off |                    0 |
+| N/A   15C    P8             12W /  250W |       0MiB /  23040MiB |      0%      Default |
+|                                         |                        |                  N/A |
++-----------------------------------------+------------------------+----------------------+
+|   3  Quadro RTX 6000                On  |   00000000:D8:00.0 Off |                    0 |
+| N/A   16C    P8             12W /  250W |       0MiB /  23040MiB |      0%      Default |
+|                                         |                        |                  N/A |
++-----------------------------------------+------------------------+----------------------+
+
++-----------------------------------------------------------------------------------------+
+| Processes:                                                                              |
+|  GPU   GI   CI              PID   Type   Process name                        GPU Memory |
+|        ID   ID                                                               Usage      |
+|=========================================================================================|
+|  No running processes found                                                             |
++-----------------------------------------------------------------------------------------+
+numpy: 1.26.4 /tmp/numpy_fix_chai1_12055746/numpy/__init__.py
+numba OK: 0.61.0
+torch 2.3.1 | CUDA: False
+Running Chai-1 holo prediction for RFD3 designs...
+HVS SMILES: [H]/C(C(=O)C(=O)[O-])=C(\C([H])C(=O)c1c([H])c([H])c([H])c([H])c1[H])C([H])([H])[H]
+
+Loaded 32 sequences from /global/home/hpc4763/RFdiffusion2/RFdiffusion3/rfd3_all_designs.fasta
+
+[01/32] rfd3_T100_m0_s0 (189 aa) — folding holo...
+ FAILED — Found no NVIDIA driver on your system. Please check that you have an NVIDIA GPU and installed a driver from http://www.nvidia.com/Download/index.aspx
+[02/32] rfd3_T100_m0_s1 (189 aa) — folding holo...
+ FAILED — Found no NVIDIA driver on your system. Please check that you have an NVIDIA GPU and installed a driver from http://www.nvidia.com/Download/index.aspx
+[03/32] rfd3_T100_m0_s2 (189 aa) — folding holo...
+ FAILED — Found no NVIDIA driver on your system. Please check that you have an NVIDIA GPU and installed a driver from http://www.nvidia.com/Download/index.aspx
+[04/32] rfd3_T100_m0_s3 (189 aa) — folding holo...
+ FAILED — Found no NVIDIA driver on your system. Please check that you have an NVIDIA GPU and installed a driver from http://www.nvidia.com/Download/index.aspx
+[05/32] rfd3_T100_m0_s4 (189 aa) — folding holo...
+ FAILED — Found no NVIDIA driver on your system. Please check that you have an NVIDIA GPU and installed a driver from http://www.nvidia.com/Download/index.aspx
+[06/32] rfd3_T100_m0_s5 (189 aa) — folding holo...
+ FAILED — Found no NVIDIA driver on your system. Please check that you have an NVIDIA GPU and installed a driver from http://www.nvidia.com/Download/index.aspx
+[07/32] rfd3_T100_m0_s6 (189 aa) — folding holo...
+ FAILED — Found no NVIDIA driver on your system. Please check that you have an NVIDIA GPU and installed a driver from http://www.nvidia.com/Download/index.aspx
+[08/32] rfd3_T100_m0_s7 (189 aa) — folding holo...
+ FAILED — Found no NVIDIA driver on your system. Please check that you have an NVIDIA GPU and installed a driver from http://www.nvidia.com/Download/index.aspx
+[09/32] rfd3_T100_m1_s0 (189 aa) — folding holo...
+ FAILED — Found no NVIDIA driver on your system. Please check that you have an NVIDIA GPU and installed a driver from http://www.nvidia.com/Download/index.aspx
+[10/32] rfd3_T100_m1_s1 (189 aa) — folding holo...
+ FAILED — Found no NVIDIA driver on your system. Please check that you have an NVIDIA GPU and installed a driver from http://www.nvidia.com/Download/index.aspx
+[11/32] rfd3_T100_m1_s2 (189 aa) — folding holo...
+ FAILED — Found no NVIDIA driver on your system. Please check that you have an NVIDIA GPU and installed a driver from http://www.nvidia.com/Download/index.aspx
+[12/32] rfd3_T100_m1_s3 (189 aa) — folding holo...

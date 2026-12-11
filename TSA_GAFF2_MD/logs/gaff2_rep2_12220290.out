@@ -1,0 +1,11 @@
+Rep 2 resuming from equil: Tue Sep 15 12:44:21 AM EDT 2026
+Node: frnt148.frontenac.local
+GPU:  Quadro RTX 6000
+Quadro RTX 6000
+Quadro RTX 6000
+Quadro RTX 6000
+--- Equilibration ---
+--- Production (50 ns) ---
+Rep 2 finished: Tue Sep 15 10:59:57 AM EDT 2026
+Final timestep:
+TIMING: 25000000  CPU: 34111.9, 0.00136888/step  Wall: 34372.4, 0.00137919/step, 125.291 ns/days, 0 hours remaining, 0.000000 MB of memory in use.

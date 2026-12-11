@@ -1,0 +1,36 @@
+The following modules were not unloaded:
+  (Use "module --force purge" to unload all):
+
+  1) CCconfig        6)  ucx/1.14.1         11) flexiblas/3.3.1
+  2) gentoo/2023     7)  libfabric/1.18.0   12) imkl/2023.2.0
+  3) gcccore/.12.3   8)  pmix/4.2.4         13) StdEnv/2023
+  4) gcc/12.3        9)  ucc/1.2.0
+  5) hwloc/2.9.1     10) openmpi/4.1.5
+vmd/1.9.4a57:
+============================================================================================
+Using this software requires you to accept a license on the software website.
+Please confirm that you registered on the website below (yes/no).
+
+Utiliser ce logiciel nécessite que vous acceptiez une licence sur le site de
+l'auteur.
+Veuillez confirmer que vous vous êtes enregistrés sur le site web ci-dessous
+(oui/non).
+============================================================================================
+	 
+http://www.ks.uiuc.edu/Research/vmd/current/LICENSE.html
+/cvmfs/soft.computecanada.ca/custom/software/lua/bin/lua: ...omputecanada.ca/config/lmod/SitePackage_licenses.lua:43: bad argument #1 to 'lower' (string expected, got nil)
+stack traceback:
+	[C]: in function 'lower'
+	...omputecanada.ca/config/lmod/SitePackage_licenses.lua:43: in function 'confirm_acceptance'
+	...omputecanada.ca/config/lmod/SitePackage_licenses.lua:511: in function 'validate_license'
+	...fs/soft.computecanada.ca/config/lmod/SitePackage.lua:404: in function <...fs/soft.computecanada.ca/config/lmod/SitePackage.lua:403>
+	(tail call): ?
+	...ecanada.ca/custom/software/lmod/lmod/libexec/Hub.lua:405: in function 'load'
+	...ca/custom/software/lmod/lmod/libexec/MainControl.lua:1189: in function 'load'
+	...ca/custom/software/lmod/lmod/libexec/MainControl.lua:1165: in function 'load_usr'
+	...da.ca/custom/software/lmod/lmod/libexec/cmdfuncs.lua:554: in function 'l_usrLoad'
+	...da.ca/custom/software/lmod/lmod/libexec/cmdfuncs.lua:582: in function 'cmd'
+	...putecanada.ca/custom/software/lmod/lmod/libexec/lmod:517: in function 'main'
+	...putecanada.ca/custom/software/lmod/lmod/libexec/lmod:588: in main chunk
+	[C]: ?
+/var/spool/slurm/d/job12067685/slurm_script: line 50: vmd: command not found

@@ -1,0 +1,22 @@
+/cvmfs/soft.computecanada.ca/easybuild/software/2023/x86-64-v3/MPI/gcc12/openmpi4/ambertools/25.0/lib/python3.11/site-packages/parmed/formats/pdbx/PdbxReader.py:329: SyntaxWarning: invalid escape sequence '\S'
+  "(?:_(.+?)[.](\S+))"               "|"  # _category.attribute
+/cvmfs/soft.computecanada.ca/easybuild/software/2023/x86-64-v3/MPI/gcc12/openmpi4/ambertools/25.0/lib/python3.11/site-packages/parmed/formats/pdbx/PdbxReader.py:331: SyntaxWarning: invalid escape sequence '\s'
+  "(?:['](.*?)(?:[']\s|[']$))"       "|"  # single quoted strings
+/cvmfs/soft.computecanada.ca/easybuild/software/2023/x86-64-v3/MPI/gcc12/openmpi4/ambertools/25.0/lib/python3.11/site-packages/parmed/formats/pdbx/PdbxReader.py:332: SyntaxWarning: invalid escape sequence '\s'
+  "(?:[\"](.*?)(?:[\"]\s|[\"]$))"    "|"  # double quoted strings
+/cvmfs/soft.computecanada.ca/easybuild/software/2023/x86-64-v3/MPI/gcc12/openmpi4/ambertools/25.0/lib/python3.11/site-packages/parmed/formats/pdbx/PdbxReader.py:334: SyntaxWarning: invalid escape sequence '\s'
+  "(?:\s*#.*$)"                      "|"  # comments (dumped)
+/cvmfs/soft.computecanada.ca/easybuild/software/2023/x86-64-v3/MPI/gcc12/openmpi4/ambertools/25.0/lib/python3.11/site-packages/parmed/formats/pdbx/PdbxReader.py:336: SyntaxWarning: invalid escape sequence '\S'
+  "(\S+)"                                 # unquoted words
+/cvmfs/soft.computecanada.ca/easybuild/software/2023/x86-64-v3/MPI/gcc12/openmpi4/ambertools/25.0/lib/python3.11/site-packages/parmed/formats/pdbx/PdbxReader.py:401: SyntaxWarning: invalid escape sequence '\S'
+  "(?:_(.+?)[.](\S+))"               "|"  # _category.attribute
+/cvmfs/soft.computecanada.ca/easybuild/software/2023/x86-64-v3/MPI/gcc12/openmpi4/ambertools/25.0/lib/python3.11/site-packages/parmed/formats/pdbx/PdbxReader.py:403: SyntaxWarning: invalid escape sequence '\s'
+  "(?:['\"](.*?)(?:['\"]\s|['\"]$))" "|"  # quoted strings
+/cvmfs/soft.computecanada.ca/easybuild/software/2023/x86-64-v3/MPI/gcc12/openmpi4/ambertools/25.0/lib/python3.11/site-packages/parmed/formats/pdbx/PdbxReader.py:405: SyntaxWarning: invalid escape sequence '\s'
+  "(?:\s*#.*$)"                      "|"  # comments (dumped)
+/cvmfs/soft.computecanada.ca/easybuild/software/2023/x86-64-v3/MPI/gcc12/openmpi4/ambertools/25.0/lib/python3.11/site-packages/parmed/formats/pdbx/PdbxReader.py:407: SyntaxWarning: invalid escape sequence '\S'
+  "(\S+)"                                 # unquoted words
+/cvmfs/soft.computecanada.ca/easybuild/software/2023/x86-64-v3/MPI/gcc12/openmpi4/ambertools/25.0/lib/python3.11/site-packages/parmed/amber/parameters.py:28: SyntaxWarning: invalid escape sequence '\s'
+  '%(FLOATRE)s\s+%(FLOATRE)s\s+%(FLOATRE)s' % subs)
+/cvmfs/soft.computecanada.ca/easybuild/software/2023/x86-64-v3/MPI/gcc12/openmpi4/ambertools/25.0/lib/python3.11/site-packages/parmed/amber/parameters.py:34: SyntaxWarning: invalid escape sequence '\s'
+  '%(FLOATRE)s\s+%(FLOATRE)s\s+%(FLOATRE)s' % subs)

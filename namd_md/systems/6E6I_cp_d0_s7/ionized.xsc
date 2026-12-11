@@ -1,0 +1,3 @@
+# NAMD extended system configuration output file
+#$LABELS step a_x a_y a_z b_x b_y b_z c_x c_y c_z o_x o_y o_z s_x s_y s_z s_u s_v s_w
+0 72.9890022277832 0 0 0 68.22900009155273 0 0 0 68.375 0.8994998931884766 0.34350013732910156 0.41249847412109375 0 0 0 0 0 0

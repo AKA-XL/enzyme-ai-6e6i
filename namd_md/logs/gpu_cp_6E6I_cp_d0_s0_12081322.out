@@ -1,0 +1,59 @@
+Job started: $(date)
+Node: $(hostname)
+NVIDIA A100-SXM4-40GB, 40960 MiB
+NVIDIA A100-SXM4-40GB, 40960 MiB
+NVIDIA A100-SXM4-40GB, 40960 MiB
+NVIDIA A100-SXM4-40GB, 40960 MiB
+NVIDIA A100-SXM4-40GB, 40960 MiB
+NVIDIA A100-SXM4-40GB, 40960 MiB
+NVIDIA A100-SXM4-40GB, 40960 MiB
+NVIDIA A100-SXM4-40GB, 40960 MiB
+Design: 6E6I_cp_d0_s0
+Restart step: 12650000  Remaining: 12350000 steps
+
+Charm++: standalone mode (not using charmrun)
+Charm++> Running in Multicore mode: 8 threads (PEs)
+Charm++> Using recursive bisection (scheme 3) for topology aware partitions
+Converse/Charm++ Commit ID: 
+CharmLB> Load balancer assumes all CPUs are same.
+Charm++> cpu affinity enabled. 
+Charm++> Running on 1 hosts (2 sockets x 4 cores x 1 PUs = 8-way SMP)
+Charm++> cpu topology info is gathered in 0.001 seconds.
+Info: Built with CUDA version 11080
+Pe 7 physical rank 7 will use CUDA device of pe 4
+Pe 3 physical rank 3 will use CUDA device of pe 4
+Pe 2 physical rank 2 will use CUDA device of pe 4
+Pe 0 physical rank 0 will use CUDA device of pe 4
+Pe 1 physical rank 1 will use CUDA device of pe 4
+Pe 5 physical rank 5 will use CUDA device of pe 4
+Pe 6 physical rank 6 will use CUDA device of pe 4
+Pe 4 physical rank 4 binding to CUDA device 0 on frnt191.frontenac.local: 'NVIDIA A100-SXM4-40GB'  Mem: 40440MB  Rev: 8.0  PCI: 0:7:0
+CharmLB> Load balancing instrumentation for communication is off.
+Info: NAMD 3.0.2 for Linux-x86_64-multicore-CUDA
+Info: 
+Info: Please visit http://www.ks.uiuc.edu/Research/namd/
+Info: for updates, documentation, and support information.
+Info: 
+Info: Please cite Phillips et al., J. Chem. Phys. 153:044130 (2020) doi:10.1063/5.0014475
+Info: in all publications reporting results obtained with NAMD.
+Info: 
+Info: Based on Charm++/Converse 80000 for multicore-linux-x86_64-gcc
+Info: Built Wed Aug 27 15:48:11 CDT 2025 by dhardy on athine.ks.uiuc.edu
+Info: 1 NAMD  3.0.2  Linux-x86_64-multicore-CUDA  8    frnt191.frontenac.local  hpc4763
+Info: Running on 8 processors, 1 nodes, 1 physical nodes.
+Info: CPU topology information available.
+Info: Charm++/Converse parallel runtime startup completed at 3.0857 s
+CkLoopLib is used in SMP with simple dynamic scheduling (converse-level notification)
+Info: 0 MB of memory in use based on /proc/self/stat
+Info: Configuration file is /global/home/hpc4763/RFdiffusion2/namd_md/systems/6E6I_cp_d0_s0/prod_gpu.conf
+Info: Changed directory to /global/home/hpc4763/RFdiffusion2/namd_md/systems/6E6I_cp_d0_s0
+TCL: Suspending until startup complete.
+ERROR: The following variables were set in the
+ERROR: configuration file but are NOT VALID
+ERROR:    appenddcd
+FATAL ERROR: ERROR(S) IN THE CONFIGURATION FILE
+FATAL ERROR: ERROR(S) IN THE CONFIGURATION FILE
+[Partition 0][Node 0] End of program
+
+Job finished: $(date)
+PERFORMANCE: 12650000  averaging 5.13456 ns/day, 0.0336543 sec/step with standard deviation 0.000854613

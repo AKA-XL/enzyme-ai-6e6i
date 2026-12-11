@@ -1,0 +1,8 @@
+Job started: Tue Jul 28 01:42:43 AM EDT 2026
+Running on node: frnt110.frontenac.local
+numpy: 1.26.4 /tmp/numpy_fix_lmpnn_12055722/numpy/__init__.py
+ml_collections OK
+dm-tree (tree) OK
+biopython OK
+torch: 2.3.1 | CUDA: True
+Job finished: Tue Jul 28 01:42:55 AM EDT 2026

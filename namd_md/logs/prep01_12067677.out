@@ -1,0 +1,212 @@
+Job started: Sun Aug  9 10:29:11 PM EDT 2026
+torchtext 0.18.0+computecanada requires torch>=2.3.0, which is not installed.
+torchvision 0.18.1+torch23.computecanada requires torch==2.3.1, which is not installed.
+numpy: 1.26.4
+Reference PDB: /global/home/hpc4763/RFdiffusion2/pipeline_outputs/6E6I_chainC_final_clean.pdb
+6E6I Zn C 400: (60.819, 82.95, -29.158)
+6E6I HVS atoms: 17
+
+Found 32 design PDBs (16 T100 + 16 crossprotomer)
+
+[6E6I_T100_d0_s0]
+  HVS->LIG alignment RMSD: 1.105 A  (17 atom pairs)
+  Transplanted Zn: (-45.791, 76.397, -10.760)
+  Coordinating His: []
+
+[6E6I_T100_d0_s1]
+  HVS->LIG alignment RMSD: 0.890 A  (17 atom pairs)
+  Transplanted Zn: (145.545, 124.494, -90.072)
+  Coordinating His: []
+
+[6E6I_T100_d0_s2]
+  HVS->LIG alignment RMSD: 3.410 A  (17 atom pairs)
+  Transplanted Zn: (-4.304, 55.948, 52.476)
+  Coordinating His: []
+
+[6E6I_T100_d0_s3]
+  HVS->LIG alignment RMSD: 3.689 A  (17 atom pairs)
+  Transplanted Zn: (-34.852, 105.189, 15.611)
+  Coordinating His: []
+
+[6E6I_T100_d0_s4]
+  HVS->LIG alignment RMSD: 3.227 A  (17 atom pairs)
+  Transplanted Zn: (25.251, 76.127, 70.404)
+  Coordinating His: []
+
+[6E6I_T100_d0_s5]
+  HVS->LIG alignment RMSD: 1.184 A  (17 atom pairs)
+  Transplanted Zn: (-42.655, 87.841, -0.232)
+  Coordinating His: []
+
+[6E6I_T100_d0_s6]
+  HVS->LIG alignment RMSD: 3.354 A  (17 atom pairs)
+  Transplanted Zn: (-29.498, 136.775, -7.455)
+  Coordinating His: []
+
+[6E6I_T100_d0_s7]
+  HVS->LIG alignment RMSD: 0.733 A  (17 atom pairs)
+  Transplanted Zn: (75.230, 166.242, 42.371)
+  Coordinating His: []
+
+[6E6I_T100_d1_s0]
+  HVS->LIG alignment RMSD: 3.629 A  (17 atom pairs)
+  Transplanted Zn: (111.216, 99.084, 63.154)
+  Coordinating His: []
+
+[6E6I_T100_d1_s1]
+  HVS->LIG alignment RMSD: 3.279 A  (17 atom pairs)
+  Transplanted Zn: (4.622, 173.469, -6.237)
+  Coordinating His: []
+
+[6E6I_T100_d1_s2]
+  HVS->LIG alignment RMSD: 2.033 A  (17 atom pairs)
+  Transplanted Zn: (52.690, 86.482, -141.341)
+  Coordinating His: []
+
+[6E6I_T100_d1_s3]
+  HVS->LIG alignment RMSD: 0.712 A  (17 atom pairs)
+  Transplanted Zn: (33.315, 21.591, -116.064)
+  Coordinating His: []
+
+[6E6I_T100_d1_s4]
+  HVS->LIG alignment RMSD: 3.891 A  (17 atom pairs)
+  Transplanted Zn: (63.573, 160.193, 37.301)
+  Coordinating His: []
+
+[6E6I_T100_d1_s5]
+  HVS->LIG alignment RMSD: 3.723 A  (17 atom pairs)
+  Transplanted Zn: (-40.058, 96.721, -63.521)
+  Coordinating His: []
+
+[6E6I_T100_d1_s6]
+  HVS->LIG alignment RMSD: 3.165 A  (17 atom pairs)
+  Transplanted Zn: (47.708, 183.733, -0.820)
+  Coordinating His: []
+
+[6E6I_T100_d1_s7]
+  HVS->LIG alignment RMSD: 3.912 A  (17 atom pairs)
+  Transplanted Zn: (120.869, 34.582, 33.021)
+  Coordinating His: []
+
+[6E6I_cp_d0_s0]
+  HVS->LIG alignment RMSD: 3.449 A  (17 atom pairs)
+  Transplanted Zn: (40.704, 187.482, -11.720)
+  Coordinating His: []
+
+[6E6I_cp_d0_s1]
+  HVS->LIG alignment RMSD: 0.925 A  (17 atom pairs)
+  Transplanted Zn: (153.027, 109.064, 12.525)
+  Coordinating His: []
+
+[6E6I_cp_d0_s2]
+  HVS->LIG alignment RMSD: 3.444 A  (17 atom pairs)
+  Transplanted Zn: (160.301, 123.589, -21.468)
+  Coordinating His: []
+
+[6E6I_cp_d0_s3]
+  HVS->LIG alignment RMSD: 3.083 A  (17 atom pairs)
+  Transplanted Zn: (68.788, 98.460, -134.288)
+  Coordinating His: []
+
+[6E6I_cp_d0_s4]
+  HVS->LIG alignment RMSD: 3.101 A  (17 atom pairs)
+  Transplanted Zn: (66.046, 188.068, -2.932)
+  Coordinating His: []
+
+[6E6I_cp_d0_s5]
+  HVS->LIG alignment RMSD: 3.665 A  (17 atom pairs)
+  Transplanted Zn: (93.152, 160.653, -84.956)
+  Coordinating His: []
+
+[6E6I_cp_d0_s6]
+  HVS->LIG alignment RMSD: 2.144 A  (17 atom pairs)
+  Transplanted Zn: (152.118, 30.701, -7.008)
+  Coordinating His: []
+
+[6E6I_cp_d0_s7]
+  HVS->LIG alignment RMSD: 3.054 A  (17 atom pairs)
+  Transplanted Zn: (118.430, 150.949, 41.578)
+  Coordinating His: []
+
+[6E6I_cp_d1_s0]
+  HVS->LIG alignment RMSD: 3.294 A  (17 atom pairs)
+  Transplanted Zn: (110.917, 168.977, -6.012)
+  Coordinating His: []
+
+[6E6I_cp_d1_s1]
+  HVS->LIG alignment RMSD: 3.817 A  (17 atom pairs)
+  Transplanted Zn: (5.133, 172.902, -53.788)
+  Coordinating His: []
+
+[6E6I_cp_d1_s2]
+  HVS->LIG alignment RMSD: 3.578 A  (17 atom pairs)
+  Transplanted Zn: (-37.345, 54.253, 4.357)
+  Coordinating His: []
+
+[6E6I_cp_d1_s3]
+  HVS->LIG alignment RMSD: 1.117 A  (17 atom pairs)
+  Transplanted Zn: (55.160, -23.030, -53.370)
+  Coordinating His: []
+
+[6E6I_cp_d1_s4]
+  HVS->LIG alignment RMSD: 3.355 A  (17 atom pairs)
+  Transplanted Zn: (-15.308, 116.901, 41.266)
+  Coordinating His: []
+
+[6E6I_cp_d1_s5]
+  HVS->LIG alignment RMSD: 3.281 A  (17 atom pairs)
+  Transplanted Zn: (55.488, 53.877, -133.225)
+  Coordinating His: []
+
+[6E6I_cp_d1_s6]
+  HVS->LIG alignment RMSD: 3.261 A  (17 atom pairs)
+  Transplanted Zn: (151.144, 107.263, -85.184)
+  Coordinating His: []
+
+[6E6I_cp_d1_s7]
+  HVS->LIG alignment RMSD: 3.323 A  (17 atom pairs)
+  Transplanted Zn: (78.445, 77.972, 80.146)
+  Coordinating His: []
+
+============================================================
+Prepared 32/32 structures
+
+  6E6I_T100_d0_s0                      HVS-RMSD=1.10A  coord_His=NONE
+  6E6I_T100_d0_s1                      HVS-RMSD=0.89A  coord_His=NONE
+  6E6I_T100_d0_s2                      HVS-RMSD=3.41A  coord_His=NONE
+  6E6I_T100_d0_s3                      HVS-RMSD=3.69A  coord_His=NONE
+  6E6I_T100_d0_s4                      HVS-RMSD=3.23A  coord_His=NONE
+  6E6I_T100_d0_s5                      HVS-RMSD=1.18A  coord_His=NONE
+  6E6I_T100_d0_s6                      HVS-RMSD=3.35A  coord_His=NONE
+  6E6I_T100_d0_s7                      HVS-RMSD=0.73A  coord_His=NONE
+  6E6I_T100_d1_s0                      HVS-RMSD=3.63A  coord_His=NONE
+  6E6I_T100_d1_s1                      HVS-RMSD=3.28A  coord_His=NONE
+  6E6I_T100_d1_s2                      HVS-RMSD=2.03A  coord_His=NONE
+  6E6I_T100_d1_s3                      HVS-RMSD=0.71A  coord_His=NONE
+  6E6I_T100_d1_s4                      HVS-RMSD=3.89A  coord_His=NONE
+  6E6I_T100_d1_s5                      HVS-RMSD=3.72A  coord_His=NONE
+  6E6I_T100_d1_s6                      HVS-RMSD=3.16A  coord_His=NONE
+  6E6I_T100_d1_s7                      HVS-RMSD=3.91A  coord_His=NONE
+  6E6I_cp_d0_s0                        HVS-RMSD=3.45A  coord_His=NONE
+  6E6I_cp_d0_s1                        HVS-RMSD=0.92A  coord_His=NONE
+  6E6I_cp_d0_s2                        HVS-RMSD=3.44A  coord_His=NONE
+  6E6I_cp_d0_s3                        HVS-RMSD=3.08A  coord_His=NONE
+  6E6I_cp_d0_s4                        HVS-RMSD=3.10A  coord_His=NONE
+  6E6I_cp_d0_s5                        HVS-RMSD=3.67A  coord_His=NONE
+  6E6I_cp_d0_s6                        HVS-RMSD=2.14A  coord_His=NONE
+  6E6I_cp_d0_s7                        HVS-RMSD=3.05A  coord_His=NONE
+  6E6I_cp_d1_s0                        HVS-RMSD=3.29A  coord_His=NONE
+  6E6I_cp_d1_s1                        HVS-RMSD=3.82A  coord_His=NONE
+  6E6I_cp_d1_s2                        HVS-RMSD=3.58A  coord_His=NONE
+  6E6I_cp_d1_s3                        HVS-RMSD=1.12A  coord_His=NONE
+  6E6I_cp_d1_s4                        HVS-RMSD=3.35A  coord_His=NONE
+  6E6I_cp_d1_s5                        HVS-RMSD=3.28A  coord_His=NONE
+  6E6I_cp_d1_s6                        HVS-RMSD=3.26A  coord_His=NONE
+  6E6I_cp_d1_s7                        HVS-RMSD=3.32A  coord_His=NONE
+
+[WARN] No His within 2.8A of transplanted Zn for: ['6E6I_T100_d0_s0', '6E6I_T100_d0_s1', '6E6I_T100_d0_s2', '6E6I_T100_d0_s3', '6E6I_T100_d0_s4', '6E6I_T100_d0_s5', '6E6I_T100_d0_s6', '6E6I_T100_d0_s7', '6E6I_T100_d1_s0', '6E6I_T100_d1_s1', '6E6I_T100_d1_s2', '6E6I_T100_d1_s3', '6E6I_T100_d1_s4', '6E6I_T100_d1_s5', '6E6I_T100_d1_s6', '6E6I_T100_d1_s7', '6E6I_cp_d0_s0', '6E6I_cp_d0_s1', '6E6I_cp_d0_s2', '6E6I_cp_d0_s3', '6E6I_cp_d0_s4', '6E6I_cp_d0_s5', '6E6I_cp_d0_s6', '6E6I_cp_d0_s7', '6E6I_cp_d1_s0', '6E6I_cp_d1_s1', '6E6I_cp_d1_s2', '6E6I_cp_d1_s3', '6E6I_cp_d1_s4', '6E6I_cp_d1_s5', '6E6I_cp_d1_s6', '6E6I_cp_d1_s7']
+  -> Check if catalytic His positions are present in those designs
+  -> Consider expanding search radius or checking Chai-1 confidence
+
+Output in: /global/home/hpc4763/RFdiffusion2/namd_md/structures
+Job finished: Sun Aug  9 10:29:20 PM EDT 2026

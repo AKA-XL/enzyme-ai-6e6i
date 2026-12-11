@@ -1,0 +1,2 @@
+/global/home/hpc4763/miniconda3/envs/chai1_env/lib/python3.10/site-packages/prody/__init__.py:26: UserWarning: A NumPy version >=1.23.5 and <2.5.0 is required for this version of SciPy (detected version 1.22.4)
+  import scipy

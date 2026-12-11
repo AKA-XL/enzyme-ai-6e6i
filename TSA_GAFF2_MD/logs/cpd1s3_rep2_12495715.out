@@ -1,0 +1,12 @@
+Rep 2 started: Fri Nov 20 01:42:15 AM EST 2026
+Node: frnt148.frontenac.local
+GPU:  Quadro RTX 6000
+Quadro RTX 6000
+Quadro RTX 6000
+Quadro RTX 6000
+--- Minimization ---
+--- Heating ---
+--- Equilibration ---
+--- Production (50 ns) ---
+Rep 2 finished: Fri Nov 20 01:23:11 PM EST 2026
+TIMING: 25000000  CPU: 38154.8, 0.00152451/step  Wall: 38481.4, 0.00153736/step, 112.4 ns/days, 0 hours remaining, 0.000000 MB of memory in use.

@@ -1,0 +1,17 @@
+  1) StdEnv/2023 => StdEnv/2020           5) libfabric/1.18.0 => libfabric/1.10.1
+  2) gcccore/.12.3 => gcccore/.9.3.0      6) openmpi/4.1.5 => openmpi/4.0.3
+  3) gentoo/2023 => gentoo/2020           7) ucx/1.14.1 => ucx/1.8.0
+  4) imkl/2023.2.0 => imkl/2020.1.217
+
+PATH entry: 
+your MODULEPATH
+/cvmfs/soft.computecanada.ca/easybuild/software/2020/avx2/CUDA/intel2020/cuda11.0/namd-ucx-smp/2.14/:
+charmrun
+colvars
+easybuild
+flipbinpdb
+flipdcd
+inc
+lepton
+Make.config
+Make.depends

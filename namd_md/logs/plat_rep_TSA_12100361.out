@@ -1,0 +1,37 @@
+Job started: Tue Aug 25 01:30:31 PM EDT 2026
+Total frames: 1000  |  Plateau: 501  (t=25.0–50.0 ns)
+Active-site atoms: 987  (backbone 968 + TSA 18 + Zn 1)
+  Pass 1  0/501
+  Pass 1  100/501
+  Pass 1  200/501
+  Pass 1  300/501
+  Pass 1  400/501
+  Pass 1  500/501
+  Plateau mean computed.
+  Pass 2  0/501
+  Pass 2  100/501
+  Pass 2  200/501
+  Pass 2  300/501
+  Pass 2  400/501
+  Pass 2  500/501
+
+Plateau representative frame : 628  (t = 31.45 ns)
+RMSD to plateau mean         : 0.6339 A
+Plateau RMSD: mean=0.970 A  sigma=0.228 A
+Written: rep_frame_plateau.pdb
+Written: analysis/rep_plateau_rmsd.csv
+
+Done.
+
+Job finished: Tue Aug 25 01:30:36 PM EDT 2026
+Plateau Representative Frame — TSA T100_d0_s3 (prod.dcd)
+======================================================
+Frame index : 628
+Time        : 31.45 ns
+
+RMSD to plateau mean (25.0–50 ns): 0.6339 A
+Plateau RMSD: mean=0.970 A  sigma=0.228 A
+
+Active-site selection: backbone + TSA heavy atoms (Zn-centred) + Zn
+Method: Kabsch backbone alignment, mean from plateau frames only.
+Output PDB: /global/home/hpc4763/RFdiffusion2/TSA_MD/systems/T100_d0_s3/rep_frame_plateau.pdb

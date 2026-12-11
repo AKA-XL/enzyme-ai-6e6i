@@ -1,0 +1,40 @@
+Job started: Tue Jul 28 02:44:06 AM EDT 2026
+Running on node: frnt153.frontenac.local
+Tue Jul 28 02:44:06 2026       
++-----------------------------------------------------------------------------------------+
+| NVIDIA-SMI 580.65.06              Driver Version: 580.65.06      CUDA Version: 13.0     |
++-----------------------------------------+------------------------+----------------------+
+| GPU  Name                 Persistence-M | Bus-Id          Disp.A | Volatile Uncorr. ECC |
+| Fan  Temp   Perf          Pwr:Usage/Cap |           Memory-Usage | GPU-Util  Compute M. |
+|                                         |                        |               MIG M. |
+|=========================================+========================+======================|
+|   0  Quadro RTX 6000                On  |   00000000:06:00.0 Off |                    0 |
+| N/A   16C    P8             13W /  250W |       0MiB /  23040MiB |      0%      Default |
+|                                         |                        |                  N/A |
++-----------------------------------------+------------------------+----------------------+
+|   1  Quadro RTX 6000                On  |   00000000:2F:00.0 Off |                    0 |
+| N/A   17C    P8             13W /  250W |       0MiB /  23040MiB |      0%      Default |
+|                                         |                        |                  N/A |
++-----------------------------------------+------------------------+----------------------+
+|   2  Quadro RTX 6000                On  |   00000000:86:00.0 Off |                    0 |
+| N/A   15C    P8             13W /  250W |       0MiB /  23040MiB |      0%      Default |
+|                                         |                        |                  N/A |
++-----------------------------------------+------------------------+----------------------+
+|   3  Quadro RTX 6000                On  |   00000000:D8:00.0 Off |                    0 |
+| N/A   16C    P8             13W /  250W |       0MiB /  23040MiB |      0%      Default |
+|                                         |                        |                  N/A |
++-----------------------------------------+------------------------+----------------------+
+
++-----------------------------------------------------------------------------------------+
+| Processes:                                                                              |
+|  GPU   GI   CI              PID   Type   Process name                        GPU Memory |
+|        ID   ID                                                               Usage      |
+|=========================================================================================|
+|  No running processes found                                                             |
++-----------------------------------------------------------------------------------------+
+Python: /global/home/hpc4763/miniconda3/envs/chai1_env/bin/python3
+pandas 2.2.1+computecanada requires numpy<2,>=1.22, but you have numpy 2.1.1+computecanada which is incompatible.
+chai-lab 0.6.1+computecanada requires numpy~=1.21, but you have numpy 2.1.1+computecanada which is incompatible.
+torch 2.3.1+computecanada requires numpy<2.0,>=1.26, but you have numpy 2.1.1+computecanada which is incompatible.
+Running Chai-1 holo prediction for RFD3 designs...
+Job finished: Tue Jul 28 02:44:30 AM EDT 2026

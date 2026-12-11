@@ -1,0 +1,79 @@
+=== Step 1: antechamber (GAFF2, AM1-BCC charges, net charge -2) ===
+Info: acdoctor mode is on: check and diagnose problems in the input file.
+Info: The atom type is set to gaff2; the options available to the -at flag are
+      gaff, gaff2, amber, bcc, abcg2, and sybyl.
+
+-- Check Format for mol2 File --
+   Status: pass
+Warning: Ignoring Mol2 record type (@<TRIPOS>UNITY_ATOM_ATTR).
+
+Running: /cvmfs/soft.computecanada.ca/easybuild/software/2023/x86-64-v3/MPI/gcc12/openmpi4/ambertools/25.0/bin/sqm -O -i sqm.in -o sqm.out
+
+antechamber done
+
+=== Step 2: parmchk2 (missing GAFF2 parameters) ===
+parmchk2 done
+
+=== Step 3: tleap (build AMBER prmtop/inpcrd) ===
+-I: Adding /cvmfs/soft.computecanada.ca/easybuild/software/2023/x86-64-v3/MPI/gcc12/openmpi4/ambertools/25.0/dat/leap/prep to search path.
+-I: Adding /cvmfs/soft.computecanada.ca/easybuild/software/2023/x86-64-v3/MPI/gcc12/openmpi4/ambertools/25.0/dat/leap/lib to search path.
+-I: Adding /cvmfs/soft.computecanada.ca/easybuild/software/2023/x86-64-v3/MPI/gcc12/openmpi4/ambertools/25.0/dat/leap/parm to search path.
+-I: Adding /cvmfs/soft.computecanada.ca/easybuild/software/2023/x86-64-v3/MPI/gcc12/openmpi4/ambertools/25.0/dat/leap/cmd to search path.
+-f: Source hvs_leap.in.
+
+Welcome to LEaP!
+(no leaprc in search path)
+Sourcing: ./hvs_leap.in
+----- Source: /cvmfs/soft.computecanada.ca/easybuild/software/2023/x86-64-v3/MPI/gcc12/openmpi4/ambertools/25.0/dat/leap/cmd/leaprc.gaff2
+----- Source of /cvmfs/soft.computecanada.ca/easybuild/software/2023/x86-64-v3/MPI/gcc12/openmpi4/ambertools/25.0/dat/leap/cmd/leaprc.gaff2 done
+Log file: ./leap.log
+Loading parameters: /cvmfs/soft.computecanada.ca/easybuild/software/2023/x86-64-v3/MPI/gcc12/openmpi4/ambertools/25.0/dat/leap/parm/gaff2.dat
+Reading title:
+AMBER General Force Field for organic molecules (Version 2.2.20, March 2021)
+Loading parameters: ./hvs.frcmod
+Reading force field modification type file (frcmod)
+Reading title:
+Remark line goes here
+Loading Mol2 file: ./hvs_gaff2.mol2
+Reading MOLECULE named /global/home/hpc4763/RFdiffusion2/namd_md/toppar/hvs_raw.pdb
+Checking Unit.
+
+/cvmfs/soft.computecanada.ca/easybuild/software/2023/x86-64-v3/MPI/gcc12/openmpi4/ambertools/25.0/bin/teLeap: Warning!
+The unperturbed charge of the unit (-1.002001) is not zero.
+
+/cvmfs/soft.computecanada.ca/easybuild/software/2023/x86-64-v3/MPI/gcc12/openmpi4/ambertools/25.0/bin/teLeap: Note.
+Ignoring the warning from Unit Checking.
+
+Building topology.
+Building atom parameters.
+Building bond parameters.
+Building angle parameters.
+Building proper torsion parameters.
+Building improper torsion parameters.
+ total 11 improper torsions applied
+Building H-Bond parameters.
+Incorporating Non-Bonded adjustments.
+Not Marking per-residue atom chain types.
+Marking per-residue atom chain types.
+  (Residues lacking connect0/connect1 - 
+   these don't have chain types marked:
+
+	res	total affected
+
+	HVS	1
+  )
+ (no restraints)
+	Quit
+
+Exiting LEaP: Errors = 0; Warnings = 1; Notes = 1.
+tleap done
+
+=== Step 4: ParmEd (AMBER prmtop → CHARMM RTF + PRM) ===
+ParmEd version: 0+unknown
+Written hvs.str
+  28 atoms, 28 bonds
+
+=== Done ===
+-rw-------. 1 hpc4763 hpc4763 4.6K Aug  9 23:15 /global/home/hpc4763/RFdiffusion2/namd_md/toppar/hvs.str
+
+HVS parameterization complete. hvs.str is ready for psfgen.

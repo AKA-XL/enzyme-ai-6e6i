@@ -1,0 +1,135 @@
+Job started: Tue Jul 28 10:32:23 AM EDT 2026
+Running on node: frnt110.frontenac.local
+numpy: 1.26.4
+Processing 32 designs → /global/home/hpc4763/RFdiffusion2/RFdiffusion3/pipeline_outputs/vina_docking_ad4zn
+
+[rfd3_T100_m0_s0]
+  ✓ rfd3_T100_m0_s0: Zn=(-0.18,-3.38,-3.84), 7 maps
+  ✓ AD4Zn Vina rfd3_T100_m0_s0: -7.885 kcal/mol
+
+[rfd3_T100_m0_s1]
+  ✓ rfd3_T100_m0_s1: Zn=(-3.67,-1.86,-6.75), 7 maps
+  ✓ AD4Zn Vina rfd3_T100_m0_s1: -7.944 kcal/mol
+
+[rfd3_T100_m0_s2]
+  ✓ rfd3_T100_m0_s2: Zn=(-6.76,-2.22,3.22), 7 maps
+  ✓ AD4Zn Vina rfd3_T100_m0_s2: -8.37 kcal/mol
+
+[rfd3_T100_m0_s3]
+  ✓ rfd3_T100_m0_s3: Zn=(-1.74,-7.75,2.84), 7 maps
+  ✓ AD4Zn Vina rfd3_T100_m0_s3: -6.953 kcal/mol
+
+[rfd3_T100_m0_s4]
+  ✓ rfd3_T100_m0_s4: Zn=(1.09,-6.56,1.43), 7 maps
+  ✓ AD4Zn Vina rfd3_T100_m0_s4: -6.831 kcal/mol
+
+[rfd3_T100_m0_s5]
+  ✓ rfd3_T100_m0_s5: Zn=(-6.39,-4.70,1.02), 7 maps
+  ✓ AD4Zn Vina rfd3_T100_m0_s5: -5.522 kcal/mol
+
+[rfd3_T100_m0_s6]
+  ✓ rfd3_T100_m0_s6: Zn=(-2.03,4.63,7.74), 7 maps
+  ✓ AD4Zn Vina rfd3_T100_m0_s6: -7.933 kcal/mol
+
+[rfd3_T100_m0_s7]
+  ✓ rfd3_T100_m0_s7: Zn=(-0.76,-4.64,-2.41), 7 maps
+  ✓ AD4Zn Vina rfd3_T100_m0_s7: -6.734 kcal/mol
+
+[rfd3_T100_m1_s0]
+  ✓ rfd3_T100_m1_s0: Zn=(-0.70,-1.00,0.92), 7 maps
+  ✓ AD4Zn Vina rfd3_T100_m1_s0: -7.311 kcal/mol
+
+[rfd3_T100_m1_s1]
+  ✓ rfd3_T100_m1_s1: Zn=(1.00,2.91,-0.89), 7 maps
+  ✓ AD4Zn Vina rfd3_T100_m1_s1: -7.943 kcal/mol
+
+[rfd3_T100_m1_s2]
+  ✓ rfd3_T100_m1_s2: Zn=(0.78,0.76,-0.71), 7 maps
+  ✓ AD4Zn Vina rfd3_T100_m1_s2: -7.413 kcal/mol
+
+[rfd3_T100_m1_s3]
+  ✓ rfd3_T100_m1_s3: Zn=(-0.84,-0.97,-1.14), 7 maps
+  ✓ AD4Zn Vina rfd3_T100_m1_s3: -7.592 kcal/mol
+
+[rfd3_T100_m1_s4]
+  ✓ rfd3_T100_m1_s4: Zn=(0.03,-1.14,2.22), 7 maps
+  ✓ AD4Zn Vina rfd3_T100_m1_s4: -7.624 kcal/mol
+
+[rfd3_T100_m1_s5]
+  ✓ rfd3_T100_m1_s5: Zn=(-2.07,2.67,0.10), 7 maps
+  ✓ AD4Zn Vina rfd3_T100_m1_s5: -7.056 kcal/mol
+
+[rfd3_T100_m1_s6]
+  ✓ rfd3_T100_m1_s6: Zn=(1.57,-0.78,1.07), 7 maps
+  ✓ AD4Zn Vina rfd3_T100_m1_s6: -7.635 kcal/mol
+
+[rfd3_T100_m1_s7]
+  ✓ rfd3_T100_m1_s7: Zn=(-1.75,-1.44,1.53), 7 maps
+  ✓ AD4Zn Vina rfd3_T100_m1_s7: -8.45 kcal/mol
+
+[rfd3_cp_m0_s0]
+  ✓ rfd3_cp_m0_s0: Zn=(-0.53,-3.44,3.03), 7 maps
+  ✓ AD4Zn Vina rfd3_cp_m0_s0: -7.462 kcal/mol
+
+[rfd3_cp_m0_s1]
+  ✓ rfd3_cp_m0_s1: Zn=(1.11,-1.93,3.00), 7 maps
+  ✓ AD4Zn Vina rfd3_cp_m0_s1: -8.459 kcal/mol
+
+[rfd3_cp_m0_s2]
+  ✓ rfd3_cp_m0_s2: Zn=(-2.01,-0.32,3.11), 7 maps
+  ✓ AD4Zn Vina rfd3_cp_m0_s2: -7.944 kcal/mol
+
+[rfd3_cp_m0_s3]
+  ✓ rfd3_cp_m0_s3: Zn=(2.07,-1.44,-0.12), 7 maps
+  ✓ AD4Zn Vina rfd3_cp_m0_s3: -7.366 kcal/mol
+
+[rfd3_cp_m0_s4]
+  ✓ rfd3_cp_m0_s4: Zn=(0.17,-0.30,-1.59), 7 maps
+  ✓ AD4Zn Vina rfd3_cp_m0_s4: -7.492 kcal/mol
+
+[rfd3_cp_m0_s5]
+  ✓ rfd3_cp_m0_s5: Zn=(-1.56,-2.74,1.38), 7 maps
+  ✓ AD4Zn Vina rfd3_cp_m0_s5: -7.422 kcal/mol
+
+[rfd3_cp_m0_s6]
+  ✓ rfd3_cp_m0_s6: Zn=(0.14,-2.98,1.94), 7 maps
+  ✓ AD4Zn Vina rfd3_cp_m0_s6: -7.872 kcal/mol
+
+[rfd3_cp_m0_s7]
+  ✓ rfd3_cp_m0_s7: Zn=(-2.49,-1.17,3.23), 7 maps
+  ✓ AD4Zn Vina rfd3_cp_m0_s7: -7.969 kcal/mol
+
+[rfd3_cp_m1_s0]
+  ✓ rfd3_cp_m1_s0: Zn=(-1.25,-1.95,2.60), 7 maps
+  ✓ AD4Zn Vina rfd3_cp_m1_s0: -8.422 kcal/mol
+
+[rfd3_cp_m1_s1]
+  ✓ rfd3_cp_m1_s1: Zn=(-1.01,-1.17,-2.08), 7 maps
+  ✓ AD4Zn Vina rfd3_cp_m1_s1: -8.276 kcal/mol
+
+[rfd3_cp_m1_s2]
+  ✓ rfd3_cp_m1_s2: Zn=(1.35,-1.67,-1.39), 7 maps
+  ✓ AD4Zn Vina rfd3_cp_m1_s2: -7.419 kcal/mol
+
+[rfd3_cp_m1_s3]
+  ✓ rfd3_cp_m1_s3: Zn=(2.25,-0.80,-2.53), 7 maps
+  ✓ AD4Zn Vina rfd3_cp_m1_s3: -7.993 kcal/mol
+
+[rfd3_cp_m1_s4]
+  ✓ rfd3_cp_m1_s4: Zn=(-0.34,-2.54,-0.52), 7 maps
+  ✓ AD4Zn Vina rfd3_cp_m1_s4: -7.895 kcal/mol
+
+[rfd3_cp_m1_s5]
+  ✓ rfd3_cp_m1_s5: Zn=(2.32,-2.04,-1.34), 7 maps
+  ✓ AD4Zn Vina rfd3_cp_m1_s5: -6.95 kcal/mol
+
+[rfd3_cp_m1_s6]
+  ✓ rfd3_cp_m1_s6: Zn=(0.13,-2.16,-5.55), 7 maps
+  ✓ AD4Zn Vina rfd3_cp_m1_s6: -7.816 kcal/mol
+
+[rfd3_cp_m1_s7]
+  ✓ rfd3_cp_m1_s7: Zn=(0.40,0.73,-1.63), 7 maps
+  ✓ AD4Zn Vina rfd3_cp_m1_s7: -8.756 kcal/mol
+
+Summary → /global/home/hpc4763/RFdiffusion2/RFdiffusion3/pipeline_outputs/vina_docking_ad4zn/ad4zn_summary.json
+Job finished: Tue Jul 28 10:42:56 AM EDT 2026

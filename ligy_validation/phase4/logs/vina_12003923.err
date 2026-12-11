@@ -1,0 +1,16 @@
+/global/home/hpc4763/RFdiffusion2/ligy_validation/phase4/run_rmsd_vina.py:151: RuntimeWarning: Mean of empty slice.
+  return float(np.linalg.norm(a.mean(0) - b.mean(0)))
+/tmp/numpy_fix_vina_12003923/numpy/core/_methods.py:129: RuntimeWarning: invalid value encountered in scalar divide
+  ret = ret.dtype.type(ret / rcount)
+/global/home/hpc4763/RFdiffusion2/ligy_validation/phase4/run_rmsd_vina.py:151: RuntimeWarning: Mean of empty slice.
+  return float(np.linalg.norm(a.mean(0) - b.mean(0)))
+/tmp/numpy_fix_vina_12003923/numpy/core/_methods.py:129: RuntimeWarning: invalid value encountered in scalar divide
+  ret = ret.dtype.type(ret / rcount)
+/global/home/hpc4763/RFdiffusion2/ligy_validation/phase4/run_rmsd_vina.py:151: RuntimeWarning: Mean of empty slice.
+  return float(np.linalg.norm(a.mean(0) - b.mean(0)))
+/tmp/numpy_fix_vina_12003923/numpy/core/_methods.py:129: RuntimeWarning: invalid value encountered in scalar divide
+  ret = ret.dtype.type(ret / rcount)
+/global/home/hpc4763/RFdiffusion2/ligy_validation/phase4/run_rmsd_vina.py:151: RuntimeWarning: Mean of empty slice.
+  return float(np.linalg.norm(a.mean(0) - b.mean(0)))
+/tmp/numpy_fix_vina_12003923/numpy/core/_methods.py:129: RuntimeWarning: invalid value encountered in scalar divide
+  ret = ret.dtype.type(ret / rcount)

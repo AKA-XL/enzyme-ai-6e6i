@@ -1,0 +1,71 @@
+Job started: Mon Jul  6 10:25:04 PM EDT 2026
+Node: frnt110.frontenac.local
+vina:   AutoDock Vina 1.1.2 (May 11, 2011)
+obabel: No input file or format spec or possibly a misplaced option.
+Python: /cvmfs/soft.computecanada.ca/easybuild/software/2023/x86-64-v3/Compiler/gcccore/python/3.10.13/bin/python3
+Installing numpy 1.26.4 override to /tmp/numpy_fix_vina_12003923 ...
+esm 3.0.4+computecanada requires torch>=2.2.0, which is not installed.
+torchtext 0.18.0+computecanada requires torch>=2.3.0, which is not installed.
+torchvision 0.18.1+torch23.computecanada requires torch==2.3.1, which is not installed.
+numpy override active: 1.26.4 /tmp/numpy_fix_vina_12003923/numpy/__init__.py
+--- Running RMSD + Vina for LigY variants ---
+Reference ligand: 0 heavy atoms from pose_final.pdb
+Superposition target: 5VN5_chainC_clean.pdb
+Docking box center: -29.723, 15.556, -28.831
+
+
+=======================================================
+Processing: LigY_WT
+  Cα RMSD before superposition: 55.06 Å  (334 Cα)
+  Cα RMSD after  superposition: 5.88 Å
+  Chai-1 ligand atoms: 25  |  reference: 0
+  Atom count mismatch — centroid distance used: nan Å
+  Preparing receptor PDBQT...
+  Receptor: LigY_WT_receptor.pdbqt
+  Running Vina...
+  Vina best ΔG: -7.9 kcal/mol
+
+=======================================================
+Processing: LigY_S222A
+  Cα RMSD before superposition: 56.60 Å  (334 Cα)
+  Cα RMSD after  superposition: 5.42 Å
+  Chai-1 ligand atoms: 25  |  reference: 0
+  Atom count mismatch — centroid distance used: nan Å
+  Preparing receptor PDBQT...
+  Receptor: LigY_S222A_receptor.pdbqt
+  Running Vina...
+  Vina best ΔG: -6.4 kcal/mol
+
+=======================================================
+Processing: LigY_H223Q
+  Cα RMSD before superposition: 53.29 Å  (334 Cα)
+  Cα RMSD after  superposition: 5.80 Å
+  Chai-1 ligand atoms: 25  |  reference: 0
+  Atom count mismatch — centroid distance used: nan Å
+  Preparing receptor PDBQT...
+  Receptor: LigY_H223Q_receptor.pdbqt
+  Running Vina...
+  Vina best ΔG: -7.0 kcal/mol
+
+=======================================================
+Processing: LigY_R234K
+  Cα RMSD before superposition: 53.16 Å  (334 Cα)
+  Cα RMSD after  superposition: 7.69 Å
+  Chai-1 ligand atoms: 25  |  reference: 0
+  Atom count mismatch — centroid distance used: nan Å
+  Preparing receptor PDBQT...
+  Receptor: LigY_R234K_receptor.pdbqt
+  Running Vina...
+  Vina best ΔG: -7.3 kcal/mol
+
+=======================================================
+Results saved: phase4_results.json  |  phase4_results.tsv
+
+Summary:
+Variant           CαRMSD   LigRMSD     Vina ΔG
+--------------------------------------------------
+  LigY_WT             5.88       nan        -7.9 kcal/mol
+  LigY_S222A          5.42       nan        -6.4 kcal/mol
+  LigY_H223Q           5.8       nan        -7.0 kcal/mol
+  LigY_R234K          7.69       nan        -7.3 kcal/mol
+Job finished: Mon Jul  6 10:27:09 PM EDT 2026

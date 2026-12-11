@@ -1,0 +1,48 @@
+Job started: Tue Aug 25 02:36:02 AM EDT 2026
+Node: frnt131.frontenac.local
+Zn atom# 3492, His resids: [36, 141, 188]
+
+[1/6] Thermodynamics...
+  Steps: 5001, time 0.00–50.00 ns
+  Saved thermo_plot.png
+
+Loading trajectory...
+  Frames: 1000, residues: 242, time 0.050–50.0 ns
+
+[2/6] Backbone RMSD...
+  RMSD mean 1.55 ± 0.17 Å  Saved rmsd_plot.png
+  Removed stale rmsd_corrected.csv
+
+[3/6] RMSF...
+  Aligning trajectory in memory...
+  RMSF mean 0.75 ± 0.34 Å  Saved rmsf_plot.png
+
+[4/6] Radius of gyration...
+  Rg mean 17.15 ± 0.08 Å  Saved rg_plot.png
+
+[5/6] DSSP (may take a few minutes)...
+  DSSP: helix 57.7%  sheet 18.1%  Saved dssp_plot.png
+
+[6/6] Zn coordination angles...
+  His36–His141: 91.6° ± 4.3°
+  His36–His188: 172.6° ± 3.8°
+  His141–His188: 89.7° ± 4.0°
+  Saved zn_angles_plot.png
+
+All analyses complete. Output: /global/home/hpc4763/RFdiffusion2/namd_md/systems/6E6I_T100_d0_s3/analysis/
+
+Job finished: Tue Aug 25 02:36:40 AM EDT 2026
+Analysis outputs:
+total 1.2M
+-rw-------. 1 hpc4763 hpc4763  38K Aug 25 02:36 dssp_content.csv
+-rw-------. 1 hpc4763 hpc4763 191K Aug 25 02:36 dssp_plot.png
+-rw-------. 1 hpc4763 hpc4763  19K Aug 25 02:36 rg.csv
+-rw-------. 1 hpc4763 hpc4763 221K Aug 25 02:36 rg_plot.png
+-rw-------. 1 hpc4763 hpc4763  18K Aug 25 02:36 rmsd.csv
+-rw-------. 1 hpc4763 hpc4763 136K Aug 25 02:36 rmsd_plot.png
+-rw-------. 1 hpc4763 hpc4763 5.4K Aug 25 02:36 rmsf.csv
+-rw-------. 1 hpc4763 hpc4763 119K Aug 25 02:36 rmsf_plot.png
+-rw-------. 1 hpc4763 hpc4763 242K Aug 25 02:36 thermo.csv
+-rw-------. 1 hpc4763 hpc4763 314K Aug 25 02:36 thermo_plot.png
+-rw-------. 1 hpc4763 hpc4763  33K Aug 25 02:36 zn_angles.csv
+-rw-------. 1 hpc4763 hpc4763 285K Aug 25 02:36 zn_angles_plot.png

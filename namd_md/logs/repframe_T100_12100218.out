@@ -1,0 +1,43 @@
+Job started: Tue Aug 25 10:53:09 AM EDT 2026
+Node: frnt128.frontenac.local
+Loaded: 1000 frames  (0.050–50.0 ns)
+Active-site selection: (backbone) or (resname ZN2 and name ZN) or ((resid 36 or resid 141 or resid 188) and not name H*)
+Active-site atoms: 991
+  Pass 1  frame 0/1000
+  Pass 1  frame 200/1000
+  Pass 1  frame 400/1000
+  Pass 1  frame 600/1000
+  Pass 1  frame 800/1000
+  Mean active-site structure computed.
+  Pass 2  frame 0/1000
+  Pass 2  frame 200/1000
+  Pass 2  frame 400/1000
+  Pass 2  frame 600/1000
+  Pass 2  frame 800/1000
+
+  Representative frame : 167  (t = 8.40 ns)
+  RMSD to mean         : 1.7033 Å
+  Mean RMSD (all)      : 4.4313 Å
+  Frame 0 RMSD to mean : 5.8469 Å
+  Written: /global/home/hpc4763/RFdiffusion2/namd_md/systems/6E6I_T100_d0_s3/rep_frame.pdb
+
+Done.
+  pymol /global/home/hpc4763/RFdiffusion2/namd_md/systems/6E6I_T100_d0_s3/rep_frame.pdb
+
+Job finished: Tue Aug 25 10:53:35 AM EDT 2026
+Representative Frame — 6E6I_T100_d0_s3 (prod_v2.dcd)
+====================================================
+Frame index : 167
+Time        : 8.40 ns
+
+RMSD to ensemble mean (active-site): 1.7033 Å
+Mean RMSD across all frames         : 4.4313 Å
+Frame 0 RMSD to mean                : 5.8469 Å
+
+Active-site selection for RMSD:
+  backbone + Zn + His[36, 141, 188] heavy atoms
+
+Method: Kabsch backbone alignment + active-site RMSD to ensemble mean.
+Frame 0 RMSD != 0 because RMSD is vs. the time-averaged structure.
+
+Output PDB: /global/home/hpc4763/RFdiffusion2/namd_md/systems/6E6I_T100_d0_s3/rep_frame.pdb

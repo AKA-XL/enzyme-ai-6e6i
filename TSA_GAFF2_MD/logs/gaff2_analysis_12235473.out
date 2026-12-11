@@ -1,0 +1,85 @@
+Job started: Thu Sep 17 11:11:07 PM EDT 2026
+=== Setting up universes ===
+  rep1: 500 frames, last t=50.00 ns
+  rep2: 500 frames, last t=50.00 ns
+  rep3: 500 frames, last t=50.00 ns
+Plateau frames per rep: [251, 251, 251]
+
+=== Metric 1: RMSF ===
+  rep1: 251 plateau frames...
+    max RMSF=3.70 Å
+  rep2: 251 plateau frames...
+    max RMSF=3.10 Å
+  rep3: 251 plateau frames...
+    max RMSF=4.64 Å
+  Saved replicate_rmsf.csv
+
+=== Metric 2: Zn–O distances ===
+  rep1: 500 frames done
+  rep2: 500 frames done
+  rep3: 500 frames done
+  Saved replicate_zn_distances.csv
+
+=== Metric 3: H-bond occupancies ===
+  rep1: building donor pairs...
+    21119 donor–H pairs
+    200 frames processed
+    400 frames processed
+  rep1: O2=30.0%, O=6.8%, O1=100.0%, O3=40.6%, O4=95.6%
+  rep2: building donor pairs...
+    21119 donor–H pairs
+    200 frames processed
+    400 frames processed
+  rep2: O2=1.4%, O=85.6%, O1=99.6%, O3=95.0%, O4=92.0%
+  rep3: building donor pairs...
+    21119 donor–H pairs
+    200 frames processed
+    400 frames processed
+  rep3: O2=4.6%, O=20.4%, O1=88.0%, O3=93.8%, O4=84.2%
+  Saved replicate_hbond.csv
+
+=== Metric 4: Bidentate coordination population ===
+  rep1: bidentate=0.0%  O05(O2)=0.0%  O07(O)=100.0%  O08(O1)=0.0%  gem-diol-coord=0.0%
+  rep2: bidentate=97.2%  O05(O2)=100.0%  O07(O)=97.2%  O08(O1)=0.0%  gem-diol-coord=0.0%
+  rep3: bidentate=67.2%  O05(O2)=67.8%  O07(O)=99.4%  O08(O1)=0.0%  gem-diol-coord=0.0%
+  Saved replicate_bidentate.csv
+
+=== Plotting ===
+  Saved replicate_rmsf.png
+  Saved replicate_zn_distances.png
+  Saved replicate_hbond.png
+  Saved replicate_bidentate.png
+
+============================================================
+SUMMARY — GAFF2 TSA T100_d0_s3 (3 replicates)
+============================================================
+
+RMSF (plateau, t≥25 ns):
+  Mean: 1.244 ± 0.343 Å
+  Max RMSF at resid 1: 2.95 Å
+
+Zn–O distances (all frames, pooled):
+  Zn–O2/O05  (α-keto carbonyl): 2.52 ± 0.50 Å  (min=1.81 max=3.64)
+  Zn–O/O07   (carboxylate): 1.98 ± 0.16 Å  (min=1.73 max=3.29)
+  Zn–O1/O08  (carboxylate): 3.97 ± 0.13 Å  (min=3.73 max=4.83)
+  Zn–O3/O11  (gem-diol OH): 6.01 ± 0.61 Å  (min=4.80 max=8.36)
+  Zn–O4/O12  (gem-diol OH): 6.03 ± 1.03 Å  (min=4.00 max=9.04)
+
+H-bond occupancy (mean ± SD):
+  O05 (α-keto): 12.0 ± 12.8 %
+  O07 (COO⁻): 37.6 ± 34.4 %
+  O08 (COO⁻): 95.9 ± 5.6 %
+  O11 (gem-diol): 76.5 ± 25.4 %
+  O12 (gem-diol): 90.6 ± 4.8 %
+
+Coordination modes (mean ± SD):
+  Bidentate (O05+O07/O08): 54.8 ± 40.6 %
+  O05/O2 coord: 55.9 ± 41.7 %
+  O07/O coord: 98.9 ± 1.2 %
+  O08/O1 coord: 0.0 ± 0.0 %
+  Gem-diol O11/O12 coord: 0.0 ± 0.0 %
+
+Outputs in: /global/home/hpc4763/RFdiffusion2/TSA_GAFF2_MD/systems/T100_d0_s3/analysis
+Done.
+
+Job finished: Thu Sep 17 11:11:23 PM EDT 2026

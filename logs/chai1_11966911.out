@@ -1,0 +1,173 @@
+Job started: Tue Jun 16 12:43:44 AM EDT 2026
+Running on node: frnt154.frontenac.local
+Tue Jun 16 00:43:44 2026       
++-----------------------------------------------------------------------------------------+
+| NVIDIA-SMI 595.58.03              Driver Version: 595.58.03      CUDA Version: 13.2     |
++-----------------------------------------+------------------------+----------------------+
+| GPU  Name                 Persistence-M | Bus-Id          Disp.A | Volatile Uncorr. ECC |
+| Fan  Temp   Perf          Pwr:Usage/Cap |           Memory-Usage | GPU-Util  Compute M. |
+|                                         |                        |               MIG M. |
+|=========================================+========================+======================|
+|   0  NVIDIA A100-PCIE-40GB          On  |   00000000:01:00.0 Off |                    0 |
+| N/A   35C    P0             38W /  250W |       0MiB /  40960MiB |      0%      Default |
+|                                         |                        |             Disabled |
++-----------------------------------------+------------------------+----------------------+
+|   1  NVIDIA A100-PCIE-40GB          On  |   00000000:25:00.0 Off |                    0 |
+| N/A   35C    P0             35W /  250W |       0MiB /  40960MiB |      0%      Default |
+|                                         |                        |             Disabled |
++-----------------------------------------+------------------------+----------------------+
+|   2  NVIDIA A100-PCIE-40GB          On  |   00000000:41:00.0 Off |                    0 |
+| N/A   34C    P0             38W /  250W |       0MiB /  40960MiB |      0%      Default |
+|                                         |                        |             Disabled |
++-----------------------------------------+------------------------+----------------------+
+|   3  NVIDIA A100-PCIE-40GB          On  |   00000000:61:00.0 Off |                    0 |
+| N/A   32C    P0             36W /  250W |       0MiB /  40960MiB |      0%      Default |
+|                                         |                        |             Disabled |
++-----------------------------------------+------------------------+----------------------+
+|   4  NVIDIA A100-PCIE-40GB          On  |   00000000:81:00.0 Off |                    0 |
+| N/A   33C    P0             37W /  250W |       0MiB /  40960MiB |      0%      Default |
+|                                         |                        |             Disabled |
++-----------------------------------------+------------------------+----------------------+
+|   5  NVIDIA A100-PCIE-40GB          On  |   00000000:A1:00.0 Off |                    0 |
+| N/A   31C    P0             35W /  250W |       0MiB /  40960MiB |      0%      Default |
+|                                         |                        |             Disabled |
++-----------------------------------------+------------------------+----------------------+
+|   6  NVIDIA A100-PCIE-40GB          On  |   00000000:C1:00.0 Off |                    0 |
+| N/A   32C    P0             39W /  250W |       0MiB /  40960MiB |      0%      Default |
+|                                         |                        |             Disabled |
++-----------------------------------------+------------------------+----------------------+
+|   7  NVIDIA A100-PCIE-40GB          On  |   00000000:E1:00.0 Off |                    0 |
+| N/A   31C    P0             35W /  250W |       0MiB /  40960MiB |      0%      Default |
+|                                         |                        |             Disabled |
++-----------------------------------------+------------------------+----------------------+
+
++-----------------------------------------------------------------------------------------+
+| Processes:                                                                              |
+|  GPU   GI   CI              PID   Type   Process name                        GPU Memory |
+|        ID   ID                                                               Usage      |
+|=========================================================================================|
+|  No running processes found                                                             |
++-----------------------------------------------------------------------------------------+
+Python: /cvmfs/soft.computecanada.ca/easybuild/software/2023/x86-64-v3/Compiler/gcccore/python/3.10.13/bin/python3
+torch 2.3.1 | CUDA: True
+Running Chai-1 holo prediction for run key: crossprotomer
+HVS SMILES: [H]/C(C(=O)C(=O)[O-])=C(\C([H])C(=O)c1c([H])c([H])c([H])c([H])c1[H])C([H])([H])[H]
+
+Loaded 16 sequences from pipeline_outputs/6E6I_crossprotomer_designs.fasta
+
+[01/16] 6E6I_cp_d0_s0 (243 aa) — folding holo...
+Score=0.3885, writing output to /tmp/tmp0yoe620t/chai_out/pred.model_idx_0.cif
+Score=0.3939, writing output to /tmp/tmp0yoe620t/chai_out/pred.model_idx_1.cif
+Score=0.3691, writing output to /tmp/tmp0yoe620t/chai_out/pred.model_idx_2.cif
+Score=0.3805, writing output to /tmp/tmp0yoe620t/chai_out/pred.model_idx_3.cif
+Score=0.3925, writing output to /tmp/tmp0yoe620t/chai_out/pred.model_idx_4.cif
+ done (pLDDT_all=81.2, pLDDT_cat=74.0)
+[02/16] 6E6I_cp_d0_s1 (243 aa) — folding holo...
+Score=0.3964, writing output to /tmp/tmp1h4mhg7n/chai_out/pred.model_idx_0.cif
+Score=0.4079, writing output to /tmp/tmp1h4mhg7n/chai_out/pred.model_idx_1.cif
+Score=0.4019, writing output to /tmp/tmp1h4mhg7n/chai_out/pred.model_idx_2.cif
+Score=0.4186, writing output to /tmp/tmp1h4mhg7n/chai_out/pred.model_idx_3.cif
+Score=0.4084, writing output to /tmp/tmp1h4mhg7n/chai_out/pred.model_idx_4.cif
+ done (pLDDT_all=87.6, pLDDT_cat=81.5)
+[03/16] 6E6I_cp_d0_s2 (243 aa) — folding holo...
+Score=0.3262, writing output to /tmp/tmpl9yvhcgu/chai_out/pred.model_idx_0.cif
+Score=0.3312, writing output to /tmp/tmpl9yvhcgu/chai_out/pred.model_idx_1.cif
+Score=0.3270, writing output to /tmp/tmpl9yvhcgu/chai_out/pred.model_idx_2.cif
+Score=0.3343, writing output to /tmp/tmpl9yvhcgu/chai_out/pred.model_idx_3.cif
+Score=0.3277, writing output to /tmp/tmpl9yvhcgu/chai_out/pred.model_idx_4.cif
+ done (pLDDT_all=76.7, pLDDT_cat=68.6)
+[04/16] 6E6I_cp_d0_s3 (243 aa) — folding holo...
+Score=0.3477, writing output to /tmp/tmpcd92s17u/chai_out/pred.model_idx_0.cif
+Score=0.3502, writing output to /tmp/tmpcd92s17u/chai_out/pred.model_idx_1.cif
+Score=0.3619, writing output to /tmp/tmpcd92s17u/chai_out/pred.model_idx_2.cif
+Score=0.3599, writing output to /tmp/tmpcd92s17u/chai_out/pred.model_idx_3.cif
+Score=0.3871, writing output to /tmp/tmpcd92s17u/chai_out/pred.model_idx_4.cif
+ done (pLDDT_all=78.0, pLDDT_cat=71.0)
+[05/16] 6E6I_cp_d0_s4 (243 aa) — folding holo...
+Score=0.4431, writing output to /tmp/tmpa3g13ry6/chai_out/pred.model_idx_0.cif
+Score=0.4516, writing output to /tmp/tmpa3g13ry6/chai_out/pred.model_idx_1.cif
+Score=0.4729, writing output to /tmp/tmpa3g13ry6/chai_out/pred.model_idx_2.cif
+Score=0.4401, writing output to /tmp/tmpa3g13ry6/chai_out/pred.model_idx_3.cif
+Score=0.4726, writing output to /tmp/tmpa3g13ry6/chai_out/pred.model_idx_4.cif
+ done (pLDDT_all=83.4, pLDDT_cat=76.8)
+[06/16] 6E6I_cp_d0_s5 (243 aa) — folding holo...
+Score=0.3181, writing output to /tmp/tmpk4u8ufp6/chai_out/pred.model_idx_0.cif
+Score=0.3255, writing output to /tmp/tmpk4u8ufp6/chai_out/pred.model_idx_1.cif
+Score=0.3215, writing output to /tmp/tmpk4u8ufp6/chai_out/pred.model_idx_2.cif
+Score=0.3187, writing output to /tmp/tmpk4u8ufp6/chai_out/pred.model_idx_3.cif
+Score=0.3257, writing output to /tmp/tmpk4u8ufp6/chai_out/pred.model_idx_4.cif
+ done (pLDDT_all=76.1, pLDDT_cat=72.6)
+[07/16] 6E6I_cp_d0_s6 (243 aa) — folding holo...
+Score=0.3816, writing output to /tmp/tmp5aho2qjx/chai_out/pred.model_idx_0.cif
+Score=0.3823, writing output to /tmp/tmp5aho2qjx/chai_out/pred.model_idx_1.cif
+Score=0.3722, writing output to /tmp/tmp5aho2qjx/chai_out/pred.model_idx_2.cif
+Score=0.3942, writing output to /tmp/tmp5aho2qjx/chai_out/pred.model_idx_3.cif
+Score=0.3918, writing output to /tmp/tmp5aho2qjx/chai_out/pred.model_idx_4.cif
+ done (pLDDT_all=80.6, pLDDT_cat=74.1)
+[08/16] 6E6I_cp_d0_s7 (243 aa) — folding holo...
+Score=0.3074, writing output to /tmp/tmpqyciycdv/chai_out/pred.model_idx_0.cif
+Score=0.3036, writing output to /tmp/tmpqyciycdv/chai_out/pred.model_idx_1.cif
+Score=0.3049, writing output to /tmp/tmpqyciycdv/chai_out/pred.model_idx_2.cif
+Score=0.3148, writing output to /tmp/tmpqyciycdv/chai_out/pred.model_idx_3.cif
+Score=0.3141, writing output to /tmp/tmpqyciycdv/chai_out/pred.model_idx_4.cif
+ done (pLDDT_all=72.0, pLDDT_cat=67.3)
+[09/16] 6E6I_cp_d1_s0 (250 aa) — folding holo...
+Score=0.4422, writing output to /tmp/tmp20miv5m6/chai_out/pred.model_idx_0.cif
+Score=0.4426, writing output to /tmp/tmp20miv5m6/chai_out/pred.model_idx_1.cif
+Score=0.3823, writing output to /tmp/tmp20miv5m6/chai_out/pred.model_idx_2.cif
+Score=0.4395, writing output to /tmp/tmp20miv5m6/chai_out/pred.model_idx_3.cif
+Score=0.4415, writing output to /tmp/tmp20miv5m6/chai_out/pred.model_idx_4.cif
+ done (pLDDT_all=78.0, pLDDT_cat=69.9)
+[10/16] 6E6I_cp_d1_s1 (250 aa) — folding holo...
+Score=0.2086, writing output to /tmp/tmp0b217k3w/chai_out/pred.model_idx_0.cif
+Score=0.2091, writing output to /tmp/tmp0b217k3w/chai_out/pred.model_idx_1.cif
+Score=0.2008, writing output to /tmp/tmp0b217k3w/chai_out/pred.model_idx_2.cif
+Score=0.2059, writing output to /tmp/tmp0b217k3w/chai_out/pred.model_idx_3.cif
+Score=0.2080, writing output to /tmp/tmp0b217k3w/chai_out/pred.model_idx_4.cif
+ done (pLDDT_all=56.2, pLDDT_cat=50.0)
+[11/16] 6E6I_cp_d1_s2 (250 aa) — folding holo...
+Score=0.3459, writing output to /tmp/tmplzol85om/chai_out/pred.model_idx_0.cif
+Score=0.3436, writing output to /tmp/tmplzol85om/chai_out/pred.model_idx_1.cif
+Score=0.3388, writing output to /tmp/tmplzol85om/chai_out/pred.model_idx_2.cif
+Score=0.3392, writing output to /tmp/tmplzol85om/chai_out/pred.model_idx_3.cif
+Score=0.3393, writing output to /tmp/tmplzol85om/chai_out/pred.model_idx_4.cif
+ done (pLDDT_all=71.0, pLDDT_cat=59.0)
+[12/16] 6E6I_cp_d1_s3 (250 aa) — folding holo...
+Score=0.5048, writing output to /tmp/tmp0w7fqm63/chai_out/pred.model_idx_0.cif
+Score=0.4808, writing output to /tmp/tmp0w7fqm63/chai_out/pred.model_idx_1.cif
+Score=0.4436, writing output to /tmp/tmp0w7fqm63/chai_out/pred.model_idx_2.cif
+Score=0.4831, writing output to /tmp/tmp0w7fqm63/chai_out/pred.model_idx_3.cif
+Score=0.5058, writing output to /tmp/tmp0w7fqm63/chai_out/pred.model_idx_4.cif
+ done (pLDDT_all=87.1, pLDDT_cat=82.2)
+[13/16] 6E6I_cp_d1_s4 (250 aa) — folding holo...
+Score=0.2917, writing output to /tmp/tmp7qa_o12h/chai_out/pred.model_idx_0.cif
+Score=0.2904, writing output to /tmp/tmp7qa_o12h/chai_out/pred.model_idx_1.cif
+Score=0.2961, writing output to /tmp/tmp7qa_o12h/chai_out/pred.model_idx_2.cif
+Score=0.2899, writing output to /tmp/tmp7qa_o12h/chai_out/pred.model_idx_3.cif
+Score=0.2998, writing output to /tmp/tmp7qa_o12h/chai_out/pred.model_idx_4.cif
+ done (pLDDT_all=67.8, pLDDT_cat=56.2)
+[14/16] 6E6I_cp_d1_s5 (250 aa) — folding holo...
+Score=0.4092, writing output to /tmp/tmp4f9fmhlx/chai_out/pred.model_idx_0.cif
+Score=0.3949, writing output to /tmp/tmp4f9fmhlx/chai_out/pred.model_idx_1.cif
+Score=0.3974, writing output to /tmp/tmp4f9fmhlx/chai_out/pred.model_idx_2.cif
+Score=0.3927, writing output to /tmp/tmp4f9fmhlx/chai_out/pred.model_idx_3.cif
+Score=0.4024, writing output to /tmp/tmp4f9fmhlx/chai_out/pred.model_idx_4.cif
+ done (pLDDT_all=84.8, pLDDT_cat=75.1)
+[15/16] 6E6I_cp_d1_s6 (250 aa) — folding holo...
+Score=0.4418, writing output to /tmp/tmpjvmsx_17/chai_out/pred.model_idx_0.cif
+Score=0.4117, writing output to /tmp/tmpjvmsx_17/chai_out/pred.model_idx_1.cif
+Score=0.4370, writing output to /tmp/tmpjvmsx_17/chai_out/pred.model_idx_2.cif
+Score=0.4465, writing output to /tmp/tmpjvmsx_17/chai_out/pred.model_idx_3.cif
+Score=0.4406, writing output to /tmp/tmpjvmsx_17/chai_out/pred.model_idx_4.cif
+ done (pLDDT_all=82.3, pLDDT_cat=72.0)
+[16/16] 6E6I_cp_d1_s7 (250 aa) — folding holo...
+Score=0.3817, writing output to /tmp/tmp01ujsfba/chai_out/pred.model_idx_0.cif
+Score=0.3790, writing output to /tmp/tmp01ujsfba/chai_out/pred.model_idx_1.cif
+Score=0.3800, writing output to /tmp/tmp01ujsfba/chai_out/pred.model_idx_2.cif
+Score=0.3592, writing output to /tmp/tmp01ujsfba/chai_out/pred.model_idx_3.cif
+Score=0.3822, writing output to /tmp/tmp01ujsfba/chai_out/pred.model_idx_4.cif
+ done (pLDDT_all=81.7, pLDDT_cat=71.7)
+
+PDB files : pipeline_outputs/chai1_predictions_crossprotomer/
+Summary   : pipeline_outputs/chai1_predictions_crossprotomer/plddt_summary.json
+Job finished: Tue Jun 16 01:01:29 AM EDT 2026

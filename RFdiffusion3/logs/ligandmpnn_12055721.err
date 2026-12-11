@@ -1,0 +1,16 @@
+Traceback (most recent call last):
+  File "/global/home/hpc4763/RFdiffusion2/LigandMPNN/run.py", line 24, in <module>
+    from sc_utils import Packer, pack_side_chains
+  File "/global/home/hpc4763/RFdiffusion2/LigandMPNN/sc_utils.py", line 17, in <module>
+    from openfold.data.data_transforms import atom37_to_torsion_angles, make_atom14_masks
+  File "/global/home/hpc4763/RFdiffusion2/LigandMPNN/openfold/data/data_transforms.py", line 24, in <module>
+    from openfold.np import residue_constants as rc
+  File "/global/home/hpc4763/RFdiffusion2/LigandMPNN/openfold/np/__init__.py", line 11, in <module>
+    _modules = [(m, importlib.import_module("." + m, __name__)) for m in __all__]
+  File "/global/home/hpc4763/RFdiffusion2/LigandMPNN/openfold/np/__init__.py", line 11, in <listcomp>
+    _modules = [(m, importlib.import_module("." + m, __name__)) for m in __all__]
+  File "/cvmfs/soft.computecanada.ca/easybuild/software/2023/x86-64-v3/Compiler/gcccore/python/3.10.13/lib/python3.10/importlib/__init__.py", line 126, in import_module
+    return _bootstrap._gcd_import(name[level:], package, level)
+  File "/global/home/hpc4763/RFdiffusion2/LigandMPNN/openfold/np/residue_constants.py", line 24, in <module>
+    import tree
+ModuleNotFoundError: No module named 'tree'

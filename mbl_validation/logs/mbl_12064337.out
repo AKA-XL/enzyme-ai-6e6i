@@ -1,0 +1,188 @@
+====== MBL Docking Validation Pipeline ======
+Start: Wed Aug  5 12:42:08 AM EDT 2026
+Host:  frnt152.frontenac.local
+
+--- Step 1: Fetch PDB structures (skips existing) ---
+Fetching 11 structures from RCSB
+
+[NDM-1] (3SPU)
+  Already exists: 3SPU.pdb
+  OK  — 10 ZN atom(s) found
+[NDM-4] (4TYF)
+  Already exists: 4TYF.pdb
+  OK  — 2 ZN atom(s) found
+[VIM-2] (1KO3)
+  Already exists: 1KO3.pdb
+  OK  — 3 ZN atom(s) found
+[VIM-1] (5N5G)
+  Already exists: 5N5G.pdb
+  OK  — 3 ZN atom(s) found
+[IMP-1] (1DDK)
+  Already exists: 1DDK.pdb
+  OK  — 2 ZN atom(s) found
+[L1] (1SML)
+  Already exists: 1SML.pdb
+  OK  — 2 ZN atom(s) found
+[BcII] (1BMC)
+  Already exists: 1BMC.pdb
+  OK  — 1 ZN atom(s) found
+[SPM-1] (2FHX)
+  Already exists: 2FHX.pdb
+  OK  — 2 ZN atom(s) found
+[GIM-1] (2YNT)
+  Already exists: 2YNT.pdb
+  OK  — 6 ZN atom(s) found
+[CcrA] (1ZNB)
+  Already exists: 1ZNB.pdb
+  OK  — 4 ZN atom(s) found
+[VIM-4] (2WHG)
+  Already exists: 2WHG.pdb
+  OK  — 4 ZN atom(s) found
+
+============================================================
+Downloaded and validated: 11/11
+Ready for docking: ['NDM-1', 'NDM-4', 'VIM-2', 'VIM-1', 'IMP-1', 'L1', 'BcII', 'SPM-1', 'GIM-1', 'CcrA', 'VIM-4']
+
+--- Step 2: Prepare receptors (skips already-prepared) ---
+
+[NDM-1] (3SPU) — already prepared, skipping
+
+[NDM-4] (4TYF) — already prepared, skipping
+
+[VIM-2] (1KO3) — already prepared, skipping
+
+[VIM-1] (5N5G) — already prepared, skipping
+
+[IMP-1] (1DDK) — already prepared, skipping
+
+[L1] (1SML) — already prepared, skipping
+
+[BcII] (1BMC) — already prepared, skipping
+
+[SPM-1] (2FHX) — already prepared, skipping
+
+[GIM-1] (2YNT) — already prepared, skipping
+
+[CcrA] (1ZNB) — already prepared, skipping
+
+[VIM-4] (2WHG) — already prepared, skipping
+
+Prepared: 0/11 receptors → /global/home/hpc4763/RFdiffusion2/mbl_validation/data/docking/prep_summary.json
+
+--- Step 3: Prepare nitrocefin ---
+Generating 3D coordinates (MMFF94) ...
+  SDF written: /global/home/hpc4763/RFdiffusion2/mbl_validation/data/ligand/nitrocefin.sdf
+Converting to PDBQT (Gasteiger charges) ...
+  PDBQT written: /global/home/hpc4763/RFdiffusion2/mbl_validation/data/ligand/nitrocefin.pdbqt
+  AD4 atom types: A C HD N OA S Zd
+  Types file: /global/home/hpc4763/RFdiffusion2/mbl_validation/data/ligand/nitrocefin_atom_types.txt
+
+Nitrocefin PDBQT: 37 heavy atoms — ready for docking
+
+--- Step 4: Run docking (Vina + AD4Zn, all variants) ---
+
+[NDM-1]
+    Vina best mode: -8.15 kcal/mol
+    AD4Zn best mode: -8.708 kcal/mol
+
+[NDM-4]
+    Vina best mode: -8.626 kcal/mol
+    AD4Zn best mode: -10.58 kcal/mol
+
+[VIM-2]
+    Vina best mode: -7.908 kcal/mol
+    AD4Zn best mode: -9.103 kcal/mol
+
+[VIM-1]
+    Vina best mode: -10.5 kcal/mol
+    AD4Zn best mode: -11.32 kcal/mol
+
+[IMP-1]
+    Vina best mode: -7.541 kcal/mol
+    AD4Zn best mode: -8.501 kcal/mol
+
+[L1]
+    Vina best mode: -7.631 kcal/mol
+    AD4Zn best mode: -10.32 kcal/mol
+
+[BcII]
+    Vina best mode: -6.982 kcal/mol
+    AD4Zn best mode: -8.237 kcal/mol
+
+[SPM-1]
+    Vina best mode: -6.064 kcal/mol
+    AD4Zn best mode: -10.04 kcal/mol
+
+[GIM-1]
+    Vina best mode: -7.274 kcal/mol
+    AD4Zn best mode: -12.82 kcal/mol
+
+[CcrA]
+    Vina best mode: -7.603 kcal/mol
+    AD4Zn best mode: -8.384 kcal/mol
+
+[VIM-4]
+    Vina best mode: -6.819 kcal/mol
+    AD4Zn best mode: -9.81 kcal/mol
+
+Docking summary → /global/home/hpc4763/RFdiffusion2/mbl_validation/data/docking/docking_summary.json
+Vina successes: 11/11
+AD4Zn successes: 11/11
+
+--- Step 5: Spearman correlation ---
+Loaded 11 variants (min confidence: LOW)
+  Plot → /global/home/hpc4763/RFdiffusion2/mbl_validation/results/vina_spearman.png
+  Plot → /global/home/hpc4763/RFdiffusion2/mbl_validation/results/ad4zn_spearman.png
+
+Report → /global/home/hpc4763/RFdiffusion2/mbl_validation/results/spearman_report.md
+
+============================================================
+# MBL Docking Validation — Spearman ρ Report
+
+Minimum confidence filter: **LOW**
+Total variants with docking results: 11
+
+## Correlation Results
+
+| Metric | n | Spearman ρ | p-value | Interpretation |
+|--------|---|------------|---------|----------------|
+| Vina_dG vs log₁₀(KM) | 11 | +0.333 | 0.318 | positive correlation (unexpected) |
+| AD4Zn_dG vs log₁₀(KM) | 11 | +0.200 | 0.555 | weak/no correlation |
+
+## Per-Variant Results
+
+| Variant | Class | KM (µM) | log₁₀(KM) | Vina_dG | AD4Zn_dG | Confidence |
+|---------|-------|---------|-----------|---------|----------|------------|
+| NDM-1 | B1 | 4.0 | 0.602 | -8.15 | -8.71 | HIGH |
+| NDM-4 | B1 | 5.0 | 0.699 | -8.63 | -10.58 | MEDIUM |
+| CcrA | B1 | 7.0 | 0.845 | -7.60 | -8.38 | MEDIUM |
+| SPM-1 | B1 | 13.0 | 1.114 | -6.06 | -10.04 | MEDIUM |
+| L1 | B3 | 22.0 | 1.342 | -7.63 | -10.32 | HIGH |
+| GIM-1 | B1 | 40.0 | 1.602 | -7.27 | -12.82 | MEDIUM |
+| VIM-2 | B1 | 105.0 | 2.021 | -7.91 | -9.10 | HIGH |
+| VIM-1 | B1 | 120.0 | 2.079 | -10.50 | -11.32 | MEDIUM |
+| VIM-4 | B1 | 120.0 | 2.079 | -6.82 | -9.81 | MEDIUM |
+| IMP-1 | B1 | 130.0 | 2.114 | -7.54 | -8.50 | HIGH |
+| BcII | B1 | 200.0 | 2.301 | -6.98 | -8.24 | HIGH |
+
+## Interpretation Guide
+
+- **Expected sign**: negative ρ — lower docking ΔG (more negative) should correlate
+  with lower KM (tighter binding / more reactive substrate).
+- **AD4Zn vs Vina**: if ρ(AD4Zn) < ρ(Vina), AD4Zn's Zn-aware force field provides
+  better discrimination for binuclear zinc active sites.
+- **|ρ| > 0.6, p < 0.05**: strong validation; docking scores are predictive.
+- **|ρ| < 0.3**: docking fails to discriminate — consider checking Zd placement,
+  box centering, or that KM values reflect true affinities.
+
+## Notes
+
+- KM values from literature (see mbl_kinetics.csv). Verify LOW/MEDIUM confidence
+  entries against the SKiD database (doi:10.1038/s41597-025-05829-5).
+- Box centered on ZN centroid of crystal structure (25 Å per side).
+- Remove LOW confidence variants and rerun for a cleaner correlation.
+
+Data CSV → /global/home/hpc4763/RFdiffusion2/mbl_validation/results/spearman_data.csv
+
+====== Done: Wed Aug  5 01:01:40 AM EDT 2026 ======
+Results: /global/home/hpc4763/RFdiffusion2/mbl_validation/results/spearman_report.md

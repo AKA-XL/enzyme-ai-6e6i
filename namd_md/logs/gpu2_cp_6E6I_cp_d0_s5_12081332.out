@@ -1,0 +1,893 @@
+Job started: $(date)
+Node: $(hostname)
+NVIDIA A100-SXM4-40GB, 40960 MiB
+NVIDIA A100-SXM4-40GB, 40960 MiB
+NVIDIA A100-SXM4-40GB, 40960 MiB
+NVIDIA A100-SXM4-40GB, 40960 MiB
+NVIDIA A100-SXM4-40GB, 40960 MiB
+NVIDIA A100-SXM4-40GB, 40960 MiB
+NVIDIA A100-SXM4-40GB, 40960 MiB
+NVIDIA A100-SXM4-40GB, 40960 MiB
+Design: 6E6I_cp_d0_s5  restart_step=9800000  remaining=15200000
+
+Charm++: standalone mode (not using charmrun)
+Charm++> Running in Multicore mode: 8 threads (PEs)
+Charm++> Using recursive bisection (scheme 3) for topology aware partitions
+Converse/Charm++ Commit ID: 
+CharmLB> Load balancer assumes all CPUs are same.
+Charm++> cpu affinity enabled. 
+Charm++> Running on 1 hosts (2 sockets x 4 cores x 1 PUs = 8-way SMP)
+Charm++> cpu topology info is gathered in 0.001 seconds.
+Info: Built with CUDA version 11080
+Pe 1 physical rank 1 will use CUDA device of pe 4
+Pe 3 physical rank 3 will use CUDA device of pe 4
+Pe 0 physical rank 0 will use CUDA device of pe 4
+Pe 2 physical rank 2 will use CUDA device of pe 4
+Pe 5 physical rank 5 will use CUDA device of pe 4
+Pe 6 physical rank 6 will use CUDA device of pe 4
+Pe 7 physical rank 7 will use CUDA device of pe 4
+Pe 4 physical rank 4 binding to CUDA device 0 on frnt191.frontenac.local: 'NVIDIA A100-SXM4-40GB'  Mem: 40440MB  Rev: 8.0  PCI: 0:87:0
+CharmLB> Load balancing instrumentation for communication is off.
+Info: NAMD 3.0.2 for Linux-x86_64-multicore-CUDA
+Info: 
+Info: Please visit http://www.ks.uiuc.edu/Research/namd/
+Info: for updates, documentation, and support information.
+Info: 
+Info: Please cite Phillips et al., J. Chem. Phys. 153:044130 (2020) doi:10.1063/5.0014475
+Info: in all publications reporting results obtained with NAMD.
+Info: 
+Info: Based on Charm++/Converse 80000 for multicore-linux-x86_64-gcc
+Info: Built Wed Aug 27 15:48:11 CDT 2025 by dhardy on athine.ks.uiuc.edu
+Info: 1 NAMD  3.0.2  Linux-x86_64-multicore-CUDA  8    frnt191.frontenac.local  hpc4763
+Info: Running on 8 processors, 1 nodes, 1 physical nodes.
+Info: CPU topology information available.
+Info: Charm++/Converse parallel runtime startup completed at 3.0301 s
+CkLoopLib is used in SMP with simple dynamic scheduling (converse-level notification)
+Info: 0 MB of memory in use based on /proc/self/stat
+Info: Configuration file is /global/home/hpc4763/RFdiffusion2/namd_md/systems/6E6I_cp_d0_s5/prod_gpu.conf
+Info: Changed directory to /global/home/hpc4763/RFdiffusion2/namd_md/systems/6E6I_cp_d0_s5
+TCL: Suspending until startup complete.
+Info: EXTENDED SYSTEM FILE   /global/home/hpc4763/RFdiffusion2/namd_md/systems/6E6I_cp_d0_s5/prod.restart.xsc
+Info: Tuning parameters to improve GPU-resident performance
+Warning: Keeping margin at user-specified value 2
+Warning: Performance might be improved by increasing margin size to >= 4
+Warning: The Langevin gamma parameters differ over the particles,
+Warning: requiring extra work per step to constrain rigid bonds.
+Warning: The parameter fullElectFrequency now defaults to nonbondedFreq (1) rather than stepsPerCycle.
+Warning: Disabling lonepair support due to incompatability with GPU-resident.
+Info: Running with GPU-resident mode
+Info: SIMULATION PARAMETERS:
+Info: TIMESTEP               1
+Info: NUMBER OF STEPS        15200000
+Info: STEPS PER CYCLE        20
+Info: PERIODIC CELL BASIS 1  65.2076 0 0
+Info: PERIODIC CELL BASIS 2  0 71.355 0
+Info: PERIODIC CELL BASIS 3  0 0 66.6626
+Info: PERIODIC CELL CENTER   0.3785 -1.641 1.257
+Info: WRAPPING WATERS AROUND PERIODIC BOUNDARIES ON OUTPUT.
+Info: WRAPPING TO IMAGE NEAREST TO PERIODIC CELL CENTER.
+Info: LOAD BALANCER  Centralized
+Info: LOAD BALANCING STRATEGY  New Load Balancers -- DEFAULT
+Info: LDB PERIOD             4000 steps
+Info: FIRST LDB TIMESTEP     100
+Info: LAST LDB TIMESTEP     -1
+Info: LDB BACKGROUND SCALING 1
+Info: HOM BACKGROUND SCALING 1
+Info: PME BACKGROUND SCALING 1
+Info: MIN ATOMS PER PATCH    40
+Info: EMPTY PATCH LOAD       40 ATOMS
+Info: VELOCITY FILE          /global/home/hpc4763/RFdiffusion2/namd_md/systems/6E6I_cp_d0_s5/prod.restart.vel
+Info: CENTER OF MASS MOVING INITIALLY? NO
+Info: DIELECTRIC             1
+Info: EXCLUDE                SCALED ONE-FOUR
+Info: 1-4 ELECTROSTATICS SCALED BY 1
+Info: MODIFIED 1-4 VDW PARAMETERS WILL BE USED
+Info: DCD FILENAME           /global/home/hpc4763/RFdiffusion2/namd_md/systems/6E6I_cp_d0_s5/prod_gpu.dcd
+Info: DCD FREQUENCY          25000
+Info: DCD FIRST STEP         9825000
+Info: DCD FILE WILL CONTAIN UNIT CELL DATA
+Info: XST FILENAME           /global/home/hpc4763/RFdiffusion2/namd_md/systems/6E6I_cp_d0_s5/prod_gpu.xst
+Info: XST FREQUENCY          50000
+Info: NO VELOCITY DCD OUTPUT
+Info: NO FORCE DCD OUTPUT
+Info: OUTPUT FILENAME        /global/home/hpc4763/RFdiffusion2/namd_md/systems/6E6I_cp_d0_s5/prod_gpu
+Info: BINARY OUTPUT FILES WILL BE USED
+Info: RESTART FILENAME       /global/home/hpc4763/RFdiffusion2/namd_md/systems/6E6I_cp_d0_s5/prod_gpu.restart
+Info: RESTART FREQUENCY      50000
+Info: BINARY RESTART FILES WILL BE USED
+Info: SWITCHING ACTIVE
+Info: SWITCHING ON           10
+Info: SWITCHING OFF          12
+Info: PAIRLIST DISTANCE      14
+Info: PAIRLIST SHRINK RATE   0.01
+Info: PAIRLIST GROW RATE     0.01
+Info: PAIRLIST TRIGGER       0.3
+Info: PAIRLISTS PER CYCLE    2
+Info: PAIRLISTS ENABLED
+Info: MARGIN                 2
+Info: HYDROGEN GROUP CUTOFF  2.5
+Info: PATCH DIMENSION        18.5
+Info: ENERGY OUTPUT STEPS    5000
+Info: ENERGY EVALUATION STEPS    5000
+Info: OUTPUT ENERGY PRECISION 4
+Info: CROSSTERM ENERGY INCLUDED IN DIHEDRAL
+Info: TIMING OUTPUT STEPS    50000
+Info: COLLECTIVE VARIABLES CALCULATION REQUESTED
+Info: COLLECTIVE VARIABLES CONFIGURATION   /global/home/hpc4763/RFdiffusion2/namd_md/systems/6E6I_cp_d0_s5/zn_colvars.conf
+Info: LANGEVIN DYNAMICS ACTIVE
+Info: LANGEVIN TEMPERATURE   298
+Info: LANGEVIN USING BBK INTEGRATOR
+Info: LANGEVIN DAMPING COEFFICIENT IS 1 INVERSE PS
+Info: LANGEVIN DYNAMICS NOT APPLIED TO HYDROGENS
+Warning: Option useGroupPressure is being enabled due to pressure control with rigidBonds.
+Info: LANGEVIN PISTON PRESSURE CONTROL ACTIVE
+Info:        TARGET PRESSURE IS 1.01325 BAR
+Info:     OSCILLATION PERIOD IS 200 FS
+Info:             DECAY TIME IS 100 FS
+Info:     PISTON TEMPERATURE IS 298 K
+Info:       PRESSURE CONTROL IS GROUP-BASED
+Info:    INITIAL STRAIN RATE IS -1.21278e-05 -1.21278e-05 -1.21278e-05
+Info:       CELL FLUCTUATION IS ISOTROPIC
+Info: PARTICLE MESH EWALD (PME) ACTIVE
+Info: PME TOLERANCE               1e-06
+Info: PME EWALD COEFFICIENT       0.257952
+Info: PME INTERPOLATION ORDER     4
+Info: PME GRID DIMENSIONS         72 72 72
+Info: PME MAXIMUM GRID SPACING    1
+Info: PME CALCULATION WILL BE PERFORMED ON GPU
+Info: FULL ELECTROSTATIC EVALUATION FREQUENCY      1
+Info: USING VERLET I (r-RESPA) MTS SCHEME.
+Info: C1 SPLITTING OF LONG RANGE ELECTROSTATICS
+Info: PLACING ATOMS IN PATCHES BY HYDROGEN GROUPS
+Info: RIGID BONDS TO HYDROGEN : ALL
+Info:         ERROR TOLERANCE : 1e-05
+Info:          MAX ITERATIONS : 100
+Info: RIGID WATER USING SETTLE ALGORITHM
+Info: RANDOM NUMBER SEED     1786936599
+Info: USE HYDROGEN BONDS?    NO
+Info: COORDINATE PDB         /global/home/hpc4763/RFdiffusion2/namd_md/systems/6E6I_cp_d0_s5/ionized.pdb
+Info: STRUCTURE FILE         /global/home/hpc4763/RFdiffusion2/namd_md/systems/6E6I_cp_d0_s5/ionized.psf
+Info: PARAMETER file: CHARMM format! 
+Info: PARAMETERS             /global/home/hpc4763/RFdiffusion2/namd_md/toppar/par_all36_prot.prm
+Info: PARAMETERS             /global/home/hpc4763/RFdiffusion2/namd_md/toppar/par_water_ions.prm
+Info: PARAMETERS             /global/home/hpc4763/RFdiffusion2/namd_md/toppar/par_hvs.prm
+Info: USING ARITHMETIC MEAN TO COMBINE L-J SIGMA PARAMETERS
+Info: BINARY COORDINATES     /global/home/hpc4763/RFdiffusion2/namd_md/systems/6E6I_cp_d0_s5/prod.restart.coor
+Info: FIRST TIMESTEP         9800000
+Info: SUMMARY OF PARAMETERS:
+Info: 145 BONDS
+Info: 371 ANGLES
+Info: 702 DIHEDRAL
+Info: 46 IMPROPER
+Info: 6 CROSSTERM
+Info: 76 VDW
+Info: 3 VDW_PAIRS
+Info: 0 NBTHOLE_PAIRS
+Info: TIME FOR READING PSF FILE: 0.194209
+Info: Reading pdb file /global/home/hpc4763/RFdiffusion2/namd_md/systems/6E6I_cp_d0_s5/ionized.pdb
+Info: TIME FOR READING PDB FILE: 0.0582859
+Info: 
+Info: ****************************
+Info: STRUCTURE SUMMARY:
+Info: 31885 ATOMS
+Info: 22490 BONDS
+Info: 16172 ANGLES
+Info: 9904 DIHEDRALS
+Info: 685 IMPROPERS
+Info: 243 CROSSTERMS
+Info: 0 EXCLUSIONS
+Info: 29946 RIGID BONDS
+Info: 65709 DEGREES OF FREEDOM
+Info: 11299 HYDROGEN GROUPS
+Info: 4 ATOMS IN LARGEST HYDROGEN GROUP
+Info: 11299 MIGRATION GROUPS
+Info: 4 ATOMS IN LARGEST MIGRATION GROUP
+Info: TOTAL MASS = 197059 amu
+Info: TOTAL CHARGE = -0.00209683 e
+Info: MASS DENSITY = 1.05499 g/cm^3
+Info: ATOM DENSITY = 0.102797 atoms/A^3
+Info: *****************************
+Info: Reading from binary file /global/home/hpc4763/RFdiffusion2/namd_md/systems/6E6I_cp_d0_s5/prod.restart.coor
+Info: 
+Info: Entering startup at 3.3061 s, 0 MB of memory in use
+Info: Startup phase 0 took 0.000162578 s, 0 MB of memory in use
+Info: ADDED 48440 IMPLICIT EXCLUSIONS
+Info: Startup phase 1 took 0.0119177 s, 0 MB of memory in use
+Info: NONBONDED TABLE R-SQUARED SPACING: 0.0625
+Info: NONBONDED TABLE SIZE: 769 POINTS
+Info: INCONSISTENCY IN FAST TABLE ENERGY VS FORCE: 0.000325096 AT 11.9556
+Info: INCONSISTENCY IN SCOR TABLE ENERGY VS FORCE: 0.000324844 AT 11.9556
+Info: INCONSISTENCY IN VDWA TABLE ENERGY VS FORCE: 0.0040507 AT 0.251946
+Info: INCONSISTENCY IN VDWB TABLE ENERGY VS FORCE: 0.00150189 AT 0.251946
+Info: Startup phase 2 took 0.000571303 s, 0 MB of memory in use
+Info: Startup phase 3 took 0.000108495 s, 0 MB of memory in use
+Info: Startup phase 4 took 0.000174691 s, 0 MB of memory in use
+Info: Startup phase 5 took 0.000112644 s, 0 MB of memory in use
+Info: PATCH GRID IS 3 (PERIODIC) BY 3 (PERIODIC) BY 3 (PERIODIC)
+Info: PATCH GRID IS 1-AWAY BY 1-AWAY BY 1-AWAY
+Info: Reading from binary file /global/home/hpc4763/RFdiffusion2/namd_md/systems/6E6I_cp_d0_s5/prod.restart.vel
+Info: REMOVING COM VELOCITY -0.0196802 -0.0384151 0.00460571
+Info: LARGEST PATCH (4) HAS 1238 ATOMS
+Info: TORUS A SIZE 1 USING 0
+Info: TORUS B SIZE 1 USING 0
+Info: TORUS C SIZE 1 USING 0
+Info: TORUS MINIMAL MESH SIZE IS 1 BY 1 BY 1
+Info: Placed 100% of base nodes on same physical node as patch
+Info: Startup phase 6 took 0.0166226 s, 0 MB of memory in use
+Info: Use 3D box decompostion in PME FFT.
+Info: PME using 1 x 1 x 1 pencil grid for FFT and reciprocal sum.
+Info: Startup phase 7 took 0.000376794 s, 0 MB of memory in use
+Info: Updated CUDA force table with 4096 elements.
+Info: Updated CUDA LJ table with 76 x 76 elements.
+Info: Startup phase 8 took 0.00121674 s, 0 MB of memory in use
+Info: Startup phase 9 took 0.000109678 s, 0 MB of memory in use
+Info: Startup phase 10 took 8.7375e-05 s, 0 MB of memory in use
+Info: Startup phase 11 took 0.00642219 s, 0 MB of memory in use
+LDB: Central LB being created...
+Info: Startup phase 12 took 0.0876848 s, 0 MB of memory in use
+Info: CREATING 639 COMPUTE OBJECTS
+colvars: ----------------------------------------------------------------------
+colvars: Initializing the collective variables module, version 2024-06-04 (patch 1).
+colvars: Please cite Fiorin et al, Mol Phys 2013:
+colvars:   https://doi.org/10.1080/00268976.2013.813594
+colvars: as well as all other papers listed below for individual features used.
+colvars: This version was built with the C++11 standard or higher.
+colvars: Summary of compile-time features available in this build:
+colvars:   - SMP parallelism: enabled (num. threads = 8)
+colvars:   - Lepton custom functions: available
+colvars:   - Tcl interpreter: available
+colvars: Redefining the Tcl "cv" command to the new script interface.
+colvars: Using NAMD interface, version "2023-12-05".
+colvars: ----------------------------------------------------------------------
+colvars: Reading new configuration from file "/global/home/hpc4763/RFdiffusion2/namd_md/systems/6E6I_cp_d0_s5/zn_colvars.conf":
+colvars: # units = "" [default]
+colvars: # smp = on [default]
+colvars: # colvarsTrajFrequency = 100 [default]
+colvars: # colvarsRestartFrequency = 50000 [default]
+colvars: # scriptedColvarForces = off [default]
+colvars: # scriptingAfterBiases = off [default]
+colvars: # sourceTclFile = "" [default]
+colvars: ----------------------------------------------------------------------
+colvars:   Initializing a new collective variable.
+colvars:   # name = "Zn_HSD10_NE2"
+colvars:   Initializing a new "distance" component.
+colvars:     # name = "" [default]
+colvars:     # componentCoeff = 1 [default]
+colvars:     # componentExp = 1 [default]
+colvars:     # period = 0 [default]
+colvars:     # wrapAround = 0 [default]
+colvars:     # forceNoPBC = off [default]
+colvars:     # scalable = on [default]
+colvars:       Initializing atom group "group1".
+colvars:       # name = "" [default]
+colvars:       # centerToOrigin = off [default]
+colvars:       # centerToReference = off [default]
+colvars:       # rotateToReference = off [default]
+colvars:       # atomsOfGroup = "" [default]
+colvars:       # indexGroup = "" [default]
+colvars:       # psfSegID =  [default]
+colvars:       # atomsFile = "" [default]
+colvars:       # dummyAtom = ( 0 , 0 , 0 ) [default]
+colvars:       # enableFitGradients = on [default]
+colvars:       Enabling scalable calculation for group "group1".
+colvars:       # printAtomIDs = off [default]
+colvars:       Atom group "group1" defined with 1 atoms requested: total mass = 65.37, total charge = 2.
+colvars:       Initializing atom group "group2".
+colvars:       # name = "" [default]
+colvars:       # centerToOrigin = off [default]
+colvars:       # centerToReference = off [default]
+colvars:       # rotateToReference = off [default]
+colvars:       # atomsOfGroup = "" [default]
+colvars:       # indexGroup = "" [default]
+colvars:       # psfSegID =  [default]
+colvars:       # atomsFile = "" [default]
+colvars:       # dummyAtom = ( 0 , 0 , 0 ) [default]
+colvars:       # enableFitGradients = on [default]
+colvars:       Enabling scalable calculation for group "group2".
+colvars:       # printAtomIDs = off [default]
+colvars:       Atom group "group2" defined with 1 atoms requested: total mass = 14.007, total charge = -0.7.
+colvars:     # oneSiteSystemForce = off [default]
+colvars:     # oneSiteTotalForce = off [default]
+colvars:   All components initialized.
+colvars:   # timeStepFactor = 1 [default]
+colvars:   # width = 1 [default]
+colvars:   # lowerBoundary = 0 [default]
+colvars:   # upperBoundary = 1 [default]
+colvars:   # hardLowerBoundary = on [default]
+colvars:   # hardUpperBoundary = off [default]
+colvars:   # expandBoundaries = off [default]
+colvars:   # extendedLagrangian = off [default]
+colvars:   # outputValue = on [default]
+colvars:   # outputVelocity = off [default]
+colvars:   # outputTotalForce = off [default]
+colvars:   # outputAppliedForce = off [default]
+colvars:   # subtractAppliedForce = off [default]
+colvars:   # runAve = off [default]
+colvars:   # corrFunc = off [default]
+colvars: ----------------------------------------------------------------------
+colvars:   Initializing a new collective variable.
+colvars:   # name = "Zn_HSD43_NE2"
+colvars:   Initializing a new "distance" component.
+colvars:     # name = "" [default]
+colvars:     # componentCoeff = 1 [default]
+colvars:     # componentExp = 1 [default]
+colvars:     # period = 0 [default]
+colvars:     # wrapAround = 0 [default]
+colvars:     # forceNoPBC = off [default]
+colvars:     # scalable = on [default]
+colvars:       Initializing atom group "group1".
+colvars:       # name = "" [default]
+colvars:       # centerToOrigin = off [default]
+colvars:       # centerToReference = off [default]
+colvars:       # rotateToReference = off [default]
+colvars:       # atomsOfGroup = "" [default]
+colvars:       # indexGroup = "" [default]
+colvars:       # psfSegID =  [default]
+colvars:       # atomsFile = "" [default]
+colvars:       # dummyAtom = ( 0 , 0 , 0 ) [default]
+colvars:       # enableFitGradients = on [default]
+colvars:       Enabling scalable calculation for group "group1".
+colvars:       # printAtomIDs = off [default]
+colvars:       Atom group "group1" defined with 1 atoms requested: total mass = 65.37, total charge = 2.
+colvars:       Initializing atom group "group2".
+colvars:       # name = "" [default]
+colvars:       # centerToOrigin = off [default]
+colvars:       # centerToReference = off [default]
+colvars:       # rotateToReference = off [default]
+colvars:       # atomsOfGroup = "" [default]
+colvars:       # indexGroup = "" [default]
+colvars:       # psfSegID =  [default]
+colvars:       # atomsFile = "" [default]
+colvars:       # dummyAtom = ( 0 , 0 , 0 ) [default]
+colvars:       # enableFitGradients = on [default]
+colvars:       Enabling scalable calculation for group "group2".
+colvars:       # printAtomIDs = off [default]
+colvars:       Atom group "group2" defined with 1 atoms requested: total mass = 14.007, total charge = -0.7.
+colvars:     # oneSiteSystemForce = off [default]
+colvars:     # oneSiteTotalForce = off [default]
+colvars:   All components initialized.
+colvars:   # timeStepFactor = 1 [default]
+colvars:   # width = 1 [default]
+colvars:   # lowerBoundary = 0 [default]
+colvars:   # upperBoundary = 1 [default]
+colvars:   # hardLowerBoundary = on [default]
+colvars:   # hardUpperBoundary = off [default]
+colvars:   # expandBoundaries = off [default]
+colvars:   # extendedLagrangian = off [default]
+colvars:   # outputValue = on [default]
+colvars:   # outputVelocity = off [default]
+colvars:   # outputTotalForce = off [default]
+colvars:   # outputAppliedForce = off [default]
+colvars:   # subtractAppliedForce = off [default]
+colvars:   # runAve = off [default]
+colvars:   # corrFunc = off [default]
+colvars: ----------------------------------------------------------------------
+colvars:   Initializing a new collective variable.
+colvars:   # name = "Zn_HSD140_NE2"
+colvars:   Initializing a new "distance" component.
+colvars:     # name = "" [default]
+colvars:     # componentCoeff = 1 [default]
+colvars:     # componentExp = 1 [default]
+colvars:     # period = 0 [default]
+colvars:     # wrapAround = 0 [default]
+colvars:     # forceNoPBC = off [default]
+colvars:     # scalable = on [default]
+colvars:       Initializing atom group "group1".
+colvars:       # name = "" [default]
+colvars:       # centerToOrigin = off [default]
+colvars:       # centerToReference = off [default]
+colvars:       # rotateToReference = off [default]
+colvars:       # atomsOfGroup = "" [default]
+colvars:       # indexGroup = "" [default]
+colvars:       # psfSegID =  [default]
+colvars:       # atomsFile = "" [default]
+colvars:       # dummyAtom = ( 0 , 0 , 0 ) [default]
+colvars:       # enableFitGradients = on [default]
+colvars:       Enabling scalable calculation for group "group1".
+colvars:       # printAtomIDs = off [default]
+colvars:       Atom group "group1" defined with 1 atoms requested: total mass = 65.37, total charge = 2.
+colvars:       Initializing atom group "group2".
+colvars:       # name = "" [default]
+colvars:       # centerToOrigin = off [default]
+colvars:       # centerToReference = off [default]
+colvars:       # rotateToReference = off [default]
+colvars:       # atomsOfGroup = "" [default]
+colvars:       # indexGroup = "" [default]
+colvars:       # psfSegID =  [default]
+colvars:       # atomsFile = "" [default]
+colvars:       # dummyAtom = ( 0 , 0 , 0 ) [default]
+colvars:       # enableFitGradients = on [default]
+colvars:       Enabling scalable calculation for group "group2".
+colvars:       # printAtomIDs = off [default]
+colvars:       Atom group "group2" defined with 1 atoms requested: total mass = 14.007, total charge = -0.7.
+colvars:     # oneSiteSystemForce = off [default]
+colvars:     # oneSiteTotalForce = off [default]
+colvars:   All components initialized.
+colvars:   # timeStepFactor = 1 [default]
+colvars:   # width = 1 [default]
+colvars:   # lowerBoundary = 0 [default]
+colvars:   # upperBoundary = 1 [default]
+colvars:   # hardLowerBoundary = on [default]
+colvars:   # hardUpperBoundary = off [default]
+colvars:   # expandBoundaries = off [default]
+colvars:   # extendedLagrangian = off [default]
+colvars:   # outputValue = on [default]
+colvars:   # outputVelocity = off [default]
+colvars:   # outputTotalForce = off [default]
+colvars:   # outputAppliedForce = off [default]
+colvars:   # subtractAppliedForce = off [default]
+colvars:   # runAve = off [default]
+colvars:   # corrFunc = off [default]
+colvars: ----------------------------------------------------------------------
+colvars: Collective variables initialized, 3 in total.
+colvars: ----------------------------------------------------------------------
+colvars:   Initializing a new "harmonic" instance.
+colvars:   # name = "harmonic1" [default]
+colvars:   # colvars = { Zn_HSD10_NE2, Zn_HSD43_NE2, Zn_HSD140_NE2 }
+colvars:   # stepZeroData = off [default]
+colvars:   # outputEnergy = off [default]
+colvars:   # outputFreq = 50000 [default]
+colvars:   # timeStepFactor = 1 [default]
+colvars:   # writeTISamples = off [default]
+colvars:   # writeTIPMF = off [default]
+colvars:   # centers = { 2.1, 2.1, 2.1 }
+colvars:   # targetCenters = { 2.1, 2.1, 2.1 } [default]
+colvars:   # outputCenters = off [default]
+colvars:   # forceConstant = 20
+colvars:   # decoupling = off [default]
+colvars:   # targetForceConstant = -1 [default]
+colvars:   The force constant for colvar "Zn_HSD10_NE2" will be rescaled to 20 according to the specified width (1).
+colvars:   The force constant for colvar "Zn_HSD43_NE2" will be rescaled to 20 according to the specified width (1).
+colvars:   The force constant for colvar "Zn_HSD140_NE2" will be rescaled to 20 according to the specified width (1).
+colvars: ----------------------------------------------------------------------
+colvars: Collective variables biases initialized, 1 in total.
+colvars: ----------------------------------------------------------------------
+colvars: Collective variables module (re)initialized.
+colvars: ----------------------------------------------------------------------
+colvars: Updating NAMD interface:
+colvars: updating atomic data (0 atoms).
+colvars: updating group data (4 scalable groups, 4 atoms in total).
+colvars: updating grid object data (0 grid objects in total).
+colvars: 
+colvars: SUMMARY OF COLVARS FEATURES USED SO FAR AND THEIR CITATIONS:
+colvars: 
+colvars: - Colvars module:
+colvars: - Colvars-NAMD interface:
+colvars: - Harmonic colvar bias implementation:
+colvars: - Optimal rotation via flexible fitting:
+colvars: - distance colvar component:
+colvars:   Fiorin2013 https://doi.org/10.1080/00268976.2013.813594
+colvars: 
+colvars: - NAMD engine:
+colvars: - Scalable center-of-mass computation (NAMD):
+colvars:   Phillips2020 https://doi.org/10.1063/5.0014475
+colvars: 
+colvars: updating target temperature (T = 298 K).
+colvars: Current simulation parameters: initial step = 0, integration timestep = 1
+colvars: Updating atomic parameters (masses, charges, etc).
+colvars: Re-initialized atom group for variable "Zn_HSD10_NE2":0/0. 1 atoms: total mass = 65.37, total charge = 2.
+colvars: Re-initialized atom group for variable "Zn_HSD10_NE2":0/1. 1 atoms: total mass = 14.007, total charge = -0.7.
+colvars: Re-initialized atom group for variable "Zn_HSD43_NE2":0/0. 1 atoms: total mass = 65.37, total charge = 2.
+colvars: Re-initialized atom group for variable "Zn_HSD43_NE2":0/1. 1 atoms: total mass = 14.007, total charge = -0.7.
+colvars: Re-initialized atom group for variable "Zn_HSD140_NE2":0/0. 1 atoms: total mass = 65.37, total charge = 2.
+colvars: Re-initialized atom group for variable "Zn_HSD140_NE2":0/1. 1 atoms: total mass = 14.007, total charge = -0.7.
+colvars: The restart output state file will be "/global/home/hpc4763/RFdiffusion2/namd_md/systems/6E6I_cp_d0_s5/prod_gpu.restart.colvars.state".
+colvars: The final output state file will be "/global/home/hpc4763/RFdiffusion2/namd_md/systems/6E6I_cp_d0_s5/prod_gpu.colvars.state".
+colvars: Setting initial step number from MD engine: 9800000
+Info: Found 300 unique exclusion lists needing 948 bytes
+Info: useSync: 0 useProxySync: 0
+Info: Startup phase 13 took 0.1639 s, 0 MB of memory in use
+Info: Startup phase 14 took 0.00024268 s, 0 MB of memory in use
+Info: Startup phase 15 took 9.5862e-05 s, 0 MB of memory in use
+Info: Finished startup at 3.5959 s, 0 MB of memory in use
+
+colvars: Updating NAMD interface:
+colvars: updating atomic data (0 atoms).
+colvars: updating group data (4 scalable groups, 4 atoms in total).
+colvars: updating grid object data (0 grid objects in total).
+colvars: updating target temperature (T = 298 K).
+colvars: Current simulation parameters: initial step = 9800000, integration timestep = 1
+colvars: Updating atomic parameters (masses, charges, etc).
+colvars: Re-initialized atom group for variable "Zn_HSD10_NE2":0/0. 1 atoms: total mass = 65.37, total charge = 2.
+colvars: Re-initialized atom group for variable "Zn_HSD10_NE2":0/1. 1 atoms: total mass = 14.007, total charge = -0.7.
+colvars: Re-initialized atom group for variable "Zn_HSD43_NE2":0/0. 1 atoms: total mass = 65.37, total charge = 2.
+colvars: Re-initialized atom group for variable "Zn_HSD43_NE2":0/1. 1 atoms: total mass = 14.007, total charge = -0.7.
+colvars: Re-initialized atom group for variable "Zn_HSD140_NE2":0/0. 1 atoms: total mass = 65.37, total charge = 2.
+colvars: Re-initialized atom group for variable "Zn_HSD140_NE2":0/1. 1 atoms: total mass = 14.007, total charge = -0.7.
+colvars: The restart output state file will be "/global/home/hpc4763/RFdiffusion2/namd_md/systems/6E6I_cp_d0_s5/prod_gpu.restart.colvars.state".
+colvars: Synchronizing (emptying the buffer of) trajectory file "/global/home/hpc4763/RFdiffusion2/namd_md/systems/6E6I_cp_d0_s5/prod_gpu.colvars.traj".
+ETITLE:      TS           BOND          ANGLE          DIHED          IMPRP               ELECT            VDW       BOUNDARY           MISC        KINETIC               TOTAL           TEMP      POTENTIAL       TOTALAVG        TEMPAVG            PRESSURE      GPRESSURE         VOLUME       PRESSAVG      GPRESSAVG
+
+ENERGY: 9800000       790.9778      2149.5774      2050.5856       133.2726        -119939.2548      8941.8286         0.0000         0.5961     19419.1298         -86453.2868       297.4372   -105872.4166    -86453.2868       297.4372            101.1541       104.5434    310174.0399       101.1541       104.5434
+
+OPENING EXTENDED SYSTEM TRAJECTORY FILE
+Info: Initial time: 8 CPUs 0.00315421 s/step 27.392 ns/day 0 MB memory
+Info: Initial time: 8 CPUs 0.00122403 s/step 70.5863 ns/day 0 MB memory
+Info: Initial time: 8 CPUs 0.00116049 s/step 74.4511 ns/day 0 MB memory
+Info: Benchmark time: 8 CPUs 0.00113644 s/step 76.0269 ns/day 0 MB memory
+Info: Benchmark time: 8 CPUs 0.00114957 s/step 75.1586 ns/day 0 MB memory
+Info: Benchmark time: 8 CPUs 0.00112762 s/step 76.6217 ns/day 0 MB memory
+Info: Benchmark time: 8 CPUs 0.00113242 s/step 76.2968 ns/day 0 MB memory
+Info: Benchmark time: 8 CPUs 0.00113182 s/step 76.3374 ns/day 0 MB memory
+Info: Benchmark time: 8 CPUs 0.00113087 s/step 76.4015 ns/day 0 MB memory
+ENERGY: 9805000       771.7690      2196.2638      2060.6598       137.2184        -120557.8982      9000.2937         0.0000         0.4905     19494.0339         -86897.1691       298.5845   -106391.2030    -86675.2280       298.0108            141.7047       147.3421    309427.8121       121.4294       125.9428
+
+ENERGY: 9810000       728.5449      2088.6704      2034.2660       138.5786        -120015.1920      8809.0639         0.0000         1.1032     19509.8414         -86705.1235       298.8266   -106214.9650    -86685.1931       298.2828            -72.9165       -67.3768    309441.2162        56.6474        61.5029
+
+ENERGY: 9815000       756.9474      2125.6240      2047.4338       147.1544        -120096.8058      8832.4801         0.0000         0.7032     19203.3956         -86983.0674       294.1329   -106186.4630    -86759.6617       297.2453            150.5626       150.6139    307966.1764        80.1262        83.7806
+
+ENERGY: 9820000       761.6892      2087.8633      2059.8780       113.7652        -120178.4069      8798.6410         0.0000         0.3453     19698.7995         -86657.4255       301.7208   -106356.2250    -86739.2145       298.1404           -120.3162      -120.3611    311107.5496        40.0378        42.9523
+
+ENERGY: 9825000       785.1209      2021.1256      2058.8388       134.8948        -120081.8447      8849.1156         0.0000         0.5724     19473.0807         -86759.0958       298.2636   -106232.1766    -86742.5280       298.1609           -159.4575      -159.7932    310942.0796         6.7885         9.1614
+
+OPENING COORDINATE DCD FILE
+WRITING COORDINATES TO DCD FILE /global/home/hpc4763/RFdiffusion2/namd_md/systems/6E6I_cp_d0_s5/prod_gpu.dcd AT STEP 9825000
+The last position output (seq=9825000) takes 0.007 seconds, 0.000 MB of memory in use
+ENERGY: 9830000       765.9084      2111.7473      2044.9653       142.7071        -119809.4139      8888.4787         0.0000         0.5209     19457.4877         -86397.5986       298.0247   -105855.0863    -86693.2524       298.1415             18.3087        24.2147    310457.7295         8.4343        11.3118
+
+ENERGY: 9835000       757.8095      2127.1628      2071.1996       141.3464        -120083.2658      8887.7450         0.0000         0.2691     19452.8748         -86644.8585       297.9541   -106097.7333    -86687.2032       298.1180            -86.5307       -82.8992    310021.4140        -3.4363        -0.4645
+
+ENERGY: 9840000       768.3481      2130.8621      2043.9479       122.8695        -119782.9630      8656.0155         0.0000         0.4831     19304.8017         -86755.6352       295.6861   -106060.4368    -86694.8067       297.8478           -138.3334      -135.8478    310295.1158       -18.4249       -15.5071
+
+ENERGY: 9845000       777.8507      2077.5087      2016.7172       122.1218        -119570.0562      8520.4620         0.0000         0.4296     19308.2753         -86746.6908       295.7393   -106054.9661    -86699.9951       297.6370           -288.9817      -286.7172    310394.1220       -45.4806       -42.6281
+
+colvars: Synchronizing (emptying the buffer of) trajectory file "/global/home/hpc4763/RFdiffusion2/namd_md/systems/6E6I_cp_d0_s5/prod_gpu.colvars.traj".
+colvars: Saving collective variables state to "/global/home/hpc4763/RFdiffusion2/namd_md/systems/6E6I_cp_d0_s5/prod_gpu.restart.colvars.state".
+TIMING: 9850000  CPU: 58.9305, 0.00113245/step  Wall: 57.4865, 0.00114239/step, 75.6309 ns/days, 1.69772 hours remaining, 0.000000 MB of memory in use.
+PERFORMANCE: 9850000  averaging 75.6309 ns/day, 0.00114239 sec/step with standard deviation 0
+ETITLE:      TS           BOND          ANGLE          DIHED          IMPRP               ELECT            VDW       BOUNDARY           MISC        KINETIC               TOTAL           TEMP      POTENTIAL       TOTALAVG        TEMPAVG            PRESSURE      GPRESSURE         VOLUME       PRESSAVG      GPRESSAVG
+
+ENERGY: 9850000       765.0746      2104.3238      2061.1313       112.7101        -120162.7900      8894.7349         0.0000         1.3817     19370.3156         -86853.1179       296.6895   -106223.4336    -86713.9154       297.5508             65.3128        68.5629    310025.0283       -35.4085       -32.5199
+
+WRITING EXTENDED SYSTEM TO RESTART FILE AT STEP 9850000
+WRITING COORDINATES TO DCD FILE /global/home/hpc4763/RFdiffusion2/namd_md/systems/6E6I_cp_d0_s5/prod_gpu.dcd AT STEP 9850000
+WRITING COORDINATES TO RESTART FILE AT STEP 9850000
+FINISHED WRITING RESTART COORDINATES
+The last position output (seq=9850000) takes 0.009 seconds, 0.000 MB of memory in use
+WRITING VELOCITIES TO RESTART FILE AT STEP 9850000
+FINISHED WRITING RESTART VELOCITIES
+The last velocity output (seq=9850000) takes 0.004 seconds, 0.000 MB of memory in use
+ENERGY: 9855000       736.9425      2091.0003      2040.5240       122.2926        -120422.3565      8996.5486         0.0000         0.1850     19487.1753         -86947.6881       298.4794   -106434.8634    -86733.3964       297.6282            -15.1466        -9.4131    309607.1616       -33.7200       -30.5943
+
+ENERGY: 9860000       754.7998      2118.0456      2072.8441       122.0037        -120301.2920      8871.6236         0.0000         0.6466     19319.4245         -87041.9040       295.9100   -106361.3285    -86757.1278       297.4961           -174.4376      -178.4098    311285.7287       -44.5444       -41.9647
+
+ENERGY: 9865000       729.3177      1992.1589      2052.0216       108.8489        -120219.0382      8982.4419         0.0000         0.7227     19349.4393         -87004.0872       296.3698   -106353.5265    -86774.7677       297.4156            -57.9103       -57.7695    310276.9653       -45.4991       -43.0936
+
+ENERGY: 9870000       771.4033      2058.6322      2030.2087       115.4015        -120332.5181      8770.4482         0.0000         0.1350     19453.8643         -87132.4248       297.9692   -106586.2891    -86798.6115       297.4525           -356.5980      -352.7031    309819.7346       -66.2390       -63.7343
+
+ENERGY: 9875000       781.8476      2059.3717      2041.9673       127.8226        -120463.1622      8937.2042         0.0000         0.4058     19553.0123         -86961.5307       299.4878   -106514.5431    -86808.7940       297.5797           -233.7597      -232.9541    310271.0195       -76.7091       -74.3105
+
+WRITING COORDINATES TO DCD FILE /global/home/hpc4763/RFdiffusion2/namd_md/systems/6E6I_cp_d0_s5/prod_gpu.dcd AT STEP 9875000
+The last position output (seq=9875000) takes 0.002 seconds, 0.000 MB of memory in use
+ENERGY: 9880000       729.7642      2089.4410      2039.1545       129.5901        -120200.7124      8831.7739         0.0000         0.2846     19530.9601         -86849.7440       299.1501   -106380.7042    -86811.2028       297.6721             36.7666        42.0046    310520.7318       -70.0340       -67.4684
+
+ENERGY: 9885000       755.9381      2084.6522      2041.5001       136.6276        -120174.9851      8944.9432         0.0000         0.5566     19171.2050         -87039.5623       293.6398   -106210.7673    -86823.8895       297.4481            -26.9469       -27.9161    310494.7508       -67.6403       -65.2711
+
+ENERGY: 9890000       799.9197      2027.6691      2070.6095       129.6412        -119923.8146      8702.5117         0.0000         0.7334     19771.9533         -86420.7767       302.8413   -106192.7301    -86802.6730       297.7319           -149.0804      -140.1864    309703.4702       -71.9266       -69.2140
+
+ENERGY: 9895000       749.4167      1989.3710      2050.8715       137.2800        -120342.7342      9114.6959         0.0000         0.4202     19247.4513         -87053.2275       294.8077   -106300.6788    -86815.2007       297.5857            157.7731       157.6586    310240.3132       -60.4416       -57.8704
+
+colvars: Synchronizing (emptying the buffer of) trajectory file "/global/home/hpc4763/RFdiffusion2/namd_md/systems/6E6I_cp_d0_s5/prod_gpu.colvars.traj".
+colvars: Saving collective variables state to "/global/home/hpc4763/RFdiffusion2/namd_md/systems/6E6I_cp_d0_s5/prod_gpu.restart.colvars.state".
+TIMING: 9900000  CPU: 115.755, 0.00113649/step  Wall: 114.646, 0.00114319/step, 75.5778 ns/days, 1.68303 hours remaining, 0.000000 MB of memory in use.
+PERFORMANCE: 9900000  averaging 75.6043 ns/day, 0.00114279 sec/step with standard deviation 5.6735e-07
+ETITLE:      TS           BOND          ANGLE          DIHED          IMPRP               ELECT            VDW       BOUNDARY           MISC        KINETIC               TOTAL           TEMP      POTENTIAL       TOTALAVG        TEMPAVG            PRESSURE      GPRESSURE         VOLUME       PRESSAVG      GPRESSAVG
+
+ENERGY: 9900000       739.3717      2056.7622      2025.5345       139.1371        -119866.6993      8734.3954         0.0000         0.7050     19341.3264         -86829.4669       296.2455   -106170.7933    -86834.0097       297.5261            -43.7571       -36.3354    310567.4989       -67.6872       -64.9143
+
+WRITING EXTENDED SYSTEM TO RESTART FILE AT STEP 9900000
+WRITING COORDINATES TO DCD FILE /global/home/hpc4763/RFdiffusion2/namd_md/systems/6E6I_cp_d0_s5/prod_gpu.dcd AT STEP 9900000
+WRITING COORDINATES TO RESTART FILE AT STEP 9900000
+FINISHED WRITING RESTART COORDINATES
+The last position output (seq=9900000) takes 0.009 seconds, 0.000 MB of memory in use
+WRITING VELOCITIES TO RESTART FILE AT STEP 9900000
+FINISHED WRITING RESTART VELOCITIES
+The last velocity output (seq=9900000) takes 0.006 seconds, 0.000 MB of memory in use
+ENERGY: 9905000       762.4943      2092.6141      2048.9227       127.8748        -120686.5762      9251.7112         0.0000         0.3797     19506.6606         -86895.9188       298.7779   -106402.5793    -86833.9472       297.5358            242.6738       246.4365    310821.2219       -62.6388       -59.9596
+
+ENERGY: 9910000       730.5685      2057.6124      2065.2633       127.7384        -120405.4503      9055.8834         0.0000         1.2951     19421.6695         -86945.4199       297.4761   -106367.0894    -86845.9620       297.4683             54.2158        50.1857    308978.9931       -56.2821       -54.0815
+
+ENERGY: 9915000       749.3578      2109.0598      2051.4629       117.5312        -120115.1325      8916.3637         0.0000         0.1714     19442.9308         -86728.2551       297.8018   -106171.1858    -86833.2214       297.6517             69.1442        74.7235    309188.9339       -60.3531       -57.8760
+
+ENERGY: 9920000       751.8676      2186.2235      2030.5324       122.2353        -119983.4662      8797.2931         0.0000         0.1824     19325.1532         -86769.9788       295.9978   -106095.1320    -86838.8491       297.3656            -21.9946       -22.8727    310327.7979       -55.4370       -53.0016
+
+ENERGY: 9925000       760.0395      2100.3857      2058.7007       119.7736        -120504.8322      9029.1161         0.0000         0.7011     19258.2789         -87177.8366       294.9735   -106436.1155    -86859.7861       297.2011             68.8546        67.9363    309854.6226       -44.0214       -41.6151
+
+WRITING COORDINATES TO DCD FILE /global/home/hpc4763/RFdiffusion2/namd_md/systems/6E6I_cp_d0_s5/prod_gpu.dcd AT STEP 9925000
+The last position output (seq=9925000) takes 0.002 seconds, 0.000 MB of memory in use
+ENERGY: 9930000       737.4617      2107.5871      2035.4832       128.3901        -120269.9380      9020.5173         0.0000         0.7012     19436.5326         -86803.2647       297.7038   -106239.7974    -86880.0694       297.1850             32.1655        27.9040    310968.5819       -43.3285       -41.4306
+
+ENERGY: 9935000       764.1248      2042.7763      2057.2336       122.3662        -119940.4718      8623.2474         0.0000         0.3163     19445.5577         -86884.8495       297.8420   -106330.4072    -86892.0690       297.1794           -355.8056      -350.9654    310174.2403       -56.7923       -54.8339
+
+ENERGY: 9940000       772.6683      2070.7097      2033.4179       130.6696        -120250.3456      8937.3817         0.0000         0.8508     19488.1221         -86816.5255       298.4939   -106304.6476    -86895.1135       297.3198            -17.5305       -13.9541    310042.8148       -50.7521       -48.7392
+
+ENERGY: 9945000       736.7792      2124.3941      2024.7247       119.2339        -120409.4643      8917.4591         0.0000         0.3566     19602.5975         -86883.9192       300.2473   -106486.5167    -86901.9749       297.5452             14.7775        11.8492    311557.7550       -35.5642       -33.8109
+
+colvars: Synchronizing (emptying the buffer of) trajectory file "/global/home/hpc4763/RFdiffusion2/namd_md/systems/6E6I_cp_d0_s5/prod_gpu.colvars.traj".
+colvars: Saving collective variables state to "/global/home/hpc4763/RFdiffusion2/namd_md/systems/6E6I_cp_d0_s5/prod_gpu.restart.colvars.state".
+TIMING: 9950000  CPU: 172.441, 0.00113372/step  Wall: 171.718, 0.00114143/step, 75.6942 ns/days, 1.66459 hours remaining, 0.000000 MB of memory in use.
+PERFORMANCE: 9950000  averaging 75.6343 ns/day, 0.00114234 sec/step with standard deviation 8.80287e-07
+ETITLE:      TS           BOND          ANGLE          DIHED          IMPRP               ELECT            VDW       BOUNDARY           MISC        KINETIC               TOTAL           TEMP      POTENTIAL       TOTALAVG        TEMPAVG            PRESSURE      GPRESSURE         VOLUME       PRESSAVG      GPRESSAVG
+
+ENERGY: 9950000       782.8278      2096.8515      2066.4232       133.7601        -120139.3826      8910.5728         0.0000         0.4187     19555.3938         -86593.1347       299.5243   -106148.5285    -86888.9757       297.6870            -19.2215       -14.4612    310901.4312       -39.7909       -37.9621
+
+WRITING EXTENDED SYSTEM TO RESTART FILE AT STEP 9950000
+WRITING COORDINATES TO DCD FILE /global/home/hpc4763/RFdiffusion2/namd_md/systems/6E6I_cp_d0_s5/prod_gpu.dcd AT STEP 9950000
+WRITING COORDINATES TO RESTART FILE AT STEP 9950000
+FINISHED WRITING RESTART COORDINATES
+The last position output (seq=9950000) takes 0.007 seconds, 0.000 MB of memory in use
+WRITING VELOCITIES TO RESTART FILE AT STEP 9950000
+FINISHED WRITING RESTART VELOCITIES
+The last velocity output (seq=9950000) takes 0.004 seconds, 0.000 MB of memory in use
+ENERGY: 9955000       776.4626      2103.5467      2055.8015       134.6907        -119883.9461      8860.3255         0.0000         0.4760     19373.2485         -86579.3946       296.7345   -105952.6430    -86870.5611       297.5997           -123.1629      -121.9708    311119.8369       -45.1917       -43.5900
+
+ENERGY: 9960000       779.4092      2031.5656      2024.6858       130.3521        -120233.2062      9013.7902         0.0000         0.5436     19591.0424         -86661.8173       300.0703   -106252.8597    -86851.5567       297.8077             42.9811        45.3564    309779.1905       -34.3208       -32.4017
+
+ENERGY: 9965000       792.1865      2090.0860      2047.8843       114.2054        -119999.8325      8933.3368         0.0000         0.4911     19417.2346         -86604.4078       297.4082   -106021.6424    -86831.5728       297.8596            -43.7848       -47.2460    310356.0615       -33.6145       -31.8755
+
+ENERGY: 9970000       763.5767      2123.0917      2043.8651       144.9006        -120329.1431      9018.9147         0.0000         0.1513     19416.8276         -86817.8153       297.4019   -106234.6429    -86815.8423       297.8313            168.5667       164.9835    309576.4004        -7.3563        -5.9912
+
+ENERGY: 9975000       744.6233      2080.9243      2061.6060       118.0659        -120431.0320      9002.8610         0.0000         0.6866     19183.6865         -87238.5785       293.8310   -106422.2649    -86829.6947       297.5484            114.6520       110.9978    310052.3034        10.0643        11.2064
+
+WRITING COORDINATES TO DCD FILE /global/home/hpc4763/RFdiffusion2/namd_md/systems/6E6I_cp_d0_s5/prod_gpu.dcd AT STEP 9975000
+The last position output (seq=9975000) takes 0.002 seconds, 0.000 MB of memory in use
+ENERGY: 9980000       780.3417      2108.2380      2057.0965       137.0830        -120000.3300      8860.7092         0.0000         0.1898     19438.5448         -86618.1272       297.7346   -106056.6719    -86818.1138       297.4777             47.1086        50.9689    311556.6890        10.5814        11.6546
+
+ENERGY: 9985000       761.0476      2100.0247      2018.9704       135.0047        -120540.6739      9078.9781         0.0000         1.0561     19624.4335         -86821.1588       300.5818   -106445.5922    -86807.1937       297.8248             91.6068        93.3902    311003.2983        16.5091        17.7199
+
+ENERGY: 9990000       730.0451      2125.2744      2015.9023       125.5648        -120240.1883      8839.7968         0.0000         0.2211     19466.3350         -86937.0489       298.1602   -106403.3838    -86833.0073       297.5907             29.3650        32.4836    309176.4143        25.4314        26.3534
+
+ENERGY: 9995000       717.3543      2041.7862      2050.7823       141.5724        -119983.2750      8712.5162         0.0000         0.3240     19324.6983         -86994.2413       295.9908   -106318.9396    -86830.0580       297.6499           -255.2238      -243.2349    309999.7537         4.7815         6.3088
+
+colvars: Synchronizing (emptying the buffer of) trajectory file "/global/home/hpc4763/RFdiffusion2/namd_md/systems/6E6I_cp_d0_s5/prod_gpu.colvars.traj".
+colvars: Saving collective variables state to "/global/home/hpc4763/RFdiffusion2/namd_md/systems/6E6I_cp_d0_s5/prod_gpu.restart.colvars.state".
+TIMING: 10000000  CPU: 229.152, 0.00113422/step  Wall: 228.809, 0.00114183/step, 75.668 ns/days, 1.64931 hours remaining, 0.000000 MB of memory in use.
+PERFORMANCE: 10000000  averaging 75.6427 ns/day, 0.00114221 sec/step with standard deviation 7.6262e-07
+ETITLE:      TS           BOND          ANGLE          DIHED          IMPRP               ELECT            VDW       BOUNDARY           MISC        KINETIC               TOTAL           TEMP      POTENTIAL       TOTALAVG        TEMPAVG            PRESSURE      GPRESSURE         VOLUME       PRESSAVG      GPRESSAVG
+
+ENERGY: 10000000       736.0256      2064.7374      2048.1521       127.6620        -119977.5242      8844.7394         0.0000         0.5214     19472.9572         -86682.7292       298.2617   -106155.6864    -86822.7211       297.7507             73.8436        79.9371    310202.9424        10.6616        12.1224
+
+WRITING EXTENDED SYSTEM TO RESTART FILE AT STEP 10000000
+WRITING COORDINATES TO DCD FILE /global/home/hpc4763/RFdiffusion2/namd_md/systems/6E6I_cp_d0_s5/prod_gpu.dcd AT STEP 10000000
+WRITING COORDINATES TO RESTART FILE AT STEP 10000000
+FINISHED WRITING RESTART COORDINATES
+The last position output (seq=10000000) takes 0.008 seconds, 0.000 MB of memory in use
+WRITING VELOCITIES TO RESTART FILE AT STEP 10000000
+FINISHED WRITING RESTART VELOCITIES
+The last velocity output (seq=10000000) takes 0.004 seconds, 0.000 MB of memory in use
+ENERGY: 10005000       732.7654      2143.7617      2071.7042       134.9881        -119788.7490      8650.7710         0.0000         0.5849     19530.9400         -86523.2336       299.1498   -106054.1737    -86804.0868       297.7693           -208.8009      -212.2122    309215.7615       -11.9122       -10.8101
+
+ENERGY: 10010000       752.6734      2091.5374      2051.5081       143.8522        -119903.5782      8880.7025         0.0000         0.3656     19654.4492         -86328.4896       301.0415   -105982.9389    -86773.2403       297.9475             24.4952        30.5089    310834.3166       -13.3982       -11.7939
+
+ENERGY: 10015000       763.0293      2071.7558      2022.7145       135.2329        -119992.7805      8954.9124         0.0000         0.8506     19404.7945         -86639.4904       297.2176   -106044.2849    -86768.8021       297.9183             48.6925        45.6082    310056.3104       -14.4208       -13.2497
+
+ENERGY: 10020000       726.7655      2099.2621      2047.4097       120.8394        -120223.2603      9228.9383         0.0000         0.4087     19384.4872         -86615.1494       296.9066   -105999.6366    -86761.0606       297.9638            238.0272       240.5868    311747.2363        -1.4197        -0.0767
+
+ENERGY: 10025000       776.2057      2085.8019      2018.9068       134.2143        -119878.6651      8843.2334         0.0000         0.7634     19234.2962         -86785.2434       294.6062   -106019.5397    -86741.4309       297.9454             24.2966        25.8688    310129.5107        -3.6476        -2.1801
+
+WRITING COORDINATES TO DCD FILE /global/home/hpc4763/RFdiffusion2/namd_md/systems/6E6I_cp_d0_s5/prod_gpu.dcd AT STEP 10025000
+The last position output (seq=10025000) takes 0.002 seconds, 0.000 MB of memory in use
+ENERGY: 10030000       771.9618      2072.1672      2047.4809       138.5134        -119794.6976      8693.6572         0.0000         0.6665     19687.0725         -86383.1780       301.5412   -106070.2505    -86720.4266       298.1373           -171.0275      -168.9562    309554.7841       -13.8072       -12.0231
+
+ENERGY: 10035000       742.0144      2096.0356      2039.3063       129.6395        -120550.9706      9247.5224         0.0000         0.4112     19448.5638         -86847.4774       297.8880   -106296.0412    -86718.5580       298.1396            216.9054       215.9398    310106.4962        14.8283        16.3222
+
+ENERGY: 10040000       783.8980      1974.3737      2031.7871       138.8519        -120409.9360      9153.1139         0.0000         0.6806     19328.1146         -86999.1161       296.0432   -106327.2308    -86727.6875       298.0170            202.9548       207.2306    309980.7185        25.8526        27.3814
+
+ENERGY: 10045000       723.4588      2129.6503      2061.1223       132.7154        -120325.6839      9087.9308         0.0000         0.7672     19384.6844         -86805.3547       296.9096   -106190.0391    -86723.7593       297.8501            383.6270       385.0389    310480.1243        44.2951        46.0409
+
+colvars: Synchronizing (emptying the buffer of) trajectory file "/global/home/hpc4763/RFdiffusion2/namd_md/systems/6E6I_cp_d0_s5/prod_gpu.colvars.traj".
+colvars: Saving collective variables state to "/global/home/hpc4763/RFdiffusion2/namd_md/systems/6E6I_cp_d0_s5/prod_gpu.restart.colvars.state".
+TIMING: 10050000  CPU: 285.781, 0.00113259/step  Wall: 285.814, 0.0011401/step, 75.7829 ns/days, 1.63097 hours remaining, 0.000000 MB of memory in use.
+PERFORMANCE: 10050000  averaging 75.6707 ns/day, 0.00114179 sec/step with standard deviation 1.15289e-06
+ETITLE:      TS           BOND          ANGLE          DIHED          IMPRP               ELECT            VDW       BOUNDARY           MISC        KINETIC               TOTAL           TEMP      POTENTIAL       TOTALAVG        TEMPAVG            PRESSURE      GPRESSURE         VOLUME       PRESSAVG      GPRESSAVG
+
+ENERGY: 10050000       746.7448      2086.5730      2036.6976       122.8690        -120353.3271      9019.0756         0.0000         0.5135     19426.4161         -86914.4373       297.5488   -106340.8534    -86739.8244       297.7514            226.0911       226.7004    309967.2286        56.5607        58.0990
+
+WRITING EXTENDED SYSTEM TO RESTART FILE AT STEP 10050000
+WRITING COORDINATES TO DCD FILE /global/home/hpc4763/RFdiffusion2/namd_md/systems/6E6I_cp_d0_s5/prod_gpu.dcd AT STEP 10050000
+WRITING COORDINATES TO RESTART FILE AT STEP 10050000
+FINISHED WRITING RESTART COORDINATES
+The last position output (seq=10050000) takes 0.008 seconds, 0.000 MB of memory in use
+WRITING VELOCITIES TO RESTART FILE AT STEP 10050000
+FINISHED WRITING RESTART VELOCITIES
+The last velocity output (seq=10050000) takes 0.004 seconds, 0.000 MB of memory in use
+ENERGY: 10055000       743.6836      2058.5986      2053.5933       117.6694        -119822.8778      8670.8549         0.0000         0.2035     19348.0154         -86830.2591       296.3480   -106178.2745    -86752.3677       297.7320            -88.4173       -86.5621    310007.5825        58.2980        59.8694
+
+ENERGY: 10060000       736.6614      2042.1607      2047.1079       135.2231        -120158.4474      8985.4328         0.0000         0.5720     19427.7058         -86783.5840       297.5686   -106211.2898    -86758.4560       297.6070            176.0520       175.0467    308642.5977        64.9515        66.3539
+
+ENERGY: 10065000       741.1741      2032.3372      2050.3026       122.1898        -120122.1164      8821.8818         0.0000         0.5129     19239.4184         -87114.2997       294.6846   -106353.7181    -86783.9506       297.4708             15.6481        11.7663    310876.3971        67.9232        69.3046
+
+ENERGY: 10070000       798.1886      2104.2173      2014.6137       130.9903        -120617.7806      8894.4199         0.0000         0.3659     19285.6775         -87389.3073       295.3932   -106674.9848    -86812.5252       297.3703           -323.5152      -323.5020    310172.8696        43.3191        44.8803
+
+ENERGY: 10075000       787.3955      2107.2697      1985.3934       126.1598        -119860.7856      8846.7342         0.0000         0.6469     19428.0676         -86579.1185       297.5741   -106007.1862    -86779.5522       297.5575             97.5051       100.2592    310868.7697        42.4617        44.3434
+
+WRITING COORDINATES TO DCD FILE /global/home/hpc4763/RFdiffusion2/namd_md/systems/6E6I_cp_d0_s5/prod_gpu.dcd AT STEP 10075000
+ENERGY: 10080000       744.9275      2087.4649      2050.0404       121.5581        -119833.7208      8881.8240         0.0000         0.7313     19423.4706         -86523.7040       297.5037   -105947.1746    -86774.8310       297.5460             82.0517        80.8815    311422.3908        44.2089        45.8390
+
+ENERGY: 10085000       726.9778      2124.7336      2049.8997       128.0204        -119817.6793      8804.9808         0.0000         0.3722     19588.9835         -86393.7113       300.0388   -105982.6948    -86753.4587       297.5188            172.9271       177.4979    309645.2444        48.2749        50.0444
+
+ENERGY: 10090000       775.4222      2107.2828      2041.5749       129.3495        -119966.9094      8839.4375         0.0000         0.3914     19433.1181         -86640.3329       297.6515   -106073.4510    -86738.6229       297.4934            -18.8558       -21.6826    311380.2161        45.8638        47.3361
+
+ENERGY: 10095000       716.5870      2109.5673      2040.8106       136.2518        -119763.0652      8719.6518         0.0000         0.4030     19666.7232         -86373.0705       301.2295   -106039.7937    -86707.5643       297.7553           -200.2891      -204.0337    311398.0171        48.6106        49.2961
+
+colvars: Synchronizing (emptying the buffer of) trajectory file "/global/home/hpc4763/RFdiffusion2/namd_md/systems/6E6I_cp_d0_s5/prod_gpu.colvars.traj".
+colvars: Saving collective variables state to "/global/home/hpc4763/RFdiffusion2/namd_md/systems/6E6I_cp_d0_s5/prod_gpu.restart.colvars.state".
+TIMING: 10100000  CPU: 342.513, 0.00113464/step  Wall: 342.86, 0.00114092/step, 75.7284 ns/days, 1.6163 hours remaining, 0.000000 MB of memory in use.
+PERFORMANCE: 10100000  averaging 75.6803 ns/day, 0.00114164 sec/step with standard deviation 1.09062e-06
+ETITLE:      TS           BOND          ANGLE          DIHED          IMPRP               ELECT            VDW       BOUNDARY           MISC        KINETIC               TOTAL           TEMP      POTENTIAL       TOTALAVG        TEMPAVG            PRESSURE      GPRESSURE         VOLUME       PRESSAVG      GPRESSAVG
+
+ENERGY: 10100000       748.6200      2120.4809      2072.7928       136.0026        -119980.4006      8822.9392         0.0000         0.9845     19535.0397         -86543.5409       299.2126   -106078.5805    -86700.6049       297.8028            203.4118       206.4835    309085.2623        55.0890        55.6234
+
+WRITING EXTENDED SYSTEM TO RESTART FILE AT STEP 10100000
+WRITING COORDINATES TO DCD FILE /global/home/hpc4763/RFdiffusion2/namd_md/systems/6E6I_cp_d0_s5/prod_gpu.dcd AT STEP 10100000
+WRITING COORDINATES TO RESTART FILE AT STEP 10100000
+FINISHED WRITING RESTART COORDINATES
+WRITING VELOCITIES TO RESTART FILE AT STEP 10100000
+FINISHED WRITING RESTART VELOCITIES
+ENERGY: 10105000       778.4397      2144.6277      2040.0337       124.6927        -120396.5537      9152.9916         0.0000         0.3899     19466.9421         -86688.4363       298.1695   -106155.3784    -86708.8650       297.7538            233.9029       237.5281    309529.1958        77.2242        78.1105
+
+ENERGY: 10110000       752.4015      2080.6039      2057.6329       128.9178        -120024.7538      8748.7259         0.0000         0.4806     19485.6682         -86770.3230       298.4564   -106255.9912    -86730.9567       297.6246           -280.4479      -277.9682    310556.2030        61.9770        62.6866
+
+ENERGY: 10115000       757.5674      2065.6608      2069.5625       140.7869        -120278.2192      9023.0227         0.0000         0.1475     19530.7439         -86690.7276       299.1468   -106221.4715    -86733.5186       297.7210            178.0345       180.4208    310586.7436        68.4441        69.4272
+
+ENERGY: 10120000       762.1644      2104.2215      2048.8696       117.0828        -119966.8571      8909.1074         0.0000         0.3016     19488.7062         -86536.4036       298.5029   -106025.1098    -86729.5813       297.8008             89.8922        93.9987    310597.1481        61.0374        62.0978
+
+ENERGY: 10125000       735.9751      2034.0942      2029.4629       132.7093        -119945.8672      8835.9279         0.0000         0.6796     19395.0079         -86782.0104       297.0677   -106177.0183    -86729.4196       297.9239            250.0738       250.2917    308928.9101        72.3262        73.3190
+
+WRITING COORDINATES TO DCD FILE /global/home/hpc4763/RFdiffusion2/namd_md/systems/6E6I_cp_d0_s5/prod_gpu.dcd AT STEP 10125000
+ENERGY: 10130000       750.2282      2097.6836      2059.3983       121.7651        -119895.5600      8566.5541         0.0000         0.3630     19391.6899         -86907.8779       297.0169   -106299.5677    -86755.6546       297.6977           -510.2506      -515.2371    310617.8296        55.3651        56.0049
+
+ENERGY: 10135000       731.9762      2113.1272      2021.6796       132.6133        -120237.0244      9021.8804         0.0000         0.2530     19409.9088         -86805.5859       297.2960   -106215.4946    -86753.5601       297.6681             17.5859        16.4447    310430.4702        45.3991        46.0302
+
+ENERGY: 10140000       772.4271      2070.3548      2030.0076       119.3003        -119878.2906      8807.7055         0.0000         0.5632     19566.3042         -86511.6281       299.6914   -106077.9322    -86729.1856       297.8505            -46.9652       -48.4862    310847.5580        32.9031        33.2443
+
+ENERGY: 10145000       725.6912      2158.0654      2017.2437       123.4950        -120263.2791      9097.9692         0.0000         0.4123     19488.6102         -86651.7921       298.5014   -106140.4023    -86721.5075       297.9301            294.2276       294.1005    309812.6514        28.4331        28.6974
+
+colvars: Synchronizing (emptying the buffer of) trajectory file "/global/home/hpc4763/RFdiffusion2/namd_md/systems/6E6I_cp_d0_s5/prod_gpu.colvars.traj".
+colvars: Saving collective variables state to "/global/home/hpc4763/RFdiffusion2/namd_md/systems/6E6I_cp_d0_s5/prod_gpu.restart.colvars.state".
+TIMING: 10150000  CPU: 399.247, 0.00113469/step  Wall: 399.91, 0.001141/step, 75.723 ns/days, 1.60057 hours remaining, 0.000000 MB of memory in use.
+PERFORMANCE: 10150000  averaging 75.6864 ns/day, 0.00114155 sec/step with standard deviation 1.02486e-06
+ETITLE:      TS           BOND          ANGLE          DIHED          IMPRP               ELECT            VDW       BOUNDARY           MISC        KINETIC               TOTAL           TEMP      POTENTIAL       TOTALAVG        TEMPAVG            PRESSURE      GPRESSURE         VOLUME       PRESSAVG      GPRESSAVG
+
+ENERGY: 10150000       775.3118      2153.6457      2026.9123       123.8828        -120042.4404      8846.4481         0.0000         0.3238     19285.2155         -86830.7004       295.3861   -106115.9159    -86717.3207       297.8220           -126.4838      -125.0050    310392.8958        10.8044        11.1121
+
+WRITING EXTENDED SYSTEM TO RESTART FILE AT STEP 10150000
+WRITING COORDINATES TO DCD FILE /global/home/hpc4763/RFdiffusion2/namd_md/systems/6E6I_cp_d0_s5/prod_gpu.dcd AT STEP 10150000
+WRITING COORDINATES TO RESTART FILE AT STEP 10150000
+FINISHED WRITING RESTART COORDINATES
+WRITING VELOCITIES TO RESTART FILE AT STEP 10150000
+FINISHED WRITING RESTART VELOCITIES
+ENERGY: 10155000       772.1408      2090.9909      2022.4746       124.8666        -120115.9031      8875.1812         0.0000         0.2549     19292.5840         -86937.4101       295.4989   -106229.9942    -86722.6782       297.7795           -256.9527      -262.0318    310987.4161         2.3776         2.3386
+
+ENERGY: 10160000       740.4004      2057.1810      2053.5290       121.7506        -120088.5594      8834.5291         0.0000         0.3519     19369.7438         -86911.0735       296.6808   -106280.8172    -86729.0527       297.7351           -154.6899      -152.1900    310623.6131       -14.1595       -14.0232
+
+ENERGY: 10165000       733.8030      2119.5036      1995.8772       135.7149        -120012.4176      8886.3390         0.0000         0.5061     19516.4103         -86624.2636       298.9272   -106140.6739    -86704.5509       297.9473            154.1732       155.6190    309763.1459        -7.2332        -6.8306
+
+ENERGY: 10170000       755.1711      2090.5466      2017.2265       132.1176        -119907.1760      8797.9902         0.0000         0.4228     19563.5000         -86550.2012       299.6485   -106113.7012    -86662.5956       298.1600             -0.1932        -1.9511    310205.7193         8.9329         9.2470
+
+ENERGY: 10175000       736.0910      2097.4323      2027.8202       120.1551        -120066.5142      8826.2669         0.0000         0.5273     19277.8323         -86980.3891       295.2730   -106258.2214    -86682.6591       298.0450             58.2889        54.4793    309975.0756         6.9721         6.9580
+
+WRITING COORDINATES TO DCD FILE /global/home/hpc4763/RFdiffusion2/namd_md/systems/6E6I_cp_d0_s5/prod_gpu.dcd AT STEP 10175000
+ENERGY: 10180000       750.1917      2193.1388      2064.0821       131.0821        -120197.7728      8970.6304         0.0000         0.3284     19616.4766         -86471.8426       300.4599   -106088.3192    -86680.0660       298.1928            200.3281       195.0324    309821.2643        12.8859        12.6655
+
+ENERGY: 10185000       804.0020      2133.6179      2016.7115       138.5547        -120307.8607      8973.8181         0.0000         0.2808     19391.2713         -86849.6045       297.0105   -106240.8758    -86702.8607       298.0414              0.4970        -0.6110    310285.9455         4.2644         3.7601
+
+ENERGY: 10190000       750.8515      2053.9403      2038.0900       126.5753        -119889.0209      9023.0161         0.0000         0.3329     19364.9669         -86531.2480       296.6076   -105896.2149    -86697.4065       297.9892             20.1930        19.0718    310895.1057         6.2168         5.7978
+
+ENERGY: 10195000       777.3480      2108.3865      2012.0276       123.8590        -120417.4101      8897.1668         0.0000         0.4779     19497.5489         -87000.5954       298.6383   -106498.1443    -86728.7827       297.8596            -32.1175       -30.4531    309775.8994        14.6254        14.4768
+
+colvars: Synchronizing (emptying the buffer of) trajectory file "/global/home/hpc4763/RFdiffusion2/namd_md/systems/6E6I_cp_d0_s5/prod_gpu.colvars.traj".
+colvars: Saving collective variables state to "/global/home/hpc4763/RFdiffusion2/namd_md/systems/6E6I_cp_d0_s5/prod_gpu.restart.colvars.state".
+TIMING: 10200000  CPU: 455.985, 0.00113475/step  Wall: 456.968, 0.00114115/step, 75.7132 ns/days, 1.58493 hours remaining, 0.000000 MB of memory in use.
+PERFORMANCE: 10200000  averaging 75.6898 ns/day, 0.0011415 sec/step with standard deviation 9.595e-07
+ETITLE:      TS           BOND          ANGLE          DIHED          IMPRP               ELECT            VDW       BOUNDARY           MISC        KINETIC               TOTAL           TEMP      POTENTIAL       TOTALAVG        TEMPAVG            PRESSURE      GPRESSURE         VOLUME       PRESSAVG      GPRESSAVG
+
+ENERGY: 10200000       737.4059      2106.8317      2024.1385       117.9308        -120011.2627      8857.6557         0.0000         0.4743     19596.0032         -86570.8226       300.1463   -106166.8258    -86730.1468       297.9063            -64.8531       -66.5529    311114.4044         1.2122         0.8250
+
+WRITING EXTENDED SYSTEM TO RESTART FILE AT STEP 10200000
+WRITING COORDINATES TO DCD FILE /global/home/hpc4763/RFdiffusion2/namd_md/systems/6E6I_cp_d0_s5/prod_gpu.dcd AT STEP 10200000
+WRITING COORDINATES TO RESTART FILE AT STEP 10200000
+FINISHED WRITING RESTART COORDINATES
+WRITING VELOCITIES TO RESTART FILE AT STEP 10200000
+FINISHED WRITING RESTART VELOCITIES
+ENERGY: 10205000       776.2910      2061.5642      2016.8681       131.7852        -119839.2150      8972.7557         0.0000         0.6537     19603.8078         -86275.4894       300.2659   -105879.2972    -86709.4994       298.0111            -11.7735        -4.1603    311669.7065       -11.0717       -11.2594
+
+ENERGY: 10210000       777.5782      2156.2186      2052.9883       136.5469        -119858.5923      8704.3325         0.0000         0.4846     19274.4679         -86755.9751       295.2215   -106030.4430    -86708.7821       297.8494             -0.1243        -0.0785    309746.9282         2.9445         2.6351
+
+ENERGY: 10215000       796.5786      2089.0596      2019.3428       130.0903        -120317.6644      8918.3599         0.0000         0.9077     19495.4355         -86867.8898       298.6060   -106363.3253    -86717.6402       297.8223            125.4271       130.2740    309924.6541         0.3142         0.1278
+
+ENERGY: 10220000       749.5839      2061.7748      2056.3889       132.3015        -120252.3003      8855.7842         0.0000         0.4868     19295.9204         -87100.0599       295.5500   -106395.9803    -86745.8230       297.6747           -127.5215      -126.1049    310778.5880       -10.5565       -10.8774
+
+ENERGY: 10225000       785.2273      2078.8140      2020.2879       128.2405        -120295.8480      8928.5868         0.0000         0.5194     19268.5955         -87085.5767       295.1315   -106354.1722    -86761.0013       297.5779            -58.6593       -65.3436    309806.6324       -25.9932       -26.6592
+
+WRITING COORDINATES TO DCD FILE /global/home/hpc4763/RFdiffusion2/namd_md/systems/6E6I_cp_d0_s5/prod_gpu.dcd AT STEP 10225000
+ENERGY: 10230000       746.8757      2092.5967      2026.8949       134.5751        -120352.9339      8949.5845         0.0000         0.4052     19361.4243         -87040.5776       296.5533   -106402.0019    -86767.6363       297.5547             81.8350        85.3335    309734.1621         3.6111         3.3693
+
+ENERGY: 10235000       775.8273      2025.9490      2045.4599       126.8513        -119868.0843      8710.9844         0.0000         0.1616     19356.9895         -86825.8614       296.4854   -106182.8508    -86768.6501       297.5142           -267.7517      -265.7085    310143.9626       -10.6558       -10.7383
+
+ENERGY: 10240000       770.4327      2061.7839      2032.3245       127.7975        -120359.8207      9022.2155         0.0000         0.2386     19509.9429         -86835.0851       298.8282   -106345.0281    -86784.8229       297.4710             56.2937        53.3878    309283.0153        -5.4928        -5.6446
+
+ENERGY: 10245000       730.7786      2096.4850      2017.1254       124.1094        -120254.9714      8994.5333         0.0000         0.5664     19462.0900         -86829.2833       298.0952   -106291.3733    -86793.6975       297.4507             62.4530        65.9771    310188.9102       -17.0816       -17.0508
+
+colvars: Synchronizing (emptying the buffer of) trajectory file "/global/home/hpc4763/RFdiffusion2/namd_md/systems/6E6I_cp_d0_s5/prod_gpu.colvars.traj".
+colvars: Saving collective variables state to "/global/home/hpc4763/RFdiffusion2/namd_md/systems/6E6I_cp_d0_s5/prod_gpu.restart.colvars.state".
+TIMING: 10250000  CPU: 512.707, 0.00113445/step  Wall: 514.01, 0.00114084/step, 75.7334 ns/days, 1.56866 hours remaining, 0.000000 MB of memory in use.
+PERFORMANCE: 10250000  averaging 75.6946 ns/day, 0.00114143 sec/step with standard deviation 9.2395e-07
+ETITLE:      TS           BOND          ANGLE          DIHED          IMPRP               ELECT            VDW       BOUNDARY           MISC        KINETIC               TOTAL           TEMP      POTENTIAL       TOTALAVG        TEMPAVG            PRESSURE      GPRESSURE         VOLUME       PRESSAVG      GPRESSAVG
+
+ENERGY: 10250000       742.4205      2117.4869      2036.5494       128.2703        -120322.1198      9036.7903         0.0000         0.8490     19352.4693         -86907.2841       296.4162   -106259.7534    -86797.5267       297.5022            212.1156       210.3391    310432.2905        -0.1516        -0.2836
+
+WRITING EXTENDED SYSTEM TO RESTART FILE AT STEP 10250000
+WRITING COORDINATES TO DCD FILE /global/home/hpc4763/RFdiffusion2/namd_md/systems/6E6I_cp_d0_s5/prod_gpu.dcd AT STEP 10250000
+WRITING COORDINATES TO RESTART FILE AT STEP 10250000
+FINISHED WRITING RESTART COORDINATES
+WRITING VELOCITIES TO RESTART FILE AT STEP 10250000
+FINISHED WRITING RESTART VELOCITIES
+ENERGY: 10255000       751.9029      2071.4172      2032.4670       127.7555        -119643.2577      8570.7715         0.0000         0.6165     19607.6901         -86480.6371       300.3253   -106088.3272    -86774.6880       297.7435           -254.6682      -257.5084    310229.1271        -0.0374        -0.0574
+
+ENERGY: 10260000       764.8064      2105.0912      2066.8693       130.6220        -120009.7083      8783.5145         0.0000         0.6932     19392.8418         -86765.2698       297.0346   -106158.1116    -86767.3978       297.7612           -115.9586      -116.4404    310301.1215         1.8992         1.7301
+
+ENERGY: 10265000       780.0774      2134.9325      2042.2216       142.2309        -120242.2677      8859.1290         0.0000         0.4588     19607.2912         -86675.9262       300.3192   -106283.2174    -86769.9809       297.8308           -123.2363      -121.9858    310178.8505       -11.9713       -12.1502
+
+ENERGY: 10270000       763.0588      2144.1959      2011.8049       125.6234        -120240.1988      9106.5501         0.0000         0.7660     19403.4472         -86684.7525       297.1970   -106088.1998    -86776.7085       297.7082             52.8876        54.3233    310532.3491        -9.3173        -9.3364
+
+ENERGY: 10275000       796.9533      2126.4161      2054.2508       144.5346        -120179.5427      8911.8211         0.0000         0.4156     19315.8391         -86829.3121       295.8551   -106145.1511    -86769.1547       297.7374              2.8470         3.7879    310338.7367       -12.0893       -11.8710
+
+WRITING COORDINATES TO DCD FILE /global/home/hpc4763/RFdiffusion2/namd_md/systems/6E6I_cp_d0_s5/prod_gpu.dcd AT STEP 10275000
+ENERGY: 10280000       769.0048      2099.8605      2025.0602       121.2105        -120262.5497      8970.4570         0.0000         0.6256     19482.4738         -86793.8574       298.4074   -106276.3312    -86785.2554       297.6347            302.4312       301.5242    309376.9009        -6.9842        -6.5464
+
+ENERGY: 10285000       740.5204      2066.1695      2061.4546       129.8056        -120539.3318      9015.9727         0.0000         0.1700     19295.3400         -87229.8990       295.5412   -106525.2390    -86804.2701       297.5613             52.6710        44.6570    309923.1510        -4.3755        -4.2830
+
+ENERGY: 10290000       768.5805      2119.7757      2001.9756       133.1246        -119989.3189      8752.3691         0.0000         0.5944     19477.2508         -86735.6481       298.3274   -106212.8990    -86814.4901       297.6473           -115.8370      -114.2570    310018.5311       -11.1770       -10.9495
+
+ENERGY: 10295000       778.5200      2100.0929      2082.5162       134.0066        -120462.8896      9067.0953         0.0000         0.3072     19444.1676         -86856.1839       297.8207   -106300.3514    -86807.2696       297.6064            261.0457       259.4148    309646.2465         3.4812         3.5439
+
+colvars: Synchronizing (emptying the buffer of) trajectory file "/global/home/hpc4763/RFdiffusion2/namd_md/systems/6E6I_cp_d0_s5/prod_gpu.colvars.traj".
+colvars: Saving collective variables state to "/global/home/hpc4763/RFdiffusion2/namd_md/systems/6E6I_cp_d0_s5/prod_gpu.restart.colvars.state".
+TIMING: 10300000  CPU: 569.316, 0.00113218/step  Wall: 570.942, 0.00113864/step, 75.8799 ns/days, 1.54982 hours remaining, 0.000000 MB of memory in use.
+PERFORMANCE: 10300000  averaging 75.7131 ns/day, 0.00114115 sec/step with standard deviation 1.23928e-06
+ETITLE:      TS           BOND          ANGLE          DIHED          IMPRP               ELECT            VDW       BOUNDARY           MISC        KINETIC               TOTAL           TEMP      POTENTIAL       TOTALAVG        TEMPAVG            PRESSURE      GPRESSURE         VOLUME       PRESSAVG      GPRESSAVG
+
+ENERGY: 10300000       802.4340      2129.4037      2021.2678       125.9096        -119803.0539      8794.8434         0.0000         0.6079     19254.4286         -86674.1589       294.9145   -105928.5875    -86812.4364       297.3448           -229.8108      -227.1995    310700.6177        -4.7667        -4.4884
+
+WRITING EXTENDED SYSTEM TO RESTART FILE AT STEP 10300000
+WRITING COORDINATES TO DCD FILE /global/home/hpc4763/RFdiffusion2/namd_md/systems/6E6I_cp_d0_s5/prod_gpu.dcd AT STEP 10300000
+WRITING COORDINATES TO RESTART FILE AT STEP 10300000
+FINISHED WRITING RESTART COORDINATES
+WRITING VELOCITIES TO RESTART FILE AT STEP 10300000
+FINISHED WRITING RESTART VELOCITIES
+ENERGY: 10305000       763.2603      2083.7126      2030.0409       121.0593        -119766.7471      8715.2681         0.0000         0.2725     19396.1047         -86657.0287       297.0845   -106053.1334    -86831.5133       297.1857            -95.4758       -98.7585    310081.6675        -8.9518        -9.2183
+
+ENERGY: 10310000       752.6415      2099.0003      2012.9247       132.7980        -119818.8507      8747.8325         0.0000         1.5088     19548.4012         -86523.7438       299.4172   -106072.1450    -86819.9018       297.3955            -37.3581       -39.4329    309589.4517       -10.8135       -11.1860
+
+ENERGY: 10315000       781.7322      2090.1746      2058.9876       127.5575        -119839.7706      8804.0140         0.0000         0.3402     19452.4544         -86524.5101       297.9476   -105976.9645    -86802.7328       297.3626             69.8765        69.7756    311567.7714       -13.5911       -14.2110
+
+ENERGY: 10320000       729.1491      2098.4913      2023.6199       120.2493        -119985.7306      8871.9600         0.0000         0.2373     19352.7859         -86789.2380       296.4210   -106142.0239    -86787.1917       297.4061              9.8917         6.8208    309688.4668        -6.7204        -7.5647
+
+ENERGY: 10325000       778.3223      2136.9535      2045.3466       125.5414        -120132.5736      8955.7023         0.0000         0.5312     19600.6079         -86489.5683       300.2169   -106090.1762    -86757.3913       297.6604             14.9105        12.5544    310898.1196        -3.0419        -3.6698
+
+WRITING COORDINATES TO DCD FILE /global/home/hpc4763/RFdiffusion2/namd_md/systems/6E6I_cp_d0_s5/prod_gpu.dcd AT STEP 10325000
+ENERGY: 10330000       745.7318      2105.4352      1999.6487       135.7319        -119755.8352      8797.4149         0.0000         0.7722     19681.5665         -86289.5339       301.4569   -105971.1004    -86719.8391       297.9056             40.2269        40.4893    310346.0093        -5.1223        -5.9120
+
+ENERGY: 10335000       761.2790      2114.6927      2024.0988       135.7806        -119865.6717      8738.1132         0.0000         0.5220     19282.9285         -86808.2570       295.3510   -106091.1854    -86718.9589       297.8489           -236.8342      -240.3503    311215.9754        -3.5764        -4.6441
+
+ENERGY: 10340000       758.5963      2104.3463      2014.6465       119.8796        -119735.2306      8718.6441         0.0000         0.2005     19454.2723         -86564.6451       297.9755   -106018.9174    -86705.4369       297.8062             22.1585        22.3282    310394.2910        -5.2832        -6.1971
+
+ENERGY: 10345000       765.7430      2033.3678      2038.7518       128.7809        -120184.5472      8855.6302         0.0000         1.1349     19462.7441         -86898.3945       298.1052   -106361.1386    -86708.8924       297.8067             77.5142        79.6495    310267.5205        -4.5301        -5.5134
+
+colvars: Synchronizing (emptying the buffer of) trajectory file "/global/home/hpc4763/RFdiffusion2/namd_md/systems/6E6I_cp_d0_s5/prod_gpu.colvars.traj".
+colvars: Saving collective variables state to "/global/home/hpc4763/RFdiffusion2/namd_md/systems/6E6I_cp_d0_s5/prod_gpu.restart.colvars.state".
+TIMING: 10350000  CPU: 626.019, 0.00113407/step  Wall: 627.959, 0.00114034/step, 75.7666 ns/days, 1.5363 hours remaining, 0.000000 MB of memory in use.
+PERFORMANCE: 10350000  averaging 75.718 ns/day, 0.00114108 sec/step with standard deviation 1.20056e-06
+ETITLE:      TS           BOND          ANGLE          DIHED          IMPRP               ELECT            VDW       BOUNDARY           MISC        KINETIC               TOTAL           TEMP      POTENTIAL       TOTALAVG        TEMPAVG            PRESSURE      GPRESSURE         VOLUME       PRESSAVG      GPRESSAVG
+
+ENERGY: 10350000       773.2313      2148.8799      2075.8070       126.4959        -120145.1573      8952.6808         0.0000         0.4984     19362.0242         -86705.5399       296.5625   -106067.5640    -86698.8052       297.8140           -125.5322      -128.8944    310277.7562       -21.4125       -22.4751
+
+WRITING EXTENDED SYSTEM TO RESTART FILE AT STEP 10350000
+WRITING COORDINATES TO DCD FILE /global/home/hpc4763/RFdiffusion2/namd_md/systems/6E6I_cp_d0_s5/prod_gpu.dcd AT STEP 10350000
+WRITING COORDINATES TO RESTART FILE AT STEP 10350000
+FINISHED WRITING RESTART COORDINATES
+WRITING VELOCITIES TO RESTART FILE AT STEP 10350000
+FINISHED WRITING RESTART VELOCITIES
+ENERGY: 10355000       701.7699      2105.8619      2052.4304       134.4991        -120405.0472      9011.2733         0.0000         0.4930     19362.2913         -87036.4283       296.5666   -106398.7197    -86726.5948       297.6261            119.4299       115.7998    309957.4266        -2.7076        -3.8097
+

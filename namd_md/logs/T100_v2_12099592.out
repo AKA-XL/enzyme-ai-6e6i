@@ -1,0 +1,19 @@
+Job started: Mon Aug 24 02:26:54 PM EDT 2026
+Node: frnt148.frontenac.local
+GPU: Quadro RTX 6000
+Quadro RTX 6000
+Quadro RTX 6000
+Quadro RTX 6000
+=== Minimization ===
+  Done: Mon Aug 24 02:27:04 PM EDT 2026
+=== Heating (0 → 298 K, 500 ps) ===
+  Done: Mon Aug 24 02:31:59 PM EDT 2026
+=== Equilibration (NPT, 2 ns) ===
+  Done: Mon Aug 24 02:55:50 PM EDT 2026
+=== Production (NPT, 50 ns) ===
+  Done: Tue Aug 25 12:57:19 AM EDT 2026
+
+=== All stages complete: Tue Aug 25 12:57:19 AM EDT 2026 ===
+PERFORMANCE: 25000000  averaging 119.707 ns/day, 0.00144353 sec/step with standard deviation 3.90715e-06
+prod_v2.dcd frame count:
+  1000 frames, last t = 50.000 ns

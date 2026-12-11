@@ -1,0 +1,88 @@
+The following modules were not unloaded:
+  (Use "module --force purge" to unload all):
+
+  1) CCconfig        6)  ucx/1.14.1         11) flexiblas/3.3.1
+  2) gentoo/2023     7)  libfabric/1.18.0   12) imkl/2023.2.0
+  3) gcccore/.12.3   8)  pmix/4.2.4         13) StdEnv/2023
+  4) gcc/12.3        9)  ucc/1.2.0
+  5) hwloc/2.9.1     10) openmpi/4.1.5
+wkf_thread_set_self_cpuaffinitylist: sched_setaffinity: Invalid argument
+wkf_thread_set_self_cpuaffinitylist: sched_setaffinity: Invalid argument
+wkf_thread_set_self_cpuaffinitylist: sched_setaffinity: Invalid argument
+wkf_thread_set_self_cpuaffinitylist: sched_setaffinity: Invalid argument
+wkf_thread_set_self_cpuaffinitylist: sched_setaffinity: Invalid argument
+wkf_thread_set_self_cpuaffinitylist: sched_setaffinity: Invalid argument
+wkf_thread_set_self_cpuaffinitylist: sched_setaffinity: Invalid argument
+wkf_thread_set_self_cpuaffinitylist: sched_setaffinity: Invalid argument
+wkf_thread_set_self_cpuaffinitylist: sched_setaffinity: Invalid argument
+wkf_thread_set_self_cpuaffinitylist: sched_setaffinity: Invalid argument
+wkf_thread_set_self_cpuaffinitylist: sched_setaffinity: Invalid argument
+wkf_thread_set_self_cpuaffinitylist: sched_setaffinity: Invalid argument
+/var/spool/slurm/d/job12067701/slurm_script: line 130: 2244988 Segmentation fault      (core dumped) $VMD_BIN -dispdev text  <<VMDEOF
+package require psfgen
+package require solvate
+package require autoionize
+
+set TOPPAR  $TOPPAR
+set SYSDIR  $SYSDIR
+
+topology \$TOPPAR/top_all36_prot.rtf
+topology \$TOPPAR/toppar_water_ions.str
+topology \$TOPPAR/hvs_top.rtf
+
+resetpsf
+
+# Map PDB residue name HIS -> HSD before reading any PDB
+# (CHARMM36 top file defines HSD/HSE/HSP, not HIS)
+pdbalias residue HIS HSD
+# Chai-1 uses CD for ILE delta carbon; CHARMM36 expects CD1
+pdbalias atom ILE CD  CD1
+
+# ---- Protein segment (chain A only) — all HIS → HSD ----
+segment PROT {
+    pdb \$SYSDIR/chain_A.pdb
+    first ACE
+    last CT3
+}
+coordpdb \$SYSDIR/chain_A.pdb PROT
+
+# ---- HVS substrate (chain B only) ----
+segment HVS {
+    pdb \$SYSDIR/chain_B.pdb
+    first NONE
+    last NONE
+}
+coordpdb \$SYSDIR/chain_B.pdb HVS
+
+# ---- ZN ion — add directly at known coordinates ----
+segment ZNS {
+    residue 1 ZN
+}
+coord ZNS 1 ZN {$ZN_X $ZN_Y $ZN_Z}
+
+guesscoord
+
+writepsf \$SYSDIR/unsolvated.psf
+writepdb \$SYSDIR/unsolvated.pdb
+puts "PSF written to \$SYSDIR/unsolvated.psf"
+
+# ---- Solvate with 12 A TIP3P padding ----
+solvate \$SYSDIR/unsolvated.psf \$SYSDIR/unsolvated.pdb -t 12 -o \$SYSDIR/solvated
+puts "Solvation done"
+
+# ---- Neutralize + 150 mM NaCl ----
+autoionize -psf \$SYSDIR/solvated.psf -pdb \$SYSDIR/solvated.pdb            -sc 0.15 -o \$SYSDIR/ionized
+puts "Ionization done"
+
+# Report box size
+set mol [mol new \$SYSDIR/ionized.psf]
+mol addfile \$SYSDIR/ionized.pdb
+set sel [atomselect \$mol all]
+set minmax [measure minmax \$sel]
+puts "Box minmax: \$minmax"
+puts "Box size: [vecsub [lindex \$minmax 1] [lindex \$minmax 0]]"
+puts "Total atoms: [[atomselect top all] num]"
+
+quit
+VMDEOF
+

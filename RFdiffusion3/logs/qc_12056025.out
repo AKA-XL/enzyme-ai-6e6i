@@ -1,0 +1,57 @@
+Job started: Tue Jul 28 10:28:11 AM EDT 2026
+Running on node: frnt110.frontenac.local
+
+=== TMHMM ===
+TMHMM done → /global/home/hpc4763/RFdiffusion2/RFdiffusion3/pipeline_outputs/tmhmm_results.txt
+
+Design                          PredHel    TM?
+────────────────────────────────────────────────
+rfd3_T100_m0_s0                       0       
+rfd3_T100_m0_s1                       0       
+rfd3_T100_m0_s2                       0       
+rfd3_T100_m0_s3                       0       
+rfd3_T100_m0_s4                       0       
+rfd3_T100_m0_s5                       0       
+rfd3_T100_m0_s6                       0       
+rfd3_T100_m0_s7                       0       
+rfd3_T100_m1_s0                       0       
+rfd3_T100_m1_s1                       0       
+rfd3_T100_m1_s2                       0       
+rfd3_T100_m1_s3                       0       
+rfd3_T100_m1_s4                       0       
+rfd3_T100_m1_s5                       0       
+rfd3_T100_m1_s6                       0       
+rfd3_T100_m1_s7                       0       
+rfd3_cp_m0_s0                         0       
+rfd3_cp_m0_s1                         0       
+rfd3_cp_m0_s2                         0       
+rfd3_cp_m0_s3                         0       
+rfd3_cp_m0_s4                         0       
+rfd3_cp_m0_s5                         0       
+rfd3_cp_m0_s6                         0       
+rfd3_cp_m0_s7                         0       
+rfd3_cp_m1_s0                         0       
+rfd3_cp_m1_s1                         0       
+rfd3_cp_m1_s2                         0       
+rfd3_cp_m1_s3                         0       
+rfd3_cp_m1_s4                         0       
+rfd3_cp_m1_s5                         0       
+rfd3_cp_m1_s6                         0       
+rfd3_cp_m1_s7                         0       
+
+0 design(s) flagged with TM helices: []
+
+=== Protein-Sol ===
+Protein-Sol done → /global/home/hpc4763/RFdiffusion2/RFdiffusion3/pipeline_outputs/proteinsol_seq_prediction.txt
+Protein-Sol results → /global/home/hpc4763/RFdiffusion2/RFdiffusion3/pipeline_outputs/proteinsol_results.csv (0 entries)
+
+Rank  seq_id                       scaled_sol     pI   mem_z  Pass?
+─────────────────────────────────────────────────────────────────
+
+=== SAP ===
+
+Quality metrics complete. Results in:
+  /global/home/hpc4763/RFdiffusion2/RFdiffusion3/pipeline_outputs/tmhmm_results.txt
+  /global/home/hpc4763/RFdiffusion2/RFdiffusion3/pipeline_outputs/proteinsol_results.csv
+  /global/home/hpc4763/RFdiffusion2/RFdiffusion3/pipeline_outputs/sap_results.csv
+Job finished: Tue Jul 28 10:28:20 AM EDT 2026

@@ -1,0 +1,14 @@
+=== Replicate 1 | seed 12345 | started Sun Aug 30 10:08:03 PM EDT 2026 ===
+Node: frnt148.frontenac.local
+GPU:  Quadro RTX 6000
+Quadro RTX 6000
+Quadro RTX 6000
+Quadro RTX 6000
+--- Heating (0.5 ns) ---
+--- Equilibration (2 ns) ---
+--- Production (50 ns) ---
+
+=== Replicate 1 complete: Mon Aug 31 08:35:37 AM EDT 2026 ===
+PERFORMANCE: 25000000  averaging 120.314 ns/day, 0.00143624 sec/step with standard deviation 2.36844e-05
+Frame count:
+  1000 frames, last t = 50.00 ns

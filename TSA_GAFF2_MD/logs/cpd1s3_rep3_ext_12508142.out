@@ -1,0 +1,23 @@
+Rep 3 continuation started: Sun Nov 22 11:15:07 PM EST 2026
+Node: frnt108.frontenac.local
+GPU:  Quadro RTX 6000
+Quadro RTX 6000
+--- Production continuation (33.5 -> 50 ns) ---
+Rep 3 continuation finished: Mon Nov 23 02:45:00 AM EST 2026
+TIMING: 25000000  CPU: 12481.8, 0.00151291/step  Wall: 12591.6, 0.00152069/step, 113.633 ns/days, 0 hours remaining, 0.000000 MB of memory in use.
+--- NAC analysis (all 3 reps, rep3 = prod.dcd + prod_ext.dcd) ---
+rep1: 500 frames, discarding first 50 (C6=1, O3=1, WAT-O=11494)
+  → 0 frames had no water within 5.0 Å of C6
+rep2: 500 frames, discarding first 50 (C6=1, O3=1, WAT-O=11494)
+  → 0 frames had no water within 5.0 Å of C6
+rep3: 500 frames, discarding first 50 (C6=1, O3=1, WAT-O=11494)
+  → 0 frames had no water within 5.0 Å of C6
+
+=== NAC fractions (O_w–C6 ≤ 3.2 Å AND BD angle 77–137°) ===
+  rep1:   4.0%  (18/450 frames)
+  rep2:   0.0%  (0/450 frames)
+  rep3:   0.0%  (0/450 frames)
+  overall: 1.3%
+
+Plot: /global/home/hpc4763/RFdiffusion2/TSA_GAFF2_MD/systems/cp_d1_s3_keto/analysis/nac_analysis.png
+CSV:  /global/home/hpc4763/RFdiffusion2/TSA_GAFF2_MD/systems/cp_d1_s3_keto/analysis/nac_analysis.csv

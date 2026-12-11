@@ -1,0 +1,6 @@
+Job started: Tue Jul 28 01:36:43 AM EDT 2026
+Running on node: frnt110.frontenac.local
+numpy: 1.26.4 /tmp/numpy_fix_lmpnn_12055721/numpy/__init__.py
+ml_collections OK
+torch: 2.3.1 | CUDA: True
+Job finished: Tue Jul 28 01:36:57 AM EDT 2026

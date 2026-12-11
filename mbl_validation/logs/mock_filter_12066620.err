@@ -1,0 +1,6 @@
+Traceback (most recent call last):
+  File "/global/home/hpc4763/RFdiffusion2/mbl_validation/step11_mock_filtering.py", line 503, in <module>
+    main()
+  File "/global/home/hpc4763/RFdiffusion2/mbl_validation/step11_mock_filtering.py", line 462, in main
+    print(f"  Step2  RMSD_cat={rmsd_cat:.2f if rmsd_cat else 'N/A'} Å{cat_note}  "
+ValueError: Invalid format specifier

@@ -1,0 +1,15 @@
+=== Step 1: antechamber (GAFF2, AM1-BCC charges, net charge -2) ===
+Info: acdoctor mode is on: check and diagnose problems in the input file.
+Info: The atom type is set to gaff2; the options available to the -at flag are
+      gaff, gaff2, amber, bcc, abcg2, and sybyl.
+
+-- Check Format for mol2 File --
+   Status: pass
+Warning: Ignoring Mol2 record type (@<TRIPOS>UNITY_ATOM_ATTR).
+Info: Total number of electrons: 123; net charge: -2
+Info: The number of electrons is odd (123).
+      Please check the total charge (-nc flag) and spin multiplicity (-m flag).
+
+Running: /cvmfs/soft.computecanada.ca/easybuild/software/2023/x86-64-v3/MPI/gcc12/openmpi4/ambertools/25.0/bin/sqm -O -i sqm.in -o sqm.out
+/cvmfs/soft.computecanada.ca/easybuild/software/2023/x86-64-v3/MPI/gcc12/openmpi4/ambertools/25.0/bin/wrapped_progs/antechamber: Fatal Error!
+Cannot properly run "/cvmfs/soft.computecanada.ca/easybuild/software/2023/x86-64-v3/MPI/gcc12/openmpi4/ambertools/25.0/bin/sqm -O -i sqm.in -o sqm.out".

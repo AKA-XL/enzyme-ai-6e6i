@@ -1,0 +1,13 @@
+=== TSA Replicate 3 | seed 34567 | started Mon Sep  7 11:45:08 PM EDT 2026 ===
+Node: frnt108.frontenac.local
+GPU:  Quadro RTX 6000
+Quadro RTX 6000
+--- Minimization (5000 steps) ---
+--- Heating (0.5 ns) ---
+--- Equilibration (2 ns) ---
+--- Production (50 ns) ---
+
+=== TSA Replicate 3 complete: Tue Sep  8 10:14:50 AM EDT 2026 ===
+PERFORMANCE: 25000000  averaging 119.908 ns/day, 0.0014411 sec/step with standard deviation 6.48292e-06
+Frame count:
+  1000 frames, last t = 50.00 ns

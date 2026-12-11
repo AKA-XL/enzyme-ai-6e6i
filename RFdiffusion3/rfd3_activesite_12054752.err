@@ -1,0 +1,188 @@
+/global/home/hpc4763/miniconda3/envs/rfd3/lib/python3.12/site-packages/hydra/_internal/config_loader_impl.py:216: UserWarning: provider=hydra.searchpath in main, path=configs is not available.
+  warnings.warn(
+W0727 00:47:18.039000 3555999 torch/utils/flop_counter.py:29] triton not found; flop counting will not work for triton kernels
+Environment variable CCD_MIRROR_PATH not set. Will not be able to use function requiring this variable. To set it you may:
+  (1) add the line 'export VAR_NAME=path/to/variable' to your .bashrc or .zshrc file
+  (2) set it in your current shell with 'export VAR_NAME=path/to/variable'
+  (3) write it to a .env file in the root of the atomworks.io repository
+Environment variable PDB_MIRROR_PATH not set. Will not be able to use function requiring this variable. To set it you may:
+  (1) add the line 'export VAR_NAME=path/to/variable' to your .bashrc or .zshrc file
+  (2) set it in your current shell with 'export VAR_NAME=path/to/variable'
+  (3) write it to a .env file in the root of the atomworks.io repository
+00:47:19 DEBUG transforms: Debug mode is on
+00:47:22 INFO rfd3.engine: [rank: 0] Outputs will be written to /global/home/hpc4763/RFdiffusion2/RFdiffusion3/rfd3_activesite.
+00:47:22 INFO rfd3.engine: [rank: 0] Prevalidating design specification for example: 6E6I_as_rfd3_6E6I_active_site_rfd3
+00:47:22 WARNING atomworks.io: We can't fix formal charges without building from templates, as we need to know the true number of hydrogens bonded to a given atom, not the inferred number. This may lead to occasional inaccuracies after adding inter-residue bonds. To avoid this and fix formal charges, set `add_missing_atoms = True`.
+00:47:22 WARNING atomworks.io: Chain C contains both polymer and non-polymer residues; separating them for processing, naming the non-polymer residues as A.
+00:47:22 INFO rfd3.engine: [rank: 0] Found 0 existing example IDs in the output directory (0 total).
+Using bfloat16 Automatic Mixed Precision (AMP)
+You are using a CUDA device ('NVIDIA A100-PCIE-40GB') that has Tensor Cores. To properly utilize them, you should set `torch.set_float32_matmul_precision('medium' | 'high')` which will trade-off precision for performance. For more details, read https://pytorch.org/docs/stable/generated/torch.set_float32_matmul_precision.html#torch.set_float32_matmul_precision
+00:47:32 WARNING atomworks.io: We can't fix formal charges without building from templates, as we need to know the true number of hydrogens bonded to a given atom, not the inferred number. This may lead to occasional inaccuracies after adding inter-residue bonds. To avoid this and fix formal charges, set `add_missing_atoms = True`.
+00:47:32 WARNING atomworks.io: Chain C contains both polymer and non-polymer residues; separating them for processing, naming the non-polymer residues as A.
+╭───────────────────── Traceback (most recent call last) ──────────────────────╮
+│ /global/home/hpc4763/miniconda3/envs/rfd3/lib/python3.12/site-packages/rfd3/ │
+│ cli.py:43 in design                                                          │
+│                                                                              │
+│   40 │   │   from rfd3.run_inference import run_inference                    │
+│   41 │   │                                                                   │
+│   42 │   │   with suppress_warnings(is_inference=True):                      │
+│ ❱ 43 │   │   │   run_inference(cfg)                                          │
+│   44                                                                         │
+│   45                                                                         │
+│   46 if __name__ == "__main__":                                              │
+│                                                                              │
+│ /global/home/hpc4763/miniconda3/envs/rfd3/lib/python3.12/site-packages/hydra │
+│ /main.py:83 in decorated_main                                                │
+│                                                                              │
+│    80 │   │   @functools.wraps(task_function)                                │
+│    81 │   │   def decorated_main(cfg_passthrough: Optional[DictConfig] =     │
+│       None) -> Any:                                                          │
+│    82 │   │   │   if cfg_passthrough is not None:                            │
+│ ❱  83 │   │   │   │   return task_function(cfg_passthrough)                  │
+│    84 │   │   │   else:                                                      │
+│    85 │   │   │   │   args_parser = get_args_parser()                        │
+│    86 │   │   │   │   args = args_parser.parse_args()                        │
+│                                                                              │
+│ /global/home/hpc4763/miniconda3/envs/rfd3/lib/python3.12/site-packages/rfd3/ │
+│ run_inference.py:42 in run_inference                                         │
+│                                                                              │
+│   39 │                                                                       │
+│   40 │   # Run                                                               │
+│   41 │   engine =                                                            │
+│      RFD3InferenceEngine(**RFD3InferenceConfig(**init_cfg_dict))             │
+│ ❱ 42 │   engine.run(**run_params)                                            │
+│   43                                                                         │
+│   44                                                                         │
+│   45 if __name__ == "__main__":                                              │
+│                                                                              │
+│ /global/home/hpc4763/miniconda3/envs/rfd3/lib/python3.12/site-packages/rfd3/ │
+│ engine.py:228 in run                                                         │
+│                                                                              │
+│   225 │   │   )                                                              │
+│   226 │   │   # init before                                                  │
+│   227 │   │   self.initialize()                                              │
+│ ❱ 228 │   │   outputs = self._run_multi(design_specifications)               │
+│   229 │   │   return outputs                                                 │
+│   230 │                                                                      │
+│   231 │   def _set_out_dir(self, out_dir: str | PathLike | None):            │
+│                                                                              │
+│ /global/home/hpc4763/miniconda3/envs/rfd3/lib/python3.12/site-packages/rfd3/ │
+│ engine.py:263 in _run_multi                                                  │
+│                                                                              │
+│   260 │   │   # Evaluate, using `validation_step`                            │
+│   261 │   │   #                                                              │
+│       ====================================================================== │
+│       ========                                                               │
+│   262 │   │   outputs = {}                                                   │
+│ ❱ 263 │   │   for batch_idx, batch in enumerate(loader):                     │
+│   264 │   │   │   pipeline_output = batch[0]                                 │
+│   265 │   │   │   example_id = pipeline_output["example_id"]                 │
+│   266                                                                        │
+│                                                                              │
+│ /global/home/hpc4763/miniconda3/envs/rfd3/lib/python3.12/site-packages/light │
+│ ning/fabric/wrappers.py:326 in __iter__                                      │
+│                                                                              │
+│   323 │   │   if self._device is None:                                       │
+│   324 │   │   │   yield from iter(self._dataloader)                          │
+│   325 │   │   else:                                                          │
+│ ❱ 326 │   │   │   for item in self._dataloader:                              │
+│   327 │   │   │   │   yield move_data_to_device(item, self._device)          │
+│   328                                                                        │
+│   329                                                                        │
+│                                                                              │
+│ /global/home/hpc4763/miniconda3/envs/rfd3/lib/python3.12/site-packages/torch │
+│ /utils/data/dataloader.py:725 in __next__                                    │
+│                                                                              │
+│    722 │   │   │   if self._sampler_iter is None:                            │
+│    723 │   │   │   │   #                                                     │
+│        TODO(https://github.com/pytorch/pytorch/issues/76750)                 │
+│    724 │   │   │   │   self._reset()  # type: ignore[call-arg]               │
+│ ❱  725 │   │   │   data = self._next_data()                                  │
+│    726 │   │   │   self._num_yielded += 1                                    │
+│    727 │   │   │   if (                                                      │
+│    728 │   │   │   │   self._dataset_kind == _DatasetKind.Iterable           │
+│                                                                              │
+│ /global/home/hpc4763/miniconda3/envs/rfd3/lib/python3.12/site-packages/torch │
+│ /utils/data/dataloader.py:785 in _next_data                                  │
+│                                                                              │
+│    782 │                                                                     │
+│    783 │   def _next_data(self):                                             │
+│    784 │   │   index = self._next_index()  # may raise StopIteration         │
+│ ❱  785 │   │   data = self._dataset_fetcher.fetch(index)  # may raise        │
+│        StopIteration                                                         │
+│    786 │   │   if self._pin_memory:                                          │
+│    787 │   │   │   data = _utils.pin_memory.pin_memory(data,                 │
+│        self._pin_memory_device)                                              │
+│    788 │   │   return data                                                   │
+│                                                                              │
+│ /global/home/hpc4763/miniconda3/envs/rfd3/lib/python3.12/site-packages/torch │
+│ /utils/data/_utils/fetch.py:54 in fetch                                      │
+│                                                                              │
+│   51 │   │   │   if hasattr(self.dataset, "__getitems__") and                │
+│      self.dataset.__getitems__:                                              │
+│   52 │   │   │   │   data =                                                  │
+│      self.dataset.__getitems__(possibly_batched_index)                       │
+│   53 │   │   │   else:                                                       │
+│ ❱ 54 │   │   │   │   data = [self.dataset[idx] for idx in                    │
+│      possibly_batched_index]                                                 │
+│   55 │   │   else:                                                           │
+│   56 │   │   │   data = self.dataset[possibly_batched_index]                 │
+│   57 │   │   return self.collate_fn(data)                                    │
+│                                                                              │
+│ /global/home/hpc4763/miniconda3/envs/rfd3/lib/python3.12/site-packages/rfd3/ │
+│ inference/datasets.py:169 in __getitem__                                     │
+│                                                                              │
+│   166 │   │   │   spec = DesignInputSpecification.safe_init(**spec)          │
+│   167 │   │                                                                  │
+│   168 │   │   # Create pipeline input                                        │
+│ ❱ 169 │   │   data = spec.to_pipeline_input(example_id=example_id)           │
+│   170 │   │                                                                  │
+│   171 │   │   # Apply transforms and return                                  │
+│   172 │   │   assert self.transform is not None                              │
+│                                                                              │
+│ /global/home/hpc4763/miniconda3/envs/rfd3/lib/python3.12/site-packages/rfd3/ │
+│ inference/input_parsing.py:848 in to_pipeline_input                          │
+│                                                                              │
+│    845 │   │   │   return cls(**spec_kwargs)                                 │
+│    846 │                                                                     │
+│    847 │   def to_pipeline_input(self, example_id):                          │
+│ ❱  848 │   │   atom_array, spec_dict = self.build(return_metadata=True)      │
+│    849 │   │                                                                 │
+│    850 │   │   # ... Forward into                                            │
+│    851 │   │   data = prepare_pipeline_input_from_atom_array(atom_array)     │
+│                                                                              │
+│ /global/home/hpc4763/miniconda3/envs/rfd3/lib/python3.12/site-packages/rfd3/ │
+│ inference/input_parsing.py:516 in build                                      │
+│                                                                              │
+│    513 │   │   atom_array = self._build_init(atom_array_input_annotated)     │
+│    514 │   │                                                                 │
+│    515 │   │   # Apply post-processing                                       │
+│ ❱  516 │   │   atom_array = self._append_ligand(atom_array,                  │
+│        atom_array_input_annotated)                                           │
+│    517 │   │   atom_array = self._apply_symmetry(atom_array,                 │
+│        atom_array_input_annotated)                                           │
+│    518 │   │                                                                 │
+│    519 │   │   # Apply globals to all tokens (including diffused)            │
+│                                                                              │
+│ /global/home/hpc4763/miniconda3/envs/rfd3/lib/python3.12/site-packages/rfd3/ │
+│ inference/input_parsing.py:689 in _append_ligand                             │
+│                                                                              │
+│    686 │   │   │   overlapping = sorted(existing_chains &                    │
+│        set(ligand_chains))                                                   │
+│    687 │   │   │   if not self.allow_ligand_on_existing_chain:               │
+│    688 │   │   │   │   if overlapping:                                       │
+│ ❱  689 │   │   │   │   │   raise ValueError(                                 │
+│    690 │   │   │   │   │   │   f"Ligand chain(s) {overlapping} overlap with  │
+│        existing "                                                            │
+│    691 │   │   │   │   │   │   f"chain(s) {sorted(existing_chains)}. Place   │
+│        ligands on "                                                          │
+│    692 │   │   │   │   │   │   f"separate chains or set                      │
+│        'allow_ligand_on_existing_chain: "                                    │
+╰──────────────────────────────────────────────────────────────────────────────╯
+ValueError: Ligand chain(s) [np.str_('A')] overlap with existing chain(s) 
+[np.str_('A')]. Place ligands on separate chains or set 
+'allow_ligand_on_existing_chain: true' to restore the old behaviour.
+
+real	0m27.505s
+user	0m13.526s
+sys	0m4.186s

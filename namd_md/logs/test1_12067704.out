@@ -1,0 +1,600 @@
+Job started: Mon Aug 10 12:21:10 AM EDT 2026
+Test design: 6E6I_T100_d0_s0
+Node: frnt072.frontenac.local
+CUDA_VISIBLE_DEVICES: 
+
+=== Step A: Building solvated system with VMD psfgen ===
+VMD binary: /cvmfs/restricted.computecanada.ca/easybuild/software/2023/x86-64-v3/Compiler/gcc12/vmd/1.9.4a57/lib/vmd_LINUXAMD64
+  chain_A.pdb: 1758 heavy atoms
+  chain_B.pdb: 17 heavy atoms
+  chain_C.pdb: 1 heavy atoms
+  ZN coords: 1.218 1.308 3.354
+ZN coordinates: 1.218 1.308 3.354
+Info) VMD for LINUXAMD64, version 1.9.4a57 (January 9, 2024)
+Info) http://www.ks.uiuc.edu/Research/vmd/                         
+Info) Email questions and bug reports to vmd@ks.uiuc.edu           
+Info) Please include this reference in published work using VMD:   
+Info)    Humphrey, W., Dalke, A. and Schulten, K., `VMD - Visual   
+Info)    Molecular Dynamics', J. Molec. Graphics 1996, 14.1, 33-38.
+Info) -------------------------------------------------------------
+Info) Multithreading available, 32 CPUs.
+Info)   CPU features: SSE2 SSE4.1 AVX AVX2 FMA F16 HT 
+Info) Free system memory: 373GB (98%)
+2.0
+1.7
+1.5
+/global/home/hpc4763/RFdiffusion2/namd_md/toppar
+/global/home/hpc4763/RFdiffusion2/namd_md/systems/6E6I_T100_d0_s0
+psfgen) reading topology file /global/home/hpc4763/RFdiffusion2/namd_md/toppar/top_all36_prot.rtf
+
+psfgen) >>>>>>>>CHARMM36 All-Hydrogen Topology File for Proteins <<<<<<
+psfgen) >>>>> Includes phi, psi cross term map (CMAP) correction <<<<<<<
+psfgen) >>>>>>>>>>>>>>>>>>>>>>>>>> May 2011 <<<<<<<<<<<<<<<<<<<<<<<<<<<<
+psfgen)  All comments to the CHARMM web site: www.charmm.org
+psfgen)              parameter set discussion forum
+psfgen) 
+psfgen) Created by CHARMM version 36 1
+psfgen) cross-term entries present in topology definitions
+psfgen) reading topology file /global/home/hpc4763/RFdiffusion2/namd_md/toppar/toppar_water_ions.str
+
+psfgen)  Toplogy and parameter information for water and ions.
+psfgen) 
+psfgen) ERROR!  FAILED TO RECOGNIZE SET.  Line 35: set nat ?NATC
+
+psfgen) ERROR!  FAILED TO RECOGNIZE SET.  Line 36: set app
+
+psfgen) ERROR!  FAILED TO RECOGNIZE IF.  Line 40: if "@NAT" ne "?NATC" if @nat ne 0 set app append
+
+psfgen) reading topology from stream file
+psfgen)  Topology for water and ions
+psfgen) 
+psfgen) Created by CHARMM version 31 1
+psfgen) skipping parameters in stream file
+psfgen)  Parameters for water and ions
+psfgen) 
+psfgen) ERROR!  FAILED TO RECOGNIZE SET.  Line 285: set para
+
+psfgen) ERROR!  FAILED TO RECOGNIZE IF.  Line 286: if ?NUMNODE gt 1 set para node 0
+
+psfgen) ERROR!  FAILED TO RECOGNIZE SET.  Line 288: set wrn ?WRNLEV
+
+psfgen) ERROR!  FAILED TO RECOGNIZE IF.  Line 290: if "@WRN" eq "?WRNLEV" set wrn 5
+
+psfgen) ERROR!  FAILED TO RECOGNIZE SET.  Line 291: set bom ?bomlev
+
+psfgen) ERROR!  FAILED TO RECOGNIZE WRNLEV.  Line 292: WRNLEV -1 @PARA
+
+psfgen) ERROR!  FAILED TO RECOGNIZE BOMLEV.  Line 293: BOMLEV -1 @PARA
+
+psfgen) skipping parameters in stream file
+psfgen)  NBFix between carboxylate and sodium
+psfgen) 
+psfgen) ERROR!  FAILED TO RECOGNIZE BOMLEV.  Line 305: BOMLEV @bom @PARA
+
+psfgen) ERROR!  FAILED TO RECOGNIZE WRNLEV.  Line 306: WRNLEV @wrn @PARA
+
+psfgen) reading topology file /global/home/hpc4763/RFdiffusion2/namd_md/toppar/hvs_top.rtf
+
+psfgen)  HVS topology (GAFF2 via ParmEd) for psfgen
+psfgen) 
+psfgen) clearing structure, preserving topology and aliases
+psfgen) aliasing residue HIS to HSD
+psfgen) aliasing residue ILE atom CD to CD1
+psfgen) building segment PROT
+psfgen) reading residues from pdb file /global/home/hpc4763/RFdiffusion2/namd_md/systems/6E6I_T100_d0_s0/chain_A.pdb
+psfgen) extracted 242 residues from pdb file
+psfgen) setting patch for first residue to ACE
+psfgen) setting patch for last residue to CT3
+Info: generating structure...
+psfgen) Info: skipping improper N-C-CA-HN at beginning of segment.
+psfgen) Info: skipping cross-term C-N-CA-C-N-CA-C-N at beginning of segment.
+psfgen) Info: skipping conformation C-N-CA-C at beginning of segment.
+psfgen) Info: skipping conformation C-CA-N-HN at beginning of segment.
+psfgen) Info: skipping bond C-N at end of segment.
+psfgen) Info: skipping improper C-CA-N-O at end of segment.
+psfgen) Info: skipping cross-term C-N-CA-C-N-CA-C-N at end of segment.
+psfgen) Info: skipping conformation CA-C-N-CA at end of segment.
+psfgen) Info: skipping conformation N-CA-C-O at end of segment.
+psfgen) Info: skipping conformation N-CA-C-N at end of segment.
+segment complete.
+psfgen) reading coordinates from pdb file /global/home/hpc4763/RFdiffusion2/namd_md/systems/6E6I_T100_d0_s0/chain_A.pdb for segment PROT
+psfgen) Warning: failed to set coordinate for atom CD1	 ILE:17	  PROT
+psfgen) Warning: failed to set coordinate for atom CD1	 ILE:20	  PROT
+psfgen) Warning: failed to set coordinate for atom CD1	 ILE:73	  PROT
+psfgen) Warning: failed to set coordinate for atom CD1	 ILE:95	  PROT
+psfgen) Warning: failed to set coordinate for atom CD1	 ILE:97	  PROT
+psfgen) Warning: failed to set coordinate for atom CD1	 ILE:160	  PROT
+psfgen) Warning: failed to set coordinate for atom CD1	 ILE:205	  PROT
+psfgen) Warning: failed to set coordinate for atom CD1	 ILE:231	  PROT
+psfgen) building segment HVS
+psfgen) reading residues from pdb file /global/home/hpc4763/RFdiffusion2/namd_md/systems/6E6I_T100_d0_s0/chain_B.pdb
+psfgen) extracted 1 residues from pdb file
+psfgen) setting patch for first residue to NONE
+psfgen) setting patch for last residue to NONE
+Info: generating structure...
+segment complete.
+psfgen) reading coordinates from pdb file /global/home/hpc4763/RFdiffusion2/namd_md/systems/6E6I_T100_d0_s0/chain_B.pdb for segment HVS
+psfgen) building segment ZNS
+Info: generating structure...
+segment complete.
+psfgen) Info: guessing coordinates for 1811 atoms (13 non-hydrogen)
+psfgen) Warning: failed to guess coordinate due to bad angle CG2 CB HB
+psfgen) Warning: failed to guess coordinate due to bad angle CB CG HG
+psfgen) Warning: failed to guess coordinate due to bad angle CB CG HG
+psfgen) Warning: failed to guess coordinate due to bad angle CG2 CB HB
+psfgen) Warning: failed to guess coordinate due to bad angle CG2 CB HB
+psfgen) Warning: failed to guess coordinate due to bad angle CG2 CB HB
+psfgen) Warning: failed to guess coordinate due to bad angle CB CG HG
+psfgen) Warning: failed to guess coordinate due to bad angle CG2 CB HB
+psfgen) Warning: failed to guess coordinate due to bad angle CG2 CB HB
+psfgen) Warning: failed to guess coordinate due to bad angle CG2 CB HB
+psfgen) Warning: failed to guess coordinate due to bad angle CB CG HG
+psfgen) Warning: failed to guess coordinate due to bad angle CG2 CB HB
+psfgen) Warning: failed to guess coordinate due to bad angle CG2 CB HB
+psfgen) Warning: failed to guess coordinate due to bad angle CG2 CB HB
+psfgen) Warning: failed to guess coordinate due to bad angle CG2 CB HB
+psfgen) Warning: failed to guess coordinate due to bad angle CG2 CB HB
+psfgen) Warning: failed to guess coordinate due to bad angle CG2 CB HB
+psfgen) Warning: failed to guess coordinate due to bad angle CB CG HG
+psfgen) Warning: failed to guess coordinate due to bad angle CB CG HG
+psfgen) Warning: failed to guess coordinate due to bad angle CG2 CB HB
+psfgen) Warning: failed to guess coordinate due to bad angle CG2 CB HB
+psfgen) Warning: failed to guess coordinate due to bad angle CB CG HG
+psfgen) Warning: failed to guess coordinate due to bad angle CB CG HG
+psfgen) Warning: failed to guess coordinate due to bad angle CG2 CB HB
+psfgen) Warning: failed to guess coordinate due to bad angle CB CG HG
+psfgen) Warning: failed to guess coordinate due to bad angle CG2 CB HB
+psfgen) Warning: failed to guess coordinate due to bad angle CG2 CB HB
+psfgen) Warning: failed to guess coordinate due to bad angle CG2 CB HB
+psfgen) Warning: failed to guess coordinate due to bad angle CG2 CB HB
+psfgen) Warning: failed to guess coordinate due to bad angle CG2 CB HB
+psfgen) Warning: failed to guess coordinate due to bad angle CG2 CB HB
+psfgen) Warning: failed to guess coordinate due to bad angle CG2 CB HB
+psfgen) Warning: failed to guess coordinate due to bad angle CB CG HG
+psfgen) Warning: failed to guess coordinate due to bad angle CB CG HG
+psfgen) Warning: failed to guess coordinate due to bad angle O C NT
+psfgen) Warning: poorly guessed coordinates for 46 atoms (1 non-hydrogen):
+psfgen) Warning: poorly guessed coordinate for atom HB	 VAL:5	  PROT
+psfgen) Warning: poorly guessed coordinate for atom HG	 LEU:19	  PROT
+psfgen) Warning: poorly guessed coordinate for atom HG	 LEU:24	  PROT
+psfgen) Warning: poorly guessed coordinate for atom HB	 VAL:31	  PROT
+psfgen) Warning: poorly guessed coordinate for atom HB	 VAL:39	  PROT
+psfgen) Warning: poorly guessed coordinate for atom HB	 VAL:43	  PROT
+psfgen) Warning: poorly guessed coordinate for atom HG	 LEU:45	  PROT
+psfgen) Warning: poorly guessed coordinate for atom HB	 VAL:47	  PROT
+psfgen) Warning: poorly guessed coordinate for atom HB	 VAL:54	  PROT
+psfgen) Warning: poorly guessed coordinate for atom HB	 VAL:55	  PROT
+psfgen) Warning: poorly guessed coordinate for atom HG	 LEU:71	  PROT
+psfgen) Warning: poorly guessed coordinate for atom HB	 VAL:74	  PROT
+psfgen) Warning: poorly guessed coordinate for atom HB	 VAL:77	  PROT
+psfgen) Warning: poorly guessed coordinate for atom HB	 VAL:89	  PROT
+psfgen) Warning: poorly guessed coordinate for atom HB	 VAL:90	  PROT
+psfgen) Warning: poorly guessed coordinate for atom HB	 VAL:108	  PROT
+psfgen) Warning: poorly guessed coordinate for atom HB	 VAL:113	  PROT
+psfgen) Warning: poorly guessed coordinate for atom HG	 LEU:122	  PROT
+psfgen) Warning: poorly guessed coordinate for atom HG	 LEU:129	  PROT
+psfgen) Warning: poorly guessed coordinate for atom HB	 VAL:133	  PROT
+psfgen) Warning: poorly guessed coordinate for atom HB	 VAL:135	  PROT
+psfgen) Warning: poorly guessed coordinate for atom HG	 LEU:149	  PROT
+psfgen) Warning: poorly guessed coordinate for atom HG	 LEU:163	  PROT
+psfgen) Warning: poorly guessed coordinate for atom HB	 VAL:164	  PROT
+psfgen) Warning: poorly guessed coordinate for atom HG	 LEU:171	  PROT
+psfgen) Warning: poorly guessed coordinate for atom HB	 VAL:172	  PROT
+psfgen) Warning: poorly guessed coordinate for atom HB	 VAL:199	  PROT
+psfgen) Warning: poorly guessed coordinate for atom HB	 VAL:206	  PROT
+psfgen) Warning: poorly guessed coordinate for atom HB	 VAL:207	  PROT
+psfgen) Warning: poorly guessed coordinate for atom HB	 VAL:213	  PROT
+psfgen) Warning: poorly guessed coordinate for atom HB	 VAL:221	  PROT
+psfgen) Warning: poorly guessed coordinate for atom HB	 VAL:225	  PROT
+psfgen) Warning: poorly guessed coordinate for atom HG	 LEU:235	  PROT
+psfgen) Warning: poorly guessed coordinate for atom HG	 LEU:242	  PROT
+psfgen) Warning: poorly guessed coordinate for atom NT	 LEU:242	  PROT
+psfgen) Warning: poorly guessed coordinate for atom H	 HVS:1	  HVS
+psfgen) Warning: poorly guessed coordinate for atom H1	 HVS:1	  HVS
+psfgen) Warning: poorly guessed coordinate for atom H2	 HVS:1	  HVS
+psfgen) Warning: poorly guessed coordinate for atom H3	 HVS:1	  HVS
+psfgen) Warning: poorly guessed coordinate for atom H4	 HVS:1	  HVS
+psfgen) Warning: poorly guessed coordinate for atom H5	 HVS:1	  HVS
+psfgen) Warning: poorly guessed coordinate for atom H6	 HVS:1	  HVS
+psfgen) Warning: poorly guessed coordinate for atom H7	 HVS:1	  HVS
+psfgen) Warning: poorly guessed coordinate for atom H8	 HVS:1	  HVS
+psfgen) Warning: poorly guessed coordinate for atom H9	 HVS:1	  HVS
+psfgen) Warning: poorly guessed coordinate for atom H10	 HVS:1	  HVS
+psfgen) Info: writing psf file /global/home/hpc4763/RFdiffusion2/namd_md/systems/6E6I_T100_d0_s0/unsolvated.psf
+psfgen) total of 3579 atoms
+psfgen) total of 3604 bonds
+psfgen) total of 6515 angles
+psfgen) total of 9405 dihedrals
+psfgen) total of 635 impropers
+psfgen) total of 0 explicit exclusions
+psfgen) Structure requires EXTended PSF format
+psfgen) total of 242 cross-terms
+psfgen) Info: psf file complete.
+psfgen) Info: writing pdb file /global/home/hpc4763/RFdiffusion2/namd_md/systems/6E6I_T100_d0_s0/unsolvated.pdb
+psfgen) Info: Atoms with guessed coordinates will have occupancy of 0.0.
+psfgen) Info: pdb file complete.
+PSF written to /global/home/hpc4763/RFdiffusion2/namd_md/systems/6E6I_T100_d0_s0/unsolvated.psf
+
+
+psfplugin) Detected a Charmm PSF file
+psfplugin) Detected a Charmm PSF EXTEnded file
+Info) Using plugin psf for structure file /global/home/hpc4763/RFdiffusion2/namd_md/systems/6E6I_T100_d0_s0/unsolvated.psf
+Info) Analyzing structure ...
+Info)    Atoms: 3579
+Info)    Bonds: 3604
+Info)    Angles: 6515  Dihedrals: 9405  Impropers: 635  Cross-terms: 242
+Info)    Bondtypes: 0  Angletypes: 0  Dihedraltypes: 0  Impropertypes: 0
+Info)    Residues: 244
+Info)    Waters: 0
+Info)    Segments: 3
+Info)    Fragments: 3   Protein: 1   Nucleic: 0
+Info) Using plugin pdb for coordinates from file /global/home/hpc4763/RFdiffusion2/namd_md/systems/6E6I_T100_d0_s0/unsolvated.pdb
+Info) Finished with coordinate file /global/home/hpc4763/RFdiffusion2/namd_md/systems/6E6I_T100_d0_s0/unsolvated.pdb.
+Info) generating solute plus one replica of water...
+psfgen) reading structure from psf file /global/home/hpc4763/RFdiffusion2/namd_md/systems/6E6I_T100_d0_s0/unsolvated.psf
+psfgen) reading coordinates, insertion codes, and element symbols from pdb file /global/home/hpc4763/RFdiffusion2/namd_md/systems/6E6I_T100_d0_s0/unsolvated.pdb
+psfgen) reading structure from psf file /cvmfs/restricted.computecanada.ca/easybuild/software/2023/x86-64-v3/Compiler/gcc12/vmd/1.9.4a57/lib/plugins/noarch/tcl/solvate1.7/wat.psf
+psfgen) reading coordinates, insertion codes, and element symbols from pdb file /cvmfs/restricted.computecanada.ca/easybuild/software/2023/x86-64-v3/Compiler/gcc12/vmd/1.9.4a57/lib/plugins/noarch/tcl/solvate1.7/wat.pdb
+psfgen) psf file does not contain cross-terms
+psfgen) Info: writing psf file combine.psf
+psfgen) total of 31362 atoms
+psfgen) total of 22126 bonds
+psfgen) total of 25037 angles
+psfgen) total of 9405 dihedrals
+psfgen) total of 635 impropers
+psfgen) total of 0 explicit exclusions
+psfgen) Structure requires EXTended PSF format
+psfgen) total of 242 cross-terms
+psfgen) Info: psf file complete.
+psfgen) Info: writing pdb file combine.pdb
+psfgen) Info: pdb file complete.
+psfplugin) Detected a Charmm PSF file
+psfplugin) Detected a Charmm PSF EXTEnded file
+Info) Using plugin psf for structure file combine.psf
+Info) Analyzing structure ...
+Info)    Atoms: 31362
+Info)    Bonds: 22126
+Info)    Angles: 25037  Dihedrals: 9405  Impropers: 635  Cross-terms: 242
+Info)    Bondtypes: 0  Angletypes: 0  Dihedraltypes: 0  Impropertypes: 0
+Info)    Residues: 9505
+Info)    Waters: 9261
+Info)    Segments: 4
+Info)    Fragments: 9264   Protein: 1   Nucleic: 0
+Info) Using plugin pdb for coordinates from file combine.pdb
+Info) Finished with coordinate file combine.pdb.
+Info) generating water residue lists...
+Info) single water residue type, creating residue list...
+Info) replicating 4 water segments, 1 by 2 by 2
+psfgen) reading topology file /cvmfs/restricted.computecanada.ca/easybuild/software/2023/x86-64-v3/Compiler/gcc12/vmd/1.9.4a57/lib/plugins/noarch/tcl/solvate1.7/wat.top
+
+psfgen) >>>>>> Combined CHARMM All-Hydrogen Topology File for <<<<<<<<<
+psfgen) >>>>>>>>> CHARMM22 Proteins and CHARMM27 Lipids <<<<<<<<<<
+psfgen) from
+psfgen) >>>>>>>>CHARMM22 All-Hydrogen Topology File for Proteins <<<<<<
+psfgen) >>>>>>>>>>>>>>>>>>>>> August 1999 <<<<<<<<<<<<<<<<<<<<<<<<<<<<<
+psfgen) >>>>>>> Direct comments to Alexander D. MacKerell Jr. <<<<<<<<<
+psfgen) >>>>>> 410-706-7442 or email: alex,mmiris.ab.umd.edu  <<<<<<<<<
+psfgen) and
+psfgen)   \\\\\\\ CHARMM27 All-Hydrogen Lipid Topology File ///////
+psfgen)   \\\\\\\\\\\\\\\\\\ Developmental /////////////////////////
+psfgen) 		Alexander D. MacKerell Jr.
+psfgen) 			August 1999
+psfgen)  All comments to ADM jr.  email: alex,mmiris.ab.umd.edu
+psfgen) 		telephone: 410-706-7442
+psfgen) 
+psfgen) Created by CHARMM version 27 1
+psfgen) building segment WT1
+psfgen) setting patch for first residue to NONE
+psfgen) setting patch for last residue to NONE
+Info: generating structure...
+segment complete.
+psfgen) building segment WT2
+psfgen) setting patch for first residue to NONE
+psfgen) setting patch for last residue to NONE
+Info: generating structure...
+segment complete.
+psfgen) building segment WT3
+psfgen) setting patch for first residue to NONE
+psfgen) setting patch for last residue to NONE
+Info: generating structure...
+segment complete.
+psfgen) building segment WT4
+psfgen) setting patch for first residue to NONE
+psfgen) setting patch for last residue to NONE
+Info: generating structure...
+segment complete.
+psfgen) Info: writing psf file /global/home/hpc4763/RFdiffusion2/namd_md/systems/6E6I_T100_d0_s0/solvated.psf
+psfgen) total of 29727 atoms
+psfgen) total of 21036 bonds
+psfgen) total of 15231 angles
+psfgen) total of 9405 dihedrals
+psfgen) total of 635 impropers
+psfgen) total of 0 explicit exclusions
+psfgen) Structure requires EXTended PSF format
+psfgen) total of 242 cross-terms
+psfgen) Info: psf file complete.
+psfgen) Info: writing pdb file /global/home/hpc4763/RFdiffusion2/namd_md/systems/6E6I_T100_d0_s0/solvated.pdb
+psfgen) Info: pdb file complete.
+psfgen) clearing structure, preserving topology and aliases
+psfplugin) Detected a Charmm PSF file
+psfplugin) Detected a Charmm PSF EXTEnded file
+Info) Using plugin psf for structure file /global/home/hpc4763/RFdiffusion2/namd_md/systems/6E6I_T100_d0_s0/solvated.psf
+Info) Analyzing structure ...
+Info)    Atoms: 29727
+Info)    Bonds: 21036
+Info)    Angles: 15231  Dihedrals: 9405  Impropers: 635  Cross-terms: 242
+Info)    Bondtypes: 0  Angletypes: 0  Dihedraltypes: 0  Impropertypes: 0
+Info)    Residues: 8960
+Info)    Waters: 8716
+Info)    Segments: 7
+Info)    Fragments: 8719   Protein: 1   Nucleic: 0
+Info) Using plugin pdb for coordinates from file /global/home/hpc4763/RFdiffusion2/namd_md/systems/6E6I_T100_d0_s0/solvated.pdb
+Info) Finished with coordinate file /global/home/hpc4763/RFdiffusion2/namd_md/systems/6E6I_T100_d0_s0/solvated.pdb.
+Info) Opened coordinate file /global/home/hpc4763/RFdiffusion2/namd_md/systems/6E6I_T100_d0_s0/solvated.pdb for writing.
+Info) Finished with coordinate file /global/home/hpc4763/RFdiffusion2/namd_md/systems/6E6I_T100_d0_s0/solvated.pdb.
+Info) Extra structure overlap safety check...
+Info) Solvate completed successfully.
+Solvation done
+Autoionize) Reading /global/home/hpc4763/RFdiffusion2/namd_md/systems/6E6I_T100_d0_s0/solvated.psf//global/home/hpc4763/RFdiffusion2/namd_md/systems/6E6I_T100_d0_s0/solvated.pdb...
+psfgen) clearing structure, preserving topology and aliases
+psfgen) reading structure from psf file /global/home/hpc4763/RFdiffusion2/namd_md/systems/6E6I_T100_d0_s0/solvated.psf
+psfgen) reading coordinates, insertion codes, and element symbols from pdb file /global/home/hpc4763/RFdiffusion2/namd_md/systems/6E6I_T100_d0_s0/solvated.pdb
+psfplugin) Detected a Charmm PSF file
+psfplugin) Detected a Charmm PSF EXTEnded file
+Info) Using plugin psf for structure file /global/home/hpc4763/RFdiffusion2/namd_md/systems/6E6I_T100_d0_s0/solvated.psf
+Info) Analyzing structure ...
+Info)    Atoms: 29727
+Info)    Bonds: 21036
+Info)    Angles: 15231  Dihedrals: 9405  Impropers: 635  Cross-terms: 242
+Info)    Bondtypes: 0  Angletypes: 0  Dihedraltypes: 0  Impropertypes: 0
+Info)    Residues: 8960
+Info)    Waters: 8716
+Info)    Segments: 7
+Info)    Fragments: 8719   Protein: 1   Nucleic: 0
+Info) Using plugin pdb for coordinates from file /global/home/hpc4763/RFdiffusion2/namd_md/systems/6E6I_T100_d0_s0/solvated.pdb
+Info) Finished with coordinate file /global/home/hpc4763/RFdiffusion2/namd_md/systems/6E6I_T100_d0_s0/solvated.pdb.
+Autoionize) System net charge before adding ions: -1.0020968113094568e.
+Autoionize) Number of ions required for neutralizing the system: 1 SOD and 0 CLA.
+Autoionize) Desired salt concentration: 0.15 mol/L.
+Autoionize) Ions to be placed:
+Autoionize)   25 SOD
+Autoionize)   24 CLA
+Autoionize) Required min distance from molecule: 5A.
+Autoionize) Required min distance between ions: 5A.
+Autoionize) Output file prefix '/global/home/hpc4763/RFdiffusion2/namd_md/systems/6E6I_T100_d0_s0/ionized'.
+Autoionize) Ions will be added to segname ION.
+Autoionize) Obtained positions for 49 ions.
+Autoionize) Tagged 49 water molecules for deletion.
+Autoionize) Deleted 49 water molecules.
+Autoionize) Reading CHARMM topology file...
+psfgen) reading topology file /cvmfs/restricted.computecanada.ca/easybuild/software/2023/x86-64-v3/Compiler/gcc12/vmd/1.9.4a57/lib/plugins/noarch/tcl/readcharmmtop1.2/toppar_water_ions_namd.str
+
+psfgen)  Toplogy and parameter information for water and ions.
+psfgen) 
+psfgen) reading topology from stream file
+psfgen)  Topology for water and ions
+psfgen) 
+psfgen) Created by CHARMM version 31 1
+psfgen) skipping parameters in stream file
+psfgen)  Parameters for water and ions
+psfgen) 
+psfgen) skipping parameters in stream file
+psfgen)  NBFix between carboxylate and sodium
+psfgen) 
+psfgen) building segment ION
+psfgen) setting patch for first residue to NONE
+psfgen) setting patch for last residue to NONE
+Info: generating structure...
+segment complete.
+Autoionize) Randomizing ion positions...
+Autoionize) Assigning ion coordinates...
+psfgen) Info: writing psf file /global/home/hpc4763/RFdiffusion2/namd_md/systems/6E6I_T100_d0_s0/ionized.psf
+psfgen) total of 29629 atoms
+psfgen) total of 20938 bonds
+psfgen) total of 15182 angles
+psfgen) total of 9405 dihedrals
+psfgen) total of 635 impropers
+psfgen) total of 0 explicit exclusions
+psfgen) Structure requires EXTended PSF format
+psfgen) total of 242 cross-terms
+psfgen) Info: psf file complete.
+psfgen) Info: writing pdb file /global/home/hpc4763/RFdiffusion2/namd_md/systems/6E6I_T100_d0_s0/ionized.pdb
+psfgen) Info: pdb file complete.
+Autoionize) Loading new system with added ions...
+psfplugin) Detected a Charmm PSF file
+psfplugin) Detected a Charmm PSF EXTEnded file
+Info) Using plugin psf for structure file /global/home/hpc4763/RFdiffusion2/namd_md/systems/6E6I_T100_d0_s0/ionized.psf
+Info) Analyzing structure ...
+Info)    Atoms: 29629
+Info)    Bonds: 20938
+Info)    Angles: 15182  Dihedrals: 9405  Impropers: 635  Cross-terms: 242
+Info)    Bondtypes: 0  Angletypes: 0  Dihedraltypes: 0  Impropertypes: 0
+Info)    Residues: 8960
+Info)    Waters: 8667
+Info)    Segments: 8
+Info)    Fragments: 8719   Protein: 1   Nucleic: 0
+Info) Using plugin pdb for coordinates from file /global/home/hpc4763/RFdiffusion2/namd_md/systems/6E6I_T100_d0_s0/ionized.pdb
+Info) Finished with coordinate file /global/home/hpc4763/RFdiffusion2/namd_md/systems/6E6I_T100_d0_s0/ionized.pdb.
+Info) Opened coordinate file /global/home/hpc4763/RFdiffusion2/namd_md/systems/6E6I_T100_d0_s0/ionized.pdb for writing.
+Info) Finished with coordinate file /global/home/hpc4763/RFdiffusion2/namd_md/systems/6E6I_T100_d0_s0/ionized.pdb.
+Autoionize) System net charge after adding ions: -0.0020968113094568253e.
+Autoionize) WARNING: System has a non-integer total charge. There was likely a problem in the process of building it.
+Autoionize) All done.
+Ionization done
+psfplugin) Detected a Charmm PSF file
+psfplugin) Detected a Charmm PSF EXTEnded file
+Info) Using plugin psf for structure file /global/home/hpc4763/RFdiffusion2/namd_md/systems/6E6I_T100_d0_s0/ionized.psf
+Info) Analyzing structure ...
+Info)    Atoms: 29629
+Info)    Bonds: 20938
+Info)    Angles: 15182  Dihedrals: 9405  Impropers: 635  Cross-terms: 242
+Info)    Bondtypes: 0  Angletypes: 0  Dihedraltypes: 0  Impropertypes: 0
+Info)    Residues: 8960
+Info)    Waters: 8667
+Info)    Segments: 8
+Info)    Fragments: 8719   Protein: 1   Nucleic: 0
+5
+Info) Using plugin pdb for coordinates from file /global/home/hpc4763/RFdiffusion2/namd_md/systems/6E6I_T100_d0_s0/ionized.pdb
+5
+Info) Finished with coordinate file /global/home/hpc4763/RFdiffusion2/namd_md/systems/6E6I_T100_d0_s0/ionized.pdb.
+atomselect65
+{-27.503000259399414 -38.2869987487793 -34.53499984741211} {32.000999450683594 38.29499816894531 35.71099853515625}
+Box minmax: {-27.503000259399414 -38.2869987487793 -34.53499984741211} {32.000999450683594 38.29499816894531 35.71099853515625}
+Box size: 59.50399971008301 76.58199691772461 70.24599838256836
+Total atoms: 29629
+Info) VMD for LINUXAMD64, version 1.9.4a57 (January 9, 2024)
+Info) Exiting normally.
+System built: /global/home/hpc4763/RFdiffusion2/namd_md/systems/6E6I_T100_d0_s0/ionized.psf
+
+=== Step B: Generating Zn-His restraints ===
+  3 Zn-His restraints written
+
+=== Step C: Generating constraints PDB ===
+constraints.pdb written
+
+=== Step D: Instantiating NAMD configs ===
+  Production shortened to 5 ns for test run
+
+=== Step E: Loading NAMD ===
+  NAMD: /cvmfs/soft.computecanada.ca/easybuild/software/2023/x86-64-v3/Compiler/gcc12/namd-multicore/3.0.2/namd3 +p 8
+
+=== Minimization (5000 steps) ===
+Charm++: standalone mode (not using charmrun)
+Charm++> Running in Multicore mode: 8 threads (PEs)
+Charm++> Using recursive bisection (scheme 3) for topology aware partitions
+Converse/Charm++ Commit ID: v80000
+CharmLB> Load balancer assumes all CPUs are same.
+Charm++> Running on 1 hosts (2 sockets x 4 cores x 1 PUs = 8-way SMP)
+Charm++> cpu topology info is gathered in 0.001 seconds.
+CharmLB> Load balancing instrumentation for communication is off.
+Info: NAMD 3.0.2 for Linux-x86_64-multicore
+Info: 
+Info: Please visit http://www.ks.uiuc.edu/Research/namd/
+Info: for updates, documentation, and support information.
+Info: 
+Info: Please cite Phillips et al., J. Chem. Phys. 153:044130 (2020) doi:10.1063/5.0014475
+Info: in all publications reporting results obtained with NAMD.
+Info: 
+Info: Based on Charm++/Converse 80000 for multicore-linux-x86_64
+Info: Built Mon Sep 29 06:17:20 PM UTC 2025 by ebuser on node4.int.archimedes.c3.ca
+Info: 1 NAMD  3.0.2  Linux-x86_64-multicore  8    frnt072.frontenac.local  hpc4763
+Info: Running on 8 processors, 1 nodes, 1 physical nodes.
+Info: CPU topology information available.
+Info: Charm++/Converse parallel runtime startup completed at 0.00915684 s
+CkLoopLib is used in SMP with simple dynamic scheduling (converse-level notification)
+Info: 496.895 MB of memory in use based on /proc/self/stat
+Info: Configuration file is /global/home/hpc4763/RFdiffusion2/namd_md/systems/6E6I_T100_d0_s0/min.conf
+Info: Changed directory to /global/home/hpc4763/RFdiffusion2/namd_md/systems/6E6I_T100_d0_s0
+TCL: Suspending until startup complete.
+ERROR: 'exclude' is a required configuration option
+ERROR: exclude defines:   Electrostatic and VDW exclusion policy
+FATAL ERROR: ERROR(S) IN THE CONFIGURATION FILE
+FATAL ERROR: ERROR(S) IN THE CONFIGURATION FILE
+[Partition 0][Node 0] End of program
+
+=== Heating (0->298K, 500 ps) ===
+Charm++: standalone mode (not using charmrun)
+Charm++> Running in Multicore mode: 8 threads (PEs)
+Charm++> Using recursive bisection (scheme 3) for topology aware partitions
+Converse/Charm++ Commit ID: v80000
+CharmLB> Load balancer assumes all CPUs are same.
+Charm++> Running on 1 hosts (2 sockets x 4 cores x 1 PUs = 8-way SMP)
+Charm++> cpu topology info is gathered in 0.001 seconds.
+CharmLB> Load balancing instrumentation for communication is off.
+Info: NAMD 3.0.2 for Linux-x86_64-multicore
+Info: 
+Info: Please visit http://www.ks.uiuc.edu/Research/namd/
+Info: for updates, documentation, and support information.
+Info: 
+Info: Please cite Phillips et al., J. Chem. Phys. 153:044130 (2020) doi:10.1063/5.0014475
+Info: in all publications reporting results obtained with NAMD.
+Info: 
+Info: Based on Charm++/Converse 80000 for multicore-linux-x86_64
+Info: Built Mon Sep 29 06:17:20 PM UTC 2025 by ebuser on node4.int.archimedes.c3.ca
+Info: 1 NAMD  3.0.2  Linux-x86_64-multicore  8    frnt072.frontenac.local  hpc4763
+Info: Running on 8 processors, 1 nodes, 1 physical nodes.
+Info: CPU topology information available.
+Info: Charm++/Converse parallel runtime startup completed at 0.00473103 s
+CkLoopLib is used in SMP with simple dynamic scheduling (converse-level notification)
+Info: 496.895 MB of memory in use based on /proc/self/stat
+Info: Configuration file is /global/home/hpc4763/RFdiffusion2/namd_md/systems/6E6I_T100_d0_s0/heat.conf
+Info: Changed directory to /global/home/hpc4763/RFdiffusion2/namd_md/systems/6E6I_T100_d0_s0
+TCL: Suspending until startup complete.
+ERROR: 'exclude' is a required configuration option
+ERROR: exclude defines:   Electrostatic and VDW exclusion policy
+ERROR: 'pairlistMinProcs' was set to 0 but it should be positive
+FATAL ERROR: ERROR(S) IN THE CONFIGURATION FILE
+FATAL ERROR: ERROR(S) IN THE CONFIGURATION FILE
+[Partition 0][Node 0] End of program
+
+=== Equilibration (NPT 298K 1atm, 2 ns) ===
+Charm++: standalone mode (not using charmrun)
+Charm++> Running in Multicore mode: 8 threads (PEs)
+Charm++> Using recursive bisection (scheme 3) for topology aware partitions
+Converse/Charm++ Commit ID: v80000
+CharmLB> Load balancer assumes all CPUs are same.
+Charm++> Running on 1 hosts (2 sockets x 4 cores x 1 PUs = 8-way SMP)
+Charm++> cpu topology info is gathered in 0.000 seconds.
+CharmLB> Load balancing instrumentation for communication is off.
+Info: NAMD 3.0.2 for Linux-x86_64-multicore
+Info: 
+Info: Please visit http://www.ks.uiuc.edu/Research/namd/
+Info: for updates, documentation, and support information.
+Info: 
+Info: Please cite Phillips et al., J. Chem. Phys. 153:044130 (2020) doi:10.1063/5.0014475
+Info: in all publications reporting results obtained with NAMD.
+Info: 
+Info: Based on Charm++/Converse 80000 for multicore-linux-x86_64
+Info: Built Mon Sep 29 06:17:20 PM UTC 2025 by ebuser on node4.int.archimedes.c3.ca
+Info: 1 NAMD  3.0.2  Linux-x86_64-multicore  8    frnt072.frontenac.local  hpc4763
+Info: Running on 8 processors, 1 nodes, 1 physical nodes.
+Info: CPU topology information available.
+Info: Charm++/Converse parallel runtime startup completed at 0.00463358 s
+CkLoopLib is used in SMP with simple dynamic scheduling (converse-level notification)
+Info: 496.891 MB of memory in use based on /proc/self/stat
+Info: Configuration file is /global/home/hpc4763/RFdiffusion2/namd_md/systems/6E6I_T100_d0_s0/equil.conf
+Info: Changed directory to /global/home/hpc4763/RFdiffusion2/namd_md/systems/6E6I_T100_d0_s0
+TCL: Suspending until startup complete.
+ERROR: 'exclude' is a required configuration option
+ERROR: exclude defines:   Electrostatic and VDW exclusion policy
+FATAL ERROR: ERROR(S) IN THE CONFIGURATION FILE
+FATAL ERROR: ERROR(S) IN THE CONFIGURATION FILE
+[Partition 0][Node 0] End of program
+
+=== Production (NPT 298K 1atm, 5 ns TEST) ===
+Charm++: standalone mode (not using charmrun)
+Charm++> Running in Multicore mode: 8 threads (PEs)
+Charm++> Using recursive bisection (scheme 3) for topology aware partitions
+Converse/Charm++ Commit ID: v80000
+CharmLB> Load balancer assumes all CPUs are same.
+Charm++> Running on 1 hosts (2 sockets x 4 cores x 1 PUs = 8-way SMP)
+Charm++> cpu topology info is gathered in 0.000 seconds.
+CharmLB> Load balancing instrumentation for communication is off.
+Info: NAMD 3.0.2 for Linux-x86_64-multicore
+Info: 
+Info: Please visit http://www.ks.uiuc.edu/Research/namd/
+Info: for updates, documentation, and support information.
+Info: 
+Info: Please cite Phillips et al., J. Chem. Phys. 153:044130 (2020) doi:10.1063/5.0014475
+Info: in all publications reporting results obtained with NAMD.
+Info: 
+Info: Based on Charm++/Converse 80000 for multicore-linux-x86_64
+Info: Built Mon Sep 29 06:17:20 PM UTC 2025 by ebuser on node4.int.archimedes.c3.ca
+Info: 1 NAMD  3.0.2  Linux-x86_64-multicore  8    frnt072.frontenac.local  hpc4763
+Info: Running on 8 processors, 1 nodes, 1 physical nodes.
+Info: CPU topology information available.
+Info: Charm++/Converse parallel runtime startup completed at 0.00460897 s
+CkLoopLib is used in SMP with simple dynamic scheduling (converse-level notification)
+Info: 496.895 MB of memory in use based on /proc/self/stat
+Info: Configuration file is /global/home/hpc4763/RFdiffusion2/namd_md/systems/6E6I_T100_d0_s0/prod.conf
+Info: Changed directory to /global/home/hpc4763/RFdiffusion2/namd_md/systems/6E6I_T100_d0_s0
+TCL: Suspending until startup complete.
+ERROR: 'exclude' is a required configuration option
+ERROR: exclude defines:   Electrostatic and VDW exclusion policy
+FATAL ERROR: ERROR(S) IN THE CONFIGURATION FILE
+FATAL ERROR: ERROR(S) IN THE CONFIGURATION FILE
+[Partition 0][Node 0] End of program
+
+=== TEST COMPLETE: Mon Aug 10 12:21:24 AM EDT 2026 ===
+Check /global/home/hpc4763/RFdiffusion2/namd_md/systems/6E6I_T100_d0_s0/prod.log for ENERGY lines — look for stable total energy
+Check /global/home/hpc4763/RFdiffusion2/namd_md/systems/6E6I_T100_d0_s0/prod.dcd for trajectory

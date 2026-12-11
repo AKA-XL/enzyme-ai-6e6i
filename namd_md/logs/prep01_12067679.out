@@ -1,0 +1,10 @@
+Job started: Sun Aug  9 10:41:10 PM EDT 2026
+torchtext 0.18.0+computecanada requires torch>=2.3.0, which is not installed.
+torchvision 0.18.1+torch23.computecanada requires torch==2.3.1, which is not installed.
+numpy: 1.26.4
+Found 32 design PDBs (16 T100 + 16 crossprotomer)
+
+[6E6I_T100_d0_s0]
+  Placed Zn at His-NE2 centroid: (1.218, 1.308, 3.354)
+  Coordinating His (3 nearest NE2 to LIG centroid): [(141, 'NE2', 6.283255225743572), (36, 'NE2', 6.850019591819027), (188, 'NE2', 7.71208030964552)]
+Job finished: Sun Aug  9 10:41:18 PM EDT 2026

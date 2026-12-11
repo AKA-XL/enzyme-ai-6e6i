@@ -1,0 +1,76 @@
+configuration {
+  step         5000
+  dt 1.000000e+00
+  version 2024-06-04
+}
+
+colvar {
+  name zn_his10
+  x       4.7483122748828
+}
+
+colvar {
+  name zn_his141
+  x       5.9510521236657
+}
+
+colvar {
+  name zn_his188
+  x        7.339513633566
+}
+
+colvar {
+  name zn_tsa_coo
+  x       5.1301934245352
+}
+
+colvar {
+  name zn_tsa_aketo
+  x       4.0425074360347
+}
+
+colvar {
+  name zn_c6
+  x       8.0273001539292
+}
+
+colvar {
+  name zn_o3
+  x        7.067587882083
+}
+
+restraint {
+  configuration {
+    step 5000
+    name harmonic1
+  }
+}
+
+restraint {
+  configuration {
+    step 5000
+    name harmonic2
+  }
+}
+
+restraint {
+  configuration {
+    step 5000
+    name harmonic3
+  }
+}
+
+restraint {
+  configuration {
+    step 5000
+    name harmonic4
+  }
+}
+
+restraint {
+  configuration {
+    step 5000
+    name harmonicwalls1
+  }
+}
+

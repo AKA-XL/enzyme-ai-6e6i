@@ -1,0 +1,12 @@
+Job started: Thu Aug 20 02:39:09 AM EDT 2026
+Node: frnt153.frontenac.local
+GPU: Quadro RTX 6000
+Quadro RTX 6000
+Quadro RTX 6000
+Quadro RTX 6000
+=== Minimization ===
+=== Heating ===
+=== Equilibration ===
+=== Production 50 ns ===
+TSA MD complete: Thu Aug 20 01:25:34 PM EDT 2026
+PERFORMANCE: 25000000  averaging 120.343 ns/day, 0.00143589 sec/step with standard deviation 3.85618e-06

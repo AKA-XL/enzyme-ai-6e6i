@@ -1,0 +1,16 @@
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+ModuleNotFoundError: No module named 'ml_collections'
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+ModuleNotFoundError: No module named 'tree'
+Traceback (most recent call last):
+  File "/global/home/hpc4763/RFdiffusion2/LigandMPNN/run.py", line 24, in <module>
+    from sc_utils import Packer, pack_side_chains
+  File "/global/home/hpc4763/RFdiffusion2/LigandMPNN/sc_utils.py", line 17, in <module>
+    from openfold.data.data_transforms import atom37_to_torsion_angles, make_atom14_masks
+  File "/global/home/hpc4763/RFdiffusion2/LigandMPNN/openfold/data/data_transforms.py", line 23, in <module>
+    from openfold.config import NUM_RES, NUM_EXTRA_SEQ, NUM_TEMPLATES, NUM_MSA_SEQ
+  File "/global/home/hpc4763/RFdiffusion2/LigandMPNN/openfold/config.py", line 2, in <module>
+    import ml_collections as mlc
+ModuleNotFoundError: No module named 'ml_collections'

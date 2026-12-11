@@ -1,0 +1,12 @@
+noaketo rep 3 started: Tue Nov 24 12:13:28 AM EST 2026
+Node: frnt108.frontenac.local
+GPU:  Quadro RTX 6000
+Quadro RTX 6000
+--- Minimization ---
+--- Heating ---
+--- Equilibration ---
+--- Production (50 ns) ---
+noaketo rep 3 finished: Tue Nov 24 02:21:16 PM EST 2026
+TIMING: 25000000  CPU: 46957, 0.00187828/step  Wall: 47180.3, 0.00188742/step, 91.5536 ns/days, 0 hours remaining, 0.000000 MB of memory in use.
+--- unbiased Zn-O2(alpha-keto) mean over production ---
+  zn_tsa_aketo_MONITOR mean = 4.36 A over 250001 samples

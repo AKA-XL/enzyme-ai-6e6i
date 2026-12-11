@@ -1,0 +1,37 @@
+Design : T100_d1_s7
+DCDs   : ['prod.dcd', 'prod_gpu.dcd', 'prod_gpu2.dcd']
+Logs   : ['prod.log', 'prod_gpu.log', 'prod_gpu2.log']
+Output : /global/home/hpc4763/RFdiffusion2/namd_md/systems/6E6I_T100_d1_s7/analysis
+Zn atom# 3696,  His NE2: [(391, 'Zn_HSD28_NE2'), (864, 'Zn_HSD58_NE2'), (3487, 'Zn_HSD236_NE2')]
+
+[1/6] Thermodynamics...
+  System: 36977 atoms, 227443.2 amu
+  Steps parsed: 5001  time 0.00–50.00 ns
+  Saved thermo_plot.png
+
+Loading trajectory...
+  Frames: 1000, residues: 249, time 0.050–50.0 ns
+
+[2/6] Backbone RMSD...
+  RMSD mean 2.48 ± 0.51 Å  max 3.72 Å
+  Saved rmsd_plot.png
+
+[3/6] RMSF...
+  RMSF mean 12.48 ± 1.92 Å  max 18.08 Å
+  Saved rmsf_plot.png
+
+[4/6] Radius of gyration...
+  Rg mean 18.92 ± 0.18 Å
+  Saved rg_plot.png
+
+[5/6] DSSP (this may take several minutes)...
+  DSSP: helix 56.2%  sheet 15.4%  other 28.5%
+  Saved dssp_plot.png
+
+[6/6] Zn coordination angles...
+  His28–His58: 103.4° ± 5.6°  range 89.8–124.8°
+  His28–His236: 88.5° ± 3.8°  range 76.7–99.6°
+  His58–His236: 91.7° ± 4.6°  range 79.4–106.2°
+  Saved zn_angles_plot.png
+
+✅  All analyses complete for T100_d1_s7. Output in /global/home/hpc4763/RFdiffusion2/namd_md/systems/6E6I_T100_d1_s7/analysis/

@@ -1,0 +1,138 @@
+Job started: Tue Jul 28 10:32:23 AM EDT 2026
+Running on node: frnt110.frontenac.local
+numpy: 1.26.4
+vina:   /global/home/hpc4763/miniconda3/envs/chai1_env/bin/vina
+obabel: /global/home/hpc4763/miniconda3/envs/chai1_env/bin/obabel
+  Ligand PDBQT exists: /global/home/hpc4763/RFdiffusion2/RFdiffusion3/pipeline_outputs/vina_docking/ligand/HVS.pdbqt
+
+[rfd3_T100_m0_s0]
+  Box center: (-3.20, -8.69, -2.09)
+  Vina best mode: -7.1 kcal/mol
+
+[rfd3_T100_m0_s1]
+  Box center: (-0.00, -0.20, -4.53)
+  Vina best mode: -5.3 kcal/mol
+
+[rfd3_T100_m0_s2]
+  Box center: (-1.22, -3.95, 3.45)
+  Vina best mode: -7.0 kcal/mol
+
+[rfd3_T100_m0_s3]
+  Box center: (-5.80, 1.45, 1.96)
+  Vina best mode: -5.8 kcal/mol
+
+[rfd3_T100_m0_s4]
+  Box center: (3.66, -8.61, 4.17)
+  Vina best mode: -6.5 kcal/mol
+
+[rfd3_T100_m0_s5]
+  Box center: (-6.84, -11.93, -2.92)
+  Vina best mode: -4.9 kcal/mol
+
+[rfd3_T100_m0_s6]
+  Box center: (-3.20, 5.83, 2.63)
+  Vina best mode: -6.9 kcal/mol
+
+[rfd3_T100_m0_s7]
+  Box center: (-6.53, -7.69, 2.56)
+  Vina best mode: -6.1 kcal/mol
+
+[rfd3_T100_m1_s0]
+  Box center: (-2.68, -3.67, 5.10)
+  Vina best mode: -7.9 kcal/mol
+
+[rfd3_T100_m1_s1]
+  Box center: (-4.42, -3.10, 0.28)
+  Vina best mode: -6.9 kcal/mol
+
+[rfd3_T100_m1_s2]
+  Box center: (3.65, -4.59, -1.55)
+  Vina best mode: -7.6 kcal/mol
+
+[rfd3_T100_m1_s3]
+  Box center: (3.31, 1.89, 1.57)
+  Vina best mode: -7.6 kcal/mol
+
+[rfd3_T100_m1_s4]
+  Box center: (1.57, 3.22, -0.91)
+  Vina best mode: -7.0 kcal/mol
+
+[rfd3_T100_m1_s5]
+  Box center: (-3.77, -0.75, -1.58)
+  Vina best mode: -6.6 kcal/mol
+
+[rfd3_T100_m1_s6]
+  Box center: (-0.86, -2.69, 5.31)
+  Vina best mode: -7.4 kcal/mol
+
+[rfd3_T100_m1_s7]
+  Box center: (3.38, 0.46, 4.52)
+  Vina best mode: -5.0 kcal/mol
+
+[rfd3_cp_m0_s0]
+  Box center: (3.40, -2.68, -2.04)
+  Vina best mode: -6.1 kcal/mol
+
+[rfd3_cp_m0_s1]
+  Box center: (-5.41, 1.57, 1.23)
+  Vina best mode: -6.3 kcal/mol
+
+[rfd3_cp_m0_s2]
+  Box center: (-4.52, 0.75, -0.82)
+  Vina best mode: -8.8 kcal/mol
+
+[rfd3_cp_m0_s3]
+  Box center: (-1.78, -4.58, -0.86)
+  Vina best mode: -8.1 kcal/mol
+
+[rfd3_cp_m0_s4]
+  Box center: (-1.38, -0.49, 5.35)
+  Vina best mode: -7.5 kcal/mol
+
+[rfd3_cp_m0_s5]
+  Box center: (-1.55, 2.00, 3.90)
+  Vina best mode: -6.0 kcal/mol
+
+[rfd3_cp_m0_s6]
+  Box center: (-0.19, -2.35, -4.44)
+  Vina best mode: -7.0 kcal/mol
+
+[rfd3_cp_m0_s7]
+  Box center: (2.94, -4.79, 1.68)
+  Vina best mode: -5.5 kcal/mol
+
+[rfd3_cp_m1_s0]
+  Box center: (-4.22, -0.64, 2.34)
+  Vina best mode: -7.5 kcal/mol
+
+[rfd3_cp_m1_s1]
+  Box center: (0.58, 6.30, 2.62)
+  Vina best mode: -6.6 kcal/mol
+
+[rfd3_cp_m1_s2]
+  Box center: (1.57, 2.79, 2.59)
+  Vina best mode: -7.1 kcal/mol
+
+[rfd3_cp_m1_s3]
+  Box center: (-3.17, -1.32, 2.89)
+  Vina best mode: -7.3 kcal/mol
+
+[rfd3_cp_m1_s4]
+  Box center: (-1.14, 0.29, 3.73)
+  Vina best mode: -7.1 kcal/mol
+
+[rfd3_cp_m1_s5]
+  Box center: (0.39, -4.86, -0.91)
+  Vina best mode: -6.7 kcal/mol
+
+[rfd3_cp_m1_s6]
+  Box center: (0.31, 2.91, 2.53)
+  Vina best mode: -6.4 kcal/mol
+
+[rfd3_cp_m1_s7]
+  Box center: (1.60, -0.77, -2.43)
+  Vina best mode: -8.0 kcal/mol
+
+Vina summary → /global/home/hpc4763/RFdiffusion2/RFdiffusion3/pipeline_outputs/vina_docking/vina_summary.json
+Successfully docked: 32/32
+Job finished: Tue Jul 28 10:39:52 AM EDT 2026

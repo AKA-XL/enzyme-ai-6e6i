@@ -1,0 +1,37 @@
+Design : cp_d1_s7
+DCDs   : ['prod.dcd', 'prod_gpu.dcd']
+Logs   : ['prod.log', 'prod_gpu.log']
+Output : /global/home/hpc4763/RFdiffusion2/namd_md/systems/6E6I_cp_d1_s7/analysis
+Zn atom# 3794,  His NE2: [(109, 'Zn_HSD6_NE2'), (552, 'Zn_HSD36_NE2'), (2443, 'Zn_HSD164_NE2')]
+
+[1/6] Thermodynamics...
+  System: 36443 atoms, 224237.8 amu
+  Steps parsed: 5001  time 0.00–50.00 ns
+  Saved thermo_plot.png
+
+Loading trajectory...
+  Frames: 1001, residues: 250, time 0.050–50.0 ns
+
+[2/6] Backbone RMSD...
+  RMSD mean 2.03 ± 0.30 Å  max 2.85 Å
+  Saved rmsd_plot.png
+
+[3/6] RMSF...
+  RMSF mean 13.97 ± 3.20 Å  max 22.49 Å
+  Saved rmsf_plot.png
+
+[4/6] Radius of gyration...
+  Rg mean 17.98 ± 0.14 Å
+  Saved rg_plot.png
+
+[5/6] DSSP (this may take several minutes)...
+  DSSP: helix 59.7%  sheet 11.6%  other 28.6%
+  Saved dssp_plot.png
+
+[6/6] Zn coordination angles...
+  His6–His36: 86.5° ± 3.5°  range 75.9–100.3°
+  His6–His164: 173.0° ± 3.7°  range 155.6–179.8°
+  His36–His164: 90.6° ± 4.6°  range 79.1–106.7°
+  Saved zn_angles_plot.png
+
+✅  All analyses complete for cp_d1_s7. Output in /global/home/hpc4763/RFdiffusion2/namd_md/systems/6E6I_cp_d1_s7/analysis/

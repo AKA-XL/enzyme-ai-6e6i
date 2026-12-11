@@ -1,0 +1,36 @@
+Job started: Fri Aug 21 12:15:37 AM EDT 2026
+Node: frnt110.frontenac.local
+Python: Python 3.12.4
+
+Loading trajectory...
+  1000 frames
+  TSA heavy atoms: 18
+  Pass 1 frame 0/1000
+  Pass 1 frame 200/1000
+  Pass 1 frame 400/1000
+  Pass 1 frame 600/1000
+  Pass 1 frame 800/1000
+  Mean TSA structure computed.
+  Pass 2 frame 0/1000
+  Pass 2 frame 200/1000
+  Pass 2 frame 400/1000
+  Pass 2 frame 600/1000
+  Pass 2 frame 800/1000
+
+  Representative frame: 759  (t = 38.00 ns)
+  RMSD to mean structure: 0.1496 Å
+  Mean RMSD across all frames: 0.4940 Å
+  (Frame 0 RMSD to mean: 2.2424 Å — shows frame 0 is NOT the minimum)
+  Written: /global/home/hpc4763/RFdiffusion2/TSA_MD/systems/T100_d0_s3/rep_frame.pdb
+
+Done. Open rep_frame.pdb in PyMOL:
+  pymol /global/home/hpc4763/RFdiffusion2/TSA_MD/systems/T100_d0_s3/rep_frame.pdb
+  PyMOL> show sticks, resname TSA
+  PyMOL> show spheres, resname ZN2
+  PyMOL> color orange, resname TSA
+  PyMOL> color grey80, polymer
+
+Job finished: Fri Aug 21 12:15:49 AM EDT 2026
+Output files:
+-rw-------. 1 hpc4763 hpc4763  543 Aug 21 00:15 /global/home/hpc4763/RFdiffusion2/TSA_MD/systems/T100_d0_s3/rep_frame_info.txt
+-rw-------. 1 hpc4763 hpc4763 2.9M Aug 21 00:15 /global/home/hpc4763/RFdiffusion2/TSA_MD/systems/T100_d0_s3/rep_frame.pdb

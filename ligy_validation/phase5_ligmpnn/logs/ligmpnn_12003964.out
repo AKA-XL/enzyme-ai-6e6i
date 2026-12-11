@@ -1,0 +1,156 @@
+Job started: Tue Jul  7 12:52:44 AM EDT 2026
+Node: frnt110.frontenac.local
+numpy: 1.26.4 /tmp/numpy_fix_ligmpnn_12003964/numpy/__init__.py
+torch: 2.3.1
+--- Building holo input PDBs ---
+LigY_WT: 5060 protein ATOM + 25 ligand HETATM → LigY_WT_holo.pdb
+LigY_S222A: 5058 protein ATOM + 25 ligand HETATM → LigY_S222A_holo.pdb
+LigY_H223Q: 5056 protein ATOM + 25 ligand HETATM → LigY_H223Q_holo.pdb
+LigY_R234K: 5053 protein ATOM + 25 ligand HETATM → LigY_R234K_holo.pdb
+
+Done. Holo inputs ready for LigandMPNN scoring.
+--- Running LigandMPNN scoring ---
+  Scoring LigY_WT...
+Designing protein from this path: /global/home/hpc4763/RFdiffusion2/ligy_validation/phase5_ligmpnn/holo_inputs/LigY_WT_holo.pdb
+These residues will be redesigned:  ['A1', 'A2', 'A3', 'A4', 'A5', 'A6', 'A7', 'A8', 'A9', 'A10', 'A11', 'A12', 'A13', 'A14', 'A15', 'A16', 'A17', 'A18', 'A19', 'A20', 'A21', 'A22', 'A23', 'A24', 'A25', 'A26', 'A27', 'A28', 'A29', 'A30', 'A31', 'A32', 'A33', 'A34', 'A35', 'A36', 'A37', 'A38', 'A39', 'A40', 'A41', 'A42', 'A43', 'A44', 'A45', 'A46', 'A47', 'A48', 'A49', 'A50', 'A51', 'A52', 'A53', 'A54', 'A55', 'A56', 'A57', 'A58', 'A59', 'A60', 'A61', 'A62', 'A63', 'A64', 'A65', 'A66', 'A67', 'A68', 'A69', 'A70', 'A71', 'A72', 'A73', 'A74', 'A75', 'A76', 'A77', 'A78', 'A79', 'A80', 'A81', 'A82', 'A83', 'A84', 'A85', 'A86', 'A87', 'A88', 'A89', 'A90', 'A91', 'A92', 'A93', 'A94', 'A95', 'A96', 'A97', 'A98', 'A99', 'A100', 'A101', 'A102', 'A103', 'A104', 'A105', 'A106', 'A107', 'A108', 'A109', 'A110', 'A111', 'A112', 'A113', 'A114', 'A115', 'A116', 'A117', 'A118', 'A119', 'A120', 'A121', 'A122', 'A123', 'A124', 'A125', 'A126', 'A127', 'A128', 'A129', 'A130', 'A131', 'A132', 'A133', 'A134', 'A135', 'A136', 'A137', 'A138', 'A139', 'A140', 'A141', 'A142', 'A143', 'A144', 'A145', 'A146', 'A147', 'A148', 'A149', 'A150', 'A151', 'A152', 'A153', 'A154', 'A155', 'A156', 'A157', 'A158', 'A159', 'A160', 'A161', 'A162', 'A163', 'A164', 'A165', 'A166', 'A167', 'A168', 'A169', 'A170', 'A171', 'A172', 'A173', 'A174', 'A175', 'A176', 'A177', 'A178', 'A179', 'A180', 'A181', 'A182', 'A183', 'A184', 'A185', 'A186', 'A187', 'A188', 'A189', 'A190', 'A191', 'A192', 'A193', 'A194', 'A195', 'A196', 'A197', 'A198', 'A199', 'A200', 'A201', 'A202', 'A203', 'A204', 'A205', 'A206', 'A207', 'A208', 'A209', 'A210', 'A211', 'A212', 'A213', 'A214', 'A215', 'A216', 'A217', 'A218', 'A219', 'A220', 'A221', 'A222', 'A223', 'A224', 'A225', 'A226', 'A227', 'A228', 'A229', 'A230', 'A231', 'A232', 'A233', 'A234', 'A235', 'A236', 'A237', 'A238', 'A239', 'A240', 'A241', 'A242', 'A243', 'A244', 'A245', 'A246', 'A247', 'A248', 'A249', 'A250', 'A251', 'A252', 'A253', 'A254', 'A255', 'A256', 'A257', 'A258', 'A259', 'A260', 'A261', 'A262', 'A263', 'A264', 'A265', 'A266', 'A267', 'A268', 'A269', 'A270', 'A271', 'A272', 'A273', 'A274', 'A275', 'A276', 'A277', 'A278', 'A279', 'A280', 'A281', 'A282', 'A283', 'A284', 'A285', 'A286', 'A287', 'A288', 'A289', 'A290', 'A291', 'A292', 'A293', 'A294', 'A295', 'A296', 'A297', 'A298', 'A299', 'A300', 'A301', 'A302', 'A303', 'A304', 'A305', 'A306', 'A307', 'A308', 'A309', 'A310', 'A311', 'A312', 'A313', 'A314', 'A315', 'A316', 'A317', 'A318', 'A319', 'A320', 'A321', 'A322', 'A323', 'A324', 'A325', 'A326', 'A327', 'A328', 'A329', 'A330', 'A331', 'A332', 'A333', 'A334']
+These residues will be fixed:  []
+The number of ligand atoms parsed is equal to: 25
+Type: C, Coords [-20.508  12.161 -26.009], Mask 1
+Type: O, Coords [-19.562  12.371 -26.767], Mask 1
+Type: C, Coords [-20.282  12.    -24.548], Mask 1
+Type: C, Coords [-19.114  11.375 -24.089], Mask 1
+Type: C, Coords [-18.883  11.202 -22.711], Mask 1
+Type: C, Coords [-19.817  11.694 -21.795], Mask 1
+Type: C, Coords [-20.983  12.33  -22.246], Mask 1
+Type: C, Coords [-21.214  12.482 -23.62 ], Mask 1
+Type: C, Coords [-22.003  12.856 -21.304], Mask 1
+Type: O, Coords [-22.956  12.229 -20.885], Mask 1
+Type: O, Coords [-21.773  14.13  -20.937], Mask 1
+Type: O, Coords [-18.173  10.891 -24.965], Mask 1
+Type: O, Coords [-17.724  10.554 -22.372], Mask 1
+Type: C, Coords [-17.78    9.595 -21.323], Mask 1
+Type: C, Coords [-22.56   12.905 -27.205], Mask 1
+Type: C, Coords [-21.881  11.952 -26.541], Mask 1
+Type: C, Coords [-21.993  14.277 -27.145], Mask 1
+Type: O, Coords [-21.242  14.775 -27.962], Mask 1
+Type: O, Coords [-22.372  14.948 -26.046], Mask 1
+Type: C, Coords [-25.099  13.022 -27.52 ], Mask 1
+Type: C, Coords [-23.853  12.591 -27.8  ], Mask 1
+Type: O, Coords [-27.013  13.445 -28.795], Mask 1
+Type: C, Coords [-26.223  12.447 -28.331], Mask 1
+Type: O, Coords [-26.405  11.269 -28.556], Mask 1
+Type: O, Coords [-25.454  13.96  -26.574], Mask 1
+  Done: /global/home/hpc4763/RFdiffusion2/ligy_validation/phase5_ligmpnn/scores/LigY_WT_holo.pt
+  Scoring LigY_S222A...
+Designing protein from this path: /global/home/hpc4763/RFdiffusion2/ligy_validation/phase5_ligmpnn/holo_inputs/LigY_S222A_holo.pdb
+These residues will be redesigned:  ['A1', 'A2', 'A3', 'A4', 'A5', 'A6', 'A7', 'A8', 'A9', 'A10', 'A11', 'A12', 'A13', 'A14', 'A15', 'A16', 'A17', 'A18', 'A19', 'A20', 'A21', 'A22', 'A23', 'A24', 'A25', 'A26', 'A27', 'A28', 'A29', 'A30', 'A31', 'A32', 'A33', 'A34', 'A35', 'A36', 'A37', 'A38', 'A39', 'A40', 'A41', 'A42', 'A43', 'A44', 'A45', 'A46', 'A47', 'A48', 'A49', 'A50', 'A51', 'A52', 'A53', 'A54', 'A55', 'A56', 'A57', 'A58', 'A59', 'A60', 'A61', 'A62', 'A63', 'A64', 'A65', 'A66', 'A67', 'A68', 'A69', 'A70', 'A71', 'A72', 'A73', 'A74', 'A75', 'A76', 'A77', 'A78', 'A79', 'A80', 'A81', 'A82', 'A83', 'A84', 'A85', 'A86', 'A87', 'A88', 'A89', 'A90', 'A91', 'A92', 'A93', 'A94', 'A95', 'A96', 'A97', 'A98', 'A99', 'A100', 'A101', 'A102', 'A103', 'A104', 'A105', 'A106', 'A107', 'A108', 'A109', 'A110', 'A111', 'A112', 'A113', 'A114', 'A115', 'A116', 'A117', 'A118', 'A119', 'A120', 'A121', 'A122', 'A123', 'A124', 'A125', 'A126', 'A127', 'A128', 'A129', 'A130', 'A131', 'A132', 'A133', 'A134', 'A135', 'A136', 'A137', 'A138', 'A139', 'A140', 'A141', 'A142', 'A143', 'A144', 'A145', 'A146', 'A147', 'A148', 'A149', 'A150', 'A151', 'A152', 'A153', 'A154', 'A155', 'A156', 'A157', 'A158', 'A159', 'A160', 'A161', 'A162', 'A163', 'A164', 'A165', 'A166', 'A167', 'A168', 'A169', 'A170', 'A171', 'A172', 'A173', 'A174', 'A175', 'A176', 'A177', 'A178', 'A179', 'A180', 'A181', 'A182', 'A183', 'A184', 'A185', 'A186', 'A187', 'A188', 'A189', 'A190', 'A191', 'A192', 'A193', 'A194', 'A195', 'A196', 'A197', 'A198', 'A199', 'A200', 'A201', 'A202', 'A203', 'A204', 'A205', 'A206', 'A207', 'A208', 'A209', 'A210', 'A211', 'A212', 'A213', 'A214', 'A215', 'A216', 'A217', 'A218', 'A219', 'A220', 'A221', 'A222', 'A223', 'A224', 'A225', 'A226', 'A227', 'A228', 'A229', 'A230', 'A231', 'A232', 'A233', 'A234', 'A235', 'A236', 'A237', 'A238', 'A239', 'A240', 'A241', 'A242', 'A243', 'A244', 'A245', 'A246', 'A247', 'A248', 'A249', 'A250', 'A251', 'A252', 'A253', 'A254', 'A255', 'A256', 'A257', 'A258', 'A259', 'A260', 'A261', 'A262', 'A263', 'A264', 'A265', 'A266', 'A267', 'A268', 'A269', 'A270', 'A271', 'A272', 'A273', 'A274', 'A275', 'A276', 'A277', 'A278', 'A279', 'A280', 'A281', 'A282', 'A283', 'A284', 'A285', 'A286', 'A287', 'A288', 'A289', 'A290', 'A291', 'A292', 'A293', 'A294', 'A295', 'A296', 'A297', 'A298', 'A299', 'A300', 'A301', 'A302', 'A303', 'A304', 'A305', 'A306', 'A307', 'A308', 'A309', 'A310', 'A311', 'A312', 'A313', 'A314', 'A315', 'A316', 'A317', 'A318', 'A319', 'A320', 'A321', 'A322', 'A323', 'A324', 'A325', 'A326', 'A327', 'A328', 'A329', 'A330', 'A331', 'A332', 'A333', 'A334']
+These residues will be fixed:  []
+The number of ligand atoms parsed is equal to: 25
+Type: C, Coords [-20.508  12.161 -26.009], Mask 1
+Type: O, Coords [-19.562  12.371 -26.767], Mask 1
+Type: C, Coords [-20.282  12.    -24.548], Mask 1
+Type: C, Coords [-19.114  11.375 -24.089], Mask 1
+Type: C, Coords [-18.883  11.202 -22.711], Mask 1
+Type: C, Coords [-19.817  11.694 -21.795], Mask 1
+Type: C, Coords [-20.983  12.33  -22.246], Mask 1
+Type: C, Coords [-21.214  12.482 -23.62 ], Mask 1
+Type: C, Coords [-22.003  12.856 -21.304], Mask 1
+Type: O, Coords [-22.956  12.229 -20.885], Mask 1
+Type: O, Coords [-21.773  14.13  -20.937], Mask 1
+Type: O, Coords [-18.173  10.891 -24.965], Mask 1
+Type: O, Coords [-17.724  10.554 -22.372], Mask 1
+Type: C, Coords [-17.78    9.595 -21.323], Mask 1
+Type: C, Coords [-22.56   12.905 -27.205], Mask 1
+Type: C, Coords [-21.881  11.952 -26.541], Mask 1
+Type: C, Coords [-21.993  14.277 -27.145], Mask 1
+Type: O, Coords [-21.242  14.775 -27.962], Mask 1
+Type: O, Coords [-22.372  14.948 -26.046], Mask 1
+Type: C, Coords [-25.099  13.022 -27.52 ], Mask 1
+Type: C, Coords [-23.853  12.591 -27.8  ], Mask 1
+Type: O, Coords [-27.013  13.445 -28.795], Mask 1
+Type: C, Coords [-26.223  12.447 -28.331], Mask 1
+Type: O, Coords [-26.405  11.269 -28.556], Mask 1
+Type: O, Coords [-25.454  13.96  -26.574], Mask 1
+  Done: /global/home/hpc4763/RFdiffusion2/ligy_validation/phase5_ligmpnn/scores/LigY_S222A_holo.pt
+  Scoring LigY_H223Q...
+Designing protein from this path: /global/home/hpc4763/RFdiffusion2/ligy_validation/phase5_ligmpnn/holo_inputs/LigY_H223Q_holo.pdb
+These residues will be redesigned:  ['A1', 'A2', 'A3', 'A4', 'A5', 'A6', 'A7', 'A8', 'A9', 'A10', 'A11', 'A12', 'A13', 'A14', 'A15', 'A16', 'A17', 'A18', 'A19', 'A20', 'A21', 'A22', 'A23', 'A24', 'A25', 'A26', 'A27', 'A28', 'A29', 'A30', 'A31', 'A32', 'A33', 'A34', 'A35', 'A36', 'A37', 'A38', 'A39', 'A40', 'A41', 'A42', 'A43', 'A44', 'A45', 'A46', 'A47', 'A48', 'A49', 'A50', 'A51', 'A52', 'A53', 'A54', 'A55', 'A56', 'A57', 'A58', 'A59', 'A60', 'A61', 'A62', 'A63', 'A64', 'A65', 'A66', 'A67', 'A68', 'A69', 'A70', 'A71', 'A72', 'A73', 'A74', 'A75', 'A76', 'A77', 'A78', 'A79', 'A80', 'A81', 'A82', 'A83', 'A84', 'A85', 'A86', 'A87', 'A88', 'A89', 'A90', 'A91', 'A92', 'A93', 'A94', 'A95', 'A96', 'A97', 'A98', 'A99', 'A100', 'A101', 'A102', 'A103', 'A104', 'A105', 'A106', 'A107', 'A108', 'A109', 'A110', 'A111', 'A112', 'A113', 'A114', 'A115', 'A116', 'A117', 'A118', 'A119', 'A120', 'A121', 'A122', 'A123', 'A124', 'A125', 'A126', 'A127', 'A128', 'A129', 'A130', 'A131', 'A132', 'A133', 'A134', 'A135', 'A136', 'A137', 'A138', 'A139', 'A140', 'A141', 'A142', 'A143', 'A144', 'A145', 'A146', 'A147', 'A148', 'A149', 'A150', 'A151', 'A152', 'A153', 'A154', 'A155', 'A156', 'A157', 'A158', 'A159', 'A160', 'A161', 'A162', 'A163', 'A164', 'A165', 'A166', 'A167', 'A168', 'A169', 'A170', 'A171', 'A172', 'A173', 'A174', 'A175', 'A176', 'A177', 'A178', 'A179', 'A180', 'A181', 'A182', 'A183', 'A184', 'A185', 'A186', 'A187', 'A188', 'A189', 'A190', 'A191', 'A192', 'A193', 'A194', 'A195', 'A196', 'A197', 'A198', 'A199', 'A200', 'A201', 'A202', 'A203', 'A204', 'A205', 'A206', 'A207', 'A208', 'A209', 'A210', 'A211', 'A212', 'A213', 'A214', 'A215', 'A216', 'A217', 'A218', 'A219', 'A220', 'A221', 'A222', 'A223', 'A224', 'A225', 'A226', 'A227', 'A228', 'A229', 'A230', 'A231', 'A232', 'A233', 'A234', 'A235', 'A236', 'A237', 'A238', 'A239', 'A240', 'A241', 'A242', 'A243', 'A244', 'A245', 'A246', 'A247', 'A248', 'A249', 'A250', 'A251', 'A252', 'A253', 'A254', 'A255', 'A256', 'A257', 'A258', 'A259', 'A260', 'A261', 'A262', 'A263', 'A264', 'A265', 'A266', 'A267', 'A268', 'A269', 'A270', 'A271', 'A272', 'A273', 'A274', 'A275', 'A276', 'A277', 'A278', 'A279', 'A280', 'A281', 'A282', 'A283', 'A284', 'A285', 'A286', 'A287', 'A288', 'A289', 'A290', 'A291', 'A292', 'A293', 'A294', 'A295', 'A296', 'A297', 'A298', 'A299', 'A300', 'A301', 'A302', 'A303', 'A304', 'A305', 'A306', 'A307', 'A308', 'A309', 'A310', 'A311', 'A312', 'A313', 'A314', 'A315', 'A316', 'A317', 'A318', 'A319', 'A320', 'A321', 'A322', 'A323', 'A324', 'A325', 'A326', 'A327', 'A328', 'A329', 'A330', 'A331', 'A332', 'A333', 'A334']
+These residues will be fixed:  []
+The number of ligand atoms parsed is equal to: 25
+Type: C, Coords [-20.508  12.161 -26.009], Mask 1
+Type: O, Coords [-19.562  12.371 -26.767], Mask 1
+Type: C, Coords [-20.282  12.    -24.548], Mask 1
+Type: C, Coords [-19.114  11.375 -24.089], Mask 1
+Type: C, Coords [-18.883  11.202 -22.711], Mask 1
+Type: C, Coords [-19.817  11.694 -21.795], Mask 1
+Type: C, Coords [-20.983  12.33  -22.246], Mask 1
+Type: C, Coords [-21.214  12.482 -23.62 ], Mask 1
+Type: C, Coords [-22.003  12.856 -21.304], Mask 1
+Type: O, Coords [-22.956  12.229 -20.885], Mask 1
+Type: O, Coords [-21.773  14.13  -20.937], Mask 1
+Type: O, Coords [-18.173  10.891 -24.965], Mask 1
+Type: O, Coords [-17.724  10.554 -22.372], Mask 1
+Type: C, Coords [-17.78    9.595 -21.323], Mask 1
+Type: C, Coords [-22.56   12.905 -27.205], Mask 1
+Type: C, Coords [-21.881  11.952 -26.541], Mask 1
+Type: C, Coords [-21.993  14.277 -27.145], Mask 1
+Type: O, Coords [-21.242  14.775 -27.962], Mask 1
+Type: O, Coords [-22.372  14.948 -26.046], Mask 1
+Type: C, Coords [-25.099  13.022 -27.52 ], Mask 1
+Type: C, Coords [-23.853  12.591 -27.8  ], Mask 1
+Type: O, Coords [-27.013  13.445 -28.795], Mask 1
+Type: C, Coords [-26.223  12.447 -28.331], Mask 1
+Type: O, Coords [-26.405  11.269 -28.556], Mask 1
+Type: O, Coords [-25.454  13.96  -26.574], Mask 1
+  Done: /global/home/hpc4763/RFdiffusion2/ligy_validation/phase5_ligmpnn/scores/LigY_H223Q_holo.pt
+  Scoring LigY_R234K...
+Designing protein from this path: /global/home/hpc4763/RFdiffusion2/ligy_validation/phase5_ligmpnn/holo_inputs/LigY_R234K_holo.pdb
+These residues will be redesigned:  ['A1', 'A2', 'A3', 'A4', 'A5', 'A6', 'A7', 'A8', 'A9', 'A10', 'A11', 'A12', 'A13', 'A14', 'A15', 'A16', 'A17', 'A18', 'A19', 'A20', 'A21', 'A22', 'A23', 'A24', 'A25', 'A26', 'A27', 'A28', 'A29', 'A30', 'A31', 'A32', 'A33', 'A34', 'A35', 'A36', 'A37', 'A38', 'A39', 'A40', 'A41', 'A42', 'A43', 'A44', 'A45', 'A46', 'A47', 'A48', 'A49', 'A50', 'A51', 'A52', 'A53', 'A54', 'A55', 'A56', 'A57', 'A58', 'A59', 'A60', 'A61', 'A62', 'A63', 'A64', 'A65', 'A66', 'A67', 'A68', 'A69', 'A70', 'A71', 'A72', 'A73', 'A74', 'A75', 'A76', 'A77', 'A78', 'A79', 'A80', 'A81', 'A82', 'A83', 'A84', 'A85', 'A86', 'A87', 'A88', 'A89', 'A90', 'A91', 'A92', 'A93', 'A94', 'A95', 'A96', 'A97', 'A98', 'A99', 'A100', 'A101', 'A102', 'A103', 'A104', 'A105', 'A106', 'A107', 'A108', 'A109', 'A110', 'A111', 'A112', 'A113', 'A114', 'A115', 'A116', 'A117', 'A118', 'A119', 'A120', 'A121', 'A122', 'A123', 'A124', 'A125', 'A126', 'A127', 'A128', 'A129', 'A130', 'A131', 'A132', 'A133', 'A134', 'A135', 'A136', 'A137', 'A138', 'A139', 'A140', 'A141', 'A142', 'A143', 'A144', 'A145', 'A146', 'A147', 'A148', 'A149', 'A150', 'A151', 'A152', 'A153', 'A154', 'A155', 'A156', 'A157', 'A158', 'A159', 'A160', 'A161', 'A162', 'A163', 'A164', 'A165', 'A166', 'A167', 'A168', 'A169', 'A170', 'A171', 'A172', 'A173', 'A174', 'A175', 'A176', 'A177', 'A178', 'A179', 'A180', 'A181', 'A182', 'A183', 'A184', 'A185', 'A186', 'A187', 'A188', 'A189', 'A190', 'A191', 'A192', 'A193', 'A194', 'A195', 'A196', 'A197', 'A198', 'A199', 'A200', 'A201', 'A202', 'A203', 'A204', 'A205', 'A206', 'A207', 'A208', 'A209', 'A210', 'A211', 'A212', 'A213', 'A214', 'A215', 'A216', 'A217', 'A218', 'A219', 'A220', 'A221', 'A222', 'A223', 'A224', 'A225', 'A226', 'A227', 'A228', 'A229', 'A230', 'A231', 'A232', 'A233', 'A234', 'A235', 'A236', 'A237', 'A238', 'A239', 'A240', 'A241', 'A242', 'A243', 'A244', 'A245', 'A246', 'A247', 'A248', 'A249', 'A250', 'A251', 'A252', 'A253', 'A254', 'A255', 'A256', 'A257', 'A258', 'A259', 'A260', 'A261', 'A262', 'A263', 'A264', 'A265', 'A266', 'A267', 'A268', 'A269', 'A270', 'A271', 'A272', 'A273', 'A274', 'A275', 'A276', 'A277', 'A278', 'A279', 'A280', 'A281', 'A282', 'A283', 'A284', 'A285', 'A286', 'A287', 'A288', 'A289', 'A290', 'A291', 'A292', 'A293', 'A294', 'A295', 'A296', 'A297', 'A298', 'A299', 'A300', 'A301', 'A302', 'A303', 'A304', 'A305', 'A306', 'A307', 'A308', 'A309', 'A310', 'A311', 'A312', 'A313', 'A314', 'A315', 'A316', 'A317', 'A318', 'A319', 'A320', 'A321', 'A322', 'A323', 'A324', 'A325', 'A326', 'A327', 'A328', 'A329', 'A330', 'A331', 'A332', 'A333', 'A334']
+These residues will be fixed:  []
+The number of ligand atoms parsed is equal to: 25
+Type: C, Coords [-20.508  12.161 -26.009], Mask 1
+Type: O, Coords [-19.562  12.371 -26.767], Mask 1
+Type: C, Coords [-20.282  12.    -24.548], Mask 1
+Type: C, Coords [-19.114  11.375 -24.089], Mask 1
+Type: C, Coords [-18.883  11.202 -22.711], Mask 1
+Type: C, Coords [-19.817  11.694 -21.795], Mask 1
+Type: C, Coords [-20.983  12.33  -22.246], Mask 1
+Type: C, Coords [-21.214  12.482 -23.62 ], Mask 1
+Type: C, Coords [-22.003  12.856 -21.304], Mask 1
+Type: O, Coords [-22.956  12.229 -20.885], Mask 1
+Type: O, Coords [-21.773  14.13  -20.937], Mask 1
+Type: O, Coords [-18.173  10.891 -24.965], Mask 1
+Type: O, Coords [-17.724  10.554 -22.372], Mask 1
+Type: C, Coords [-17.78    9.595 -21.323], Mask 1
+Type: C, Coords [-22.56   12.905 -27.205], Mask 1
+Type: C, Coords [-21.881  11.952 -26.541], Mask 1
+Type: C, Coords [-21.993  14.277 -27.145], Mask 1
+Type: O, Coords [-21.242  14.775 -27.962], Mask 1
+Type: O, Coords [-22.372  14.948 -26.046], Mask 1
+Type: C, Coords [-25.099  13.022 -27.52 ], Mask 1
+Type: C, Coords [-23.853  12.591 -27.8  ], Mask 1
+Type: O, Coords [-27.013  13.445 -28.795], Mask 1
+Type: C, Coords [-26.223  12.447 -28.331], Mask 1
+Type: O, Coords [-26.405  11.269 -28.556], Mask 1
+Type: O, Coords [-25.454  13.96  -26.574], Mask 1
+  Done: /global/home/hpc4763/RFdiffusion2/ligy_validation/phase5_ligmpnn/scores/LigY_R234K_holo.pt
+--- Extracting scores ---
+LigY_WT: 27 residues within 8.0 Å of ligand
+  overall_confidence=0.4398  ligand_confidence=0.3175
+LigY_S222A: 27 residues within 8.0 Å of ligand
+  overall_confidence=0.4384  ligand_confidence=0.3184
+LigY_H223Q: 27 residues within 8.0 Å of ligand
+  overall_confidence=0.4358  ligand_confidence=0.3127
+LigY_R234K: 27 residues within 8.0 Å of ligand
+  overall_confidence=0.4398  ligand_confidence=0.3175
+
+Saved: /global/home/hpc4763/RFdiffusion2/ligy_validation/phase5_ligmpnn/ligmpnn_scores.csv
+
+Summary:
+Variant          conf_overall   conf_ligand  n_proximal
+----------------------------------------------------------
+  LigY_WT                0.4398        0.3175          27
+  LigY_S222A             0.4384        0.3184          27
+  LigY_H223Q             0.4358        0.3127          27
+  LigY_R234K             0.4398        0.3175          27
+Job finished: Tue Jul  7 12:53:20 AM EDT 2026

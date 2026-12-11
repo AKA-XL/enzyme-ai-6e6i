@@ -1,0 +1,292 @@
+Job started: Tue Jul 28 02:52:39 AM EDT 2026
+Running on node: frnt190.frontenac.local
+Tue Jul 28 02:52:39 2026       
++-----------------------------------------------------------------------------------------+
+| NVIDIA-SMI 580.167.08             Driver Version: 580.167.08     CUDA Version: 13.0     |
++-----------------------------------------+------------------------+----------------------+
+| GPU  Name                 Persistence-M | Bus-Id          Disp.A | Volatile Uncorr. ECC |
+| Fan  Temp   Perf          Pwr:Usage/Cap |           Memory-Usage | GPU-Util  Compute M. |
+|                                         |                        |               MIG M. |
+|=========================================+========================+======================|
+|   0  NVIDIA A100-SXM4-40GB          On  |   00000000:07:00.0 Off |                    0 |
+| N/A   57C    P0            331W /  400W |   15639MiB /  40960MiB |    100%      Default |
+|                                         |                        |             Disabled |
++-----------------------------------------+------------------------+----------------------+
+|   1  NVIDIA A100-SXM4-40GB          On  |   00000000:0F:00.0 Off |                    0 |
+| N/A   25C    P0             53W /  400W |       0MiB /  40960MiB |      0%      Default |
+|                                         |                        |             Disabled |
++-----------------------------------------+------------------------+----------------------+
+|   2  NVIDIA A100-SXM4-40GB          On  |   00000000:47:00.0 Off |                    0 |
+| N/A   60C    P0            355W /  400W |   15691MiB /  40960MiB |     98%      Default |
+|                                         |                        |             Disabled |
++-----------------------------------------+------------------------+----------------------+
+|   3  NVIDIA A100-SXM4-40GB          On  |   00000000:4E:00.0 Off |                    0 |
+| N/A   55C    P0            323W /  400W |   15642MiB /  40960MiB |     98%      Default |
+|                                         |                        |             Disabled |
++-----------------------------------------+------------------------+----------------------+
+|   4  NVIDIA A100-SXM4-40GB          On  |   00000000:87:00.0 Off |                    0 |
+| N/A   64C    P0            240W /  400W |    6451MiB /  40960MiB |     98%      Default |
+|                                         |                        |             Disabled |
++-----------------------------------------+------------------------+----------------------+
+|   5  NVIDIA A100-SXM4-40GB          On  |   00000000:90:00.0 Off |                    0 |
+| N/A   49C    P0            249W /  400W |   36931MiB /  40960MiB |    100%      Default |
+|                                         |                        |             Disabled |
++-----------------------------------------+------------------------+----------------------+
+|   6  NVIDIA A100-SXM4-40GB          On  |   00000000:B7:00.0 Off |                    0 |
+| N/A   67C    P0            277W /  400W |    6452MiB /  40960MiB |     98%      Default |
+|                                         |                        |             Disabled |
++-----------------------------------------+------------------------+----------------------+
+|   7  NVIDIA A100-SXM4-40GB          On  |   00000000:BD:00.0 Off |                    0 |
+| N/A   64C    P0            304W /  400W |    6452MiB /  40960MiB |     76%      Default |
+|                                         |                        |             Disabled |
++-----------------------------------------+------------------------+----------------------+
+
++-----------------------------------------------------------------------------------------+
+| Processes:                                                                              |
+|  GPU   GI   CI              PID   Type   Process name                        GPU Memory |
+|        ID   ID                                                               Usage      |
+|=========================================================================================|
+|    0   N/A  N/A          411994      C   python                                15630MiB |
+|    2   N/A  N/A          158153      C   python                                15682MiB |
+|    3   N/A  N/A         3825677      C   python                                15630MiB |
+|    4   N/A  N/A          903288      C   python3.11                             6440MiB |
+|    5   N/A  N/A          278410      C   python                                36922MiB |
+|    6   N/A  N/A         2618011      C   python3.11                             6440MiB |
+|    7   N/A  N/A          903245      C   python3.11                             6440MiB |
++-----------------------------------------------------------------------------------------+
+numpy: 1.26.4 /tmp/numpy_fix_chai1_12055747/numpy/__init__.py
+numba OK: 0.61.0
+torch 2.3.1 | CUDA: True
+Running Chai-1 holo prediction for RFD3 designs...
+HVS SMILES: [H]/C(C(=O)C(=O)[O-])=C(\C([H])C(=O)c1c([H])c([H])c([H])c([H])c1[H])C([H])([H])[H]
+
+Loaded 32 sequences from /global/home/hpc4763/RFdiffusion2/RFdiffusion3/rfd3_all_designs.fasta
+
+[01/32] rfd3_T100_m0_s0 (189 aa) — folding holo...
+Score=0.3600, writing output to /tmp/tmp36ifs2ex/chai_out/pred.model_idx_0.cif
+Score=0.3646, writing output to /tmp/tmp36ifs2ex/chai_out/pred.model_idx_1.cif
+Score=0.3548, writing output to /tmp/tmp36ifs2ex/chai_out/pred.model_idx_2.cif
+Score=0.3499, writing output to /tmp/tmp36ifs2ex/chai_out/pred.model_idx_3.cif
+Score=0.3607, writing output to /tmp/tmp36ifs2ex/chai_out/pred.model_idx_4.cif
+ done (pLDDT_all=77.1, pLDDT_cat=63.5)
+[02/32] rfd3_T100_m0_s1 (189 aa) — folding holo...
+Score=0.3783, writing output to /tmp/tmpui4ob4d5/chai_out/pred.model_idx_0.cif
+Score=0.3802, writing output to /tmp/tmpui4ob4d5/chai_out/pred.model_idx_1.cif
+Score=0.3575, writing output to /tmp/tmpui4ob4d5/chai_out/pred.model_idx_2.cif
+Score=0.3748, writing output to /tmp/tmpui4ob4d5/chai_out/pred.model_idx_3.cif
+Score=0.3769, writing output to /tmp/tmpui4ob4d5/chai_out/pred.model_idx_4.cif
+ done (pLDDT_all=81.0, pLDDT_cat=71.5)
+[03/32] rfd3_T100_m0_s2 (189 aa) — folding holo...
+Score=0.4462, writing output to /tmp/tmplxqre4zk/chai_out/pred.model_idx_0.cif
+Score=0.4694, writing output to /tmp/tmplxqre4zk/chai_out/pred.model_idx_1.cif
+Score=0.4423, writing output to /tmp/tmplxqre4zk/chai_out/pred.model_idx_2.cif
+Score=0.4718, writing output to /tmp/tmplxqre4zk/chai_out/pred.model_idx_3.cif
+Score=0.4682, writing output to /tmp/tmplxqre4zk/chai_out/pred.model_idx_4.cif
+ done (pLDDT_all=76.6, pLDDT_cat=59.1)
+[04/32] rfd3_T100_m0_s3 (189 aa) — folding holo...
+Score=0.2464, writing output to /tmp/tmpfv0_27cs/chai_out/pred.model_idx_0.cif
+Score=0.2442, writing output to /tmp/tmpfv0_27cs/chai_out/pred.model_idx_1.cif
+Score=0.2409, writing output to /tmp/tmpfv0_27cs/chai_out/pred.model_idx_2.cif
+Score=0.2587, writing output to /tmp/tmpfv0_27cs/chai_out/pred.model_idx_3.cif
+Score=0.2537, writing output to /tmp/tmpfv0_27cs/chai_out/pred.model_idx_4.cif
+ done (pLDDT_all=63.0, pLDDT_cat=49.5)
+[05/32] rfd3_T100_m0_s4 (189 aa) — folding holo...
+Score=0.2653, writing output to /tmp/tmpzevgirqp/chai_out/pred.model_idx_0.cif
+Score=0.2911, writing output to /tmp/tmpzevgirqp/chai_out/pred.model_idx_1.cif
+Score=0.2889, writing output to /tmp/tmpzevgirqp/chai_out/pred.model_idx_2.cif
+Score=0.2935, writing output to /tmp/tmpzevgirqp/chai_out/pred.model_idx_3.cif
+Score=0.2925, writing output to /tmp/tmpzevgirqp/chai_out/pred.model_idx_4.cif
+ done (pLDDT_all=69.3, pLDDT_cat=55.4)
+[06/32] rfd3_T100_m0_s5 (189 aa) — folding holo...
+Score=0.3274, writing output to /tmp/tmpizywsfzw/chai_out/pred.model_idx_0.cif
+Score=0.3380, writing output to /tmp/tmpizywsfzw/chai_out/pred.model_idx_1.cif
+Score=0.3382, writing output to /tmp/tmpizywsfzw/chai_out/pred.model_idx_2.cif
+Score=0.3291, writing output to /tmp/tmpizywsfzw/chai_out/pred.model_idx_3.cif
+Score=0.3394, writing output to /tmp/tmpizywsfzw/chai_out/pred.model_idx_4.cif
+ done (pLDDT_all=77.5, pLDDT_cat=66.9)
+[07/32] rfd3_T100_m0_s6 (189 aa) — folding holo...
+Score=0.3261, writing output to /tmp/tmpuwj9ycub/chai_out/pred.model_idx_0.cif
+Score=0.3284, writing output to /tmp/tmpuwj9ycub/chai_out/pred.model_idx_1.cif
+Score=0.3338, writing output to /tmp/tmpuwj9ycub/chai_out/pred.model_idx_2.cif
+Score=0.3304, writing output to /tmp/tmpuwj9ycub/chai_out/pred.model_idx_3.cif
+Score=0.3123, writing output to /tmp/tmpuwj9ycub/chai_out/pred.model_idx_4.cif
+ done (pLDDT_all=78.6, pLDDT_cat=64.6)
+[08/32] rfd3_T100_m0_s7 (189 aa) — folding holo...
+Score=0.4437, writing output to /tmp/tmpfamq06sj/chai_out/pred.model_idx_0.cif
+Score=0.4519, writing output to /tmp/tmpfamq06sj/chai_out/pred.model_idx_1.cif
+Score=0.4483, writing output to /tmp/tmpfamq06sj/chai_out/pred.model_idx_2.cif
+Score=0.4508, writing output to /tmp/tmpfamq06sj/chai_out/pred.model_idx_3.cif
+Score=0.4486, writing output to /tmp/tmpfamq06sj/chai_out/pred.model_idx_4.cif
+ done (pLDDT_all=89.5, pLDDT_cat=81.6)
+[09/32] rfd3_T100_m1_s0 (189 aa) — folding holo...
+Score=0.5567, writing output to /tmp/tmpcz4b3ztf/chai_out/pred.model_idx_0.cif
+Score=0.5476, writing output to /tmp/tmpcz4b3ztf/chai_out/pred.model_idx_1.cif
+Score=0.5558, writing output to /tmp/tmpcz4b3ztf/chai_out/pred.model_idx_2.cif
+Score=0.5553, writing output to /tmp/tmpcz4b3ztf/chai_out/pred.model_idx_3.cif
+Score=0.5501, writing output to /tmp/tmpcz4b3ztf/chai_out/pred.model_idx_4.cif
+ done (pLDDT_all=88.0, pLDDT_cat=86.4)
+[10/32] rfd3_T100_m1_s1 (189 aa) — folding holo...
+Score=0.2195, writing output to /tmp/tmpw0p16jt_/chai_out/pred.model_idx_0.cif
+Score=0.2181, writing output to /tmp/tmpw0p16jt_/chai_out/pred.model_idx_1.cif
+Score=0.2192, writing output to /tmp/tmpw0p16jt_/chai_out/pred.model_idx_2.cif
+Score=0.2083, writing output to /tmp/tmpw0p16jt_/chai_out/pred.model_idx_3.cif
+Score=0.2058, writing output to /tmp/tmpw0p16jt_/chai_out/pred.model_idx_4.cif
+ done (pLDDT_all=64.5, pLDDT_cat=56.2)
+[11/32] rfd3_T100_m1_s2 (189 aa) — folding holo...
+Score=0.5402, writing output to /tmp/tmp09h9u5oi/chai_out/pred.model_idx_0.cif
+Score=0.5552, writing output to /tmp/tmp09h9u5oi/chai_out/pred.model_idx_1.cif
+Score=0.5639, writing output to /tmp/tmp09h9u5oi/chai_out/pred.model_idx_2.cif
+Score=0.5683, writing output to /tmp/tmp09h9u5oi/chai_out/pred.model_idx_3.cif
+Score=0.5449, writing output to /tmp/tmp09h9u5oi/chai_out/pred.model_idx_4.cif
+ done (pLDDT_all=93.7, pLDDT_cat=90.7)
+[12/32] rfd3_T100_m1_s3 (189 aa) — folding holo...
+Score=0.4613, writing output to /tmp/tmps34dtdua/chai_out/pred.model_idx_0.cif
+Score=0.4699, writing output to /tmp/tmps34dtdua/chai_out/pred.model_idx_1.cif
+Score=0.4635, writing output to /tmp/tmps34dtdua/chai_out/pred.model_idx_2.cif
+Score=0.4708, writing output to /tmp/tmps34dtdua/chai_out/pred.model_idx_3.cif
+Score=0.4620, writing output to /tmp/tmps34dtdua/chai_out/pred.model_idx_4.cif
+ done (pLDDT_all=86.0, pLDDT_cat=79.4)
+[13/32] rfd3_T100_m1_s4 (189 aa) — folding holo...
+Score=0.5642, writing output to /tmp/tmpj4zshv_f/chai_out/pred.model_idx_0.cif
+Score=0.5674, writing output to /tmp/tmpj4zshv_f/chai_out/pred.model_idx_1.cif
+Score=0.5628, writing output to /tmp/tmpj4zshv_f/chai_out/pred.model_idx_2.cif
+Score=0.5670, writing output to /tmp/tmpj4zshv_f/chai_out/pred.model_idx_3.cif
+Score=0.5541, writing output to /tmp/tmpj4zshv_f/chai_out/pred.model_idx_4.cif
+ done (pLDDT_all=90.6, pLDDT_cat=84.3)
+[14/32] rfd3_T100_m1_s5 (189 aa) — folding holo...
+Score=0.5006, writing output to /tmp/tmpgl632kvj/chai_out/pred.model_idx_0.cif
+Score=0.5067, writing output to /tmp/tmpgl632kvj/chai_out/pred.model_idx_1.cif
+Score=0.4587, writing output to /tmp/tmpgl632kvj/chai_out/pred.model_idx_2.cif
+Score=0.4569, writing output to /tmp/tmpgl632kvj/chai_out/pred.model_idx_3.cif
+Score=0.4589, writing output to /tmp/tmpgl632kvj/chai_out/pred.model_idx_4.cif
+ done (pLDDT_all=84.5, pLDDT_cat=75.0)
+[15/32] rfd3_T100_m1_s6 (189 aa) — folding holo...
+Score=0.6008, writing output to /tmp/tmpmyywr4jm/chai_out/pred.model_idx_0.cif
+Score=0.5930, writing output to /tmp/tmpmyywr4jm/chai_out/pred.model_idx_1.cif
+Score=0.5933, writing output to /tmp/tmpmyywr4jm/chai_out/pred.model_idx_2.cif
+Score=0.5951, writing output to /tmp/tmpmyywr4jm/chai_out/pred.model_idx_3.cif
+Score=0.6001, writing output to /tmp/tmpmyywr4jm/chai_out/pred.model_idx_4.cif
+ done (pLDDT_all=91.5, pLDDT_cat=81.6)
+[16/32] rfd3_T100_m1_s7 (189 aa) — folding holo...
+Score=0.4080, writing output to /tmp/tmpfcx50e47/chai_out/pred.model_idx_0.cif
+Score=0.4012, writing output to /tmp/tmpfcx50e47/chai_out/pred.model_idx_1.cif
+Score=0.4635, writing output to /tmp/tmpfcx50e47/chai_out/pred.model_idx_2.cif
+Score=0.4018, writing output to /tmp/tmpfcx50e47/chai_out/pred.model_idx_3.cif
+Score=0.3963, writing output to /tmp/tmpfcx50e47/chai_out/pred.model_idx_4.cif
+ done (pLDDT_all=83.5, pLDDT_cat=76.7)
+[17/32] rfd3_cp_m0_s0 (153 aa) — folding holo...
+Score=0.3738, writing output to /tmp/tmpxgxbxrft/chai_out/pred.model_idx_0.cif
+Score=0.3707, writing output to /tmp/tmpxgxbxrft/chai_out/pred.model_idx_1.cif
+Score=0.3742, writing output to /tmp/tmpxgxbxrft/chai_out/pred.model_idx_2.cif
+Score=0.3804, writing output to /tmp/tmpxgxbxrft/chai_out/pred.model_idx_3.cif
+Score=0.3771, writing output to /tmp/tmpxgxbxrft/chai_out/pred.model_idx_4.cif
+ done (pLDDT_all=93.4, pLDDT_cat=86.8)
+[18/32] rfd3_cp_m0_s1 (153 aa) — folding holo...
+Score=0.4940, writing output to /tmp/tmpz39cjw_q/chai_out/pred.model_idx_0.cif
+Score=0.4415, writing output to /tmp/tmpz39cjw_q/chai_out/pred.model_idx_1.cif
+Score=0.5034, writing output to /tmp/tmpz39cjw_q/chai_out/pred.model_idx_2.cif
+Score=0.4981, writing output to /tmp/tmpz39cjw_q/chai_out/pred.model_idx_3.cif
+Score=0.5023, writing output to /tmp/tmpz39cjw_q/chai_out/pred.model_idx_4.cif
+ done (pLDDT_all=91.9, pLDDT_cat=88.5)
+[19/32] rfd3_cp_m0_s2 (153 aa) — folding holo...
+Score=0.5570, writing output to /tmp/tmpxaxkzxhh/chai_out/pred.model_idx_0.cif
+Score=0.5507, writing output to /tmp/tmpxaxkzxhh/chai_out/pred.model_idx_1.cif
+Score=0.5515, writing output to /tmp/tmpxaxkzxhh/chai_out/pred.model_idx_2.cif
+Score=0.5549, writing output to /tmp/tmpxaxkzxhh/chai_out/pred.model_idx_3.cif
+Score=0.5399, writing output to /tmp/tmpxaxkzxhh/chai_out/pred.model_idx_4.cif
+ done (pLDDT_all=93.5, pLDDT_cat=90.8)
+[20/32] rfd3_cp_m0_s3 (153 aa) — folding holo...
+Score=0.6314, writing output to /tmp/tmp6ngpx_50/chai_out/pred.model_idx_0.cif
+Score=0.7471, writing output to /tmp/tmp6ngpx_50/chai_out/pred.model_idx_1.cif
+Score=0.7483, writing output to /tmp/tmp6ngpx_50/chai_out/pred.model_idx_2.cif
+Score=0.5920, writing output to /tmp/tmp6ngpx_50/chai_out/pred.model_idx_3.cif
+Score=0.7481, writing output to /tmp/tmp6ngpx_50/chai_out/pred.model_idx_4.cif
+ done (pLDDT_all=95.1, pLDDT_cat=93.1)
+[21/32] rfd3_cp_m0_s4 (153 aa) — folding holo...
+Score=0.4670, writing output to /tmp/tmp9c1yv1vo/chai_out/pred.model_idx_0.cif
+Score=0.4362, writing output to /tmp/tmp9c1yv1vo/chai_out/pred.model_idx_1.cif
+Score=0.4660, writing output to /tmp/tmp9c1yv1vo/chai_out/pred.model_idx_2.cif
+Score=0.4174, writing output to /tmp/tmp9c1yv1vo/chai_out/pred.model_idx_3.cif
+Score=0.4644, writing output to /tmp/tmp9c1yv1vo/chai_out/pred.model_idx_4.cif
+ done (pLDDT_all=91.1, pLDDT_cat=84.8)
+[22/32] rfd3_cp_m0_s5 (153 aa) — folding holo...
+Score=0.4451, writing output to /tmp/tmp_033pd72/chai_out/pred.model_idx_0.cif
+Score=0.4470, writing output to /tmp/tmp_033pd72/chai_out/pred.model_idx_1.cif
+Score=0.4473, writing output to /tmp/tmp_033pd72/chai_out/pred.model_idx_2.cif
+Score=0.4458, writing output to /tmp/tmp_033pd72/chai_out/pred.model_idx_3.cif
+Score=0.4397, writing output to /tmp/tmp_033pd72/chai_out/pred.model_idx_4.cif
+ done (pLDDT_all=88.2, pLDDT_cat=82.1)
+[23/32] rfd3_cp_m0_s6 (153 aa) — folding holo...
+Score=0.5113, writing output to /tmp/tmpki22vjap/chai_out/pred.model_idx_0.cif
+Score=0.5120, writing output to /tmp/tmpki22vjap/chai_out/pred.model_idx_1.cif
+Score=0.5119, writing output to /tmp/tmpki22vjap/chai_out/pred.model_idx_2.cif
+Score=0.5132, writing output to /tmp/tmpki22vjap/chai_out/pred.model_idx_3.cif
+Score=0.5048, writing output to /tmp/tmpki22vjap/chai_out/pred.model_idx_4.cif
+ done (pLDDT_all=93.6, pLDDT_cat=90.8)
+[24/32] rfd3_cp_m0_s7 (153 aa) — folding holo...
+Score=0.5126, writing output to /tmp/tmp7876xhok/chai_out/pred.model_idx_0.cif
+Score=0.5501, writing output to /tmp/tmp7876xhok/chai_out/pred.model_idx_1.cif
+Score=0.5376, writing output to /tmp/tmp7876xhok/chai_out/pred.model_idx_2.cif
+Score=0.5302, writing output to /tmp/tmp7876xhok/chai_out/pred.model_idx_3.cif
+Score=0.5528, writing output to /tmp/tmp7876xhok/chai_out/pred.model_idx_4.cif
+ done (pLDDT_all=91.2, pLDDT_cat=84.1)
+[25/32] rfd3_cp_m1_s0 (153 aa) — folding holo...
+Score=0.4030, writing output to /tmp/tmpaihzvz70/chai_out/pred.model_idx_0.cif
+Score=0.3995, writing output to /tmp/tmpaihzvz70/chai_out/pred.model_idx_1.cif
+Score=0.3973, writing output to /tmp/tmpaihzvz70/chai_out/pred.model_idx_2.cif
+Score=0.4008, writing output to /tmp/tmpaihzvz70/chai_out/pred.model_idx_3.cif
+Score=0.3933, writing output to /tmp/tmpaihzvz70/chai_out/pred.model_idx_4.cif
+ done (pLDDT_all=72.8, pLDDT_cat=69.5)
+[26/32] rfd3_cp_m1_s1 (153 aa) — folding holo...
+Score=0.2004, writing output to /tmp/tmpvqxgfhgb/chai_out/pred.model_idx_0.cif
+Score=0.2071, writing output to /tmp/tmpvqxgfhgb/chai_out/pred.model_idx_1.cif
+Score=0.2068, writing output to /tmp/tmpvqxgfhgb/chai_out/pred.model_idx_2.cif
+Score=0.2165, writing output to /tmp/tmpvqxgfhgb/chai_out/pred.model_idx_3.cif
+Score=0.1797, writing output to /tmp/tmpvqxgfhgb/chai_out/pred.model_idx_4.cif
+ done (pLDDT_all=62.5, pLDDT_cat=59.2)
+[27/32] rfd3_cp_m1_s2 (153 aa) — folding holo...
+Score=0.3525, writing output to /tmp/tmphhh10rm7/chai_out/pred.model_idx_0.cif
+Score=0.3616, writing output to /tmp/tmphhh10rm7/chai_out/pred.model_idx_1.cif
+Score=0.3592, writing output to /tmp/tmphhh10rm7/chai_out/pred.model_idx_2.cif
+Score=0.3602, writing output to /tmp/tmphhh10rm7/chai_out/pred.model_idx_3.cif
+Score=0.3197, writing output to /tmp/tmphhh10rm7/chai_out/pred.model_idx_4.cif
+ done (pLDDT_all=74.7, pLDDT_cat=68.8)
+[28/32] rfd3_cp_m1_s3 (153 aa) — folding holo...
+Score=0.3398, writing output to /tmp/tmp3moix9dw/chai_out/pred.model_idx_0.cif
+Score=0.3380, writing output to /tmp/tmp3moix9dw/chai_out/pred.model_idx_1.cif
+Score=0.3391, writing output to /tmp/tmp3moix9dw/chai_out/pred.model_idx_2.cif
+Score=0.3402, writing output to /tmp/tmp3moix9dw/chai_out/pred.model_idx_3.cif
+Score=0.3129, writing output to /tmp/tmp3moix9dw/chai_out/pred.model_idx_4.cif
+ done (pLDDT_all=71.7, pLDDT_cat=65.9)
+[29/32] rfd3_cp_m1_s4 (153 aa) — folding holo...
+Score=0.3444, writing output to /tmp/tmpkl2rqkhv/chai_out/pred.model_idx_0.cif
+Score=0.3497, writing output to /tmp/tmpkl2rqkhv/chai_out/pred.model_idx_1.cif
+Score=0.3425, writing output to /tmp/tmpkl2rqkhv/chai_out/pred.model_idx_2.cif
+Score=0.3445, writing output to /tmp/tmpkl2rqkhv/chai_out/pred.model_idx_3.cif
+Score=0.3541, writing output to /tmp/tmpkl2rqkhv/chai_out/pred.model_idx_4.cif
+ done (pLDDT_all=74.3, pLDDT_cat=66.7)
+[30/32] rfd3_cp_m1_s5 (153 aa) — folding holo...
+Score=0.2827, writing output to /tmp/tmpphpdzlaf/chai_out/pred.model_idx_0.cif
+Score=0.2762, writing output to /tmp/tmpphpdzlaf/chai_out/pred.model_idx_1.cif
+Score=0.3045, writing output to /tmp/tmpphpdzlaf/chai_out/pred.model_idx_2.cif
+Score=0.3073, writing output to /tmp/tmpphpdzlaf/chai_out/pred.model_idx_3.cif
+Score=0.3048, writing output to /tmp/tmpphpdzlaf/chai_out/pred.model_idx_4.cif
+ done (pLDDT_all=68.6, pLDDT_cat=65.5)
+[31/32] rfd3_cp_m1_s6 (153 aa) — folding holo...
+Score=0.2081, writing output to /tmp/tmphlhbewww/chai_out/pred.model_idx_0.cif
+Score=0.2161, writing output to /tmp/tmphlhbewww/chai_out/pred.model_idx_1.cif
+Score=0.1906, writing output to /tmp/tmphlhbewww/chai_out/pred.model_idx_2.cif
+Score=0.2170, writing output to /tmp/tmphlhbewww/chai_out/pred.model_idx_3.cif
+Score=0.2142, writing output to /tmp/tmphlhbewww/chai_out/pred.model_idx_4.cif
+ done (pLDDT_all=61.8, pLDDT_cat=59.6)
+[32/32] rfd3_cp_m1_s7 (153 aa) — folding holo...
+Score=0.3444, writing output to /tmp/tmpx3pv6g4g/chai_out/pred.model_idx_0.cif
+Score=0.3467, writing output to /tmp/tmpx3pv6g4g/chai_out/pred.model_idx_1.cif
+Score=0.3445, writing output to /tmp/tmpx3pv6g4g/chai_out/pred.model_idx_2.cif
+Score=0.3400, writing output to /tmp/tmpx3pv6g4g/chai_out/pred.model_idx_3.cif
+Score=0.3425, writing output to /tmp/tmpx3pv6g4g/chai_out/pred.model_idx_4.cif
+ done (pLDDT_all=74.6, pLDDT_cat=67.9)
+
+PDB files : /global/home/hpc4763/RFdiffusion2/RFdiffusion3/chai1_predictions/
+Summary   : /global/home/hpc4763/RFdiffusion2/RFdiffusion3/chai1_predictions/plddt_summary.json
+Job finished: Tue Jul 28 03:22:56 AM EDT 2026

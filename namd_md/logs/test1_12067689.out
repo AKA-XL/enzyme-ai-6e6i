@@ -1,0 +1,12 @@
+Job started: Sun Aug  9 11:41:56 PM EDT 2026
+Test design: 6E6I_T100_d0_s0
+Node: frnt153.frontenac.local
+CUDA_VISIBLE_DEVICES: 0
+
+=== Step A: Building solvated system with VMD psfgen ===
+  chain_A.pdb: 1758 heavy atoms
+  chain_B.pdb: 17 heavy atoms
+  chain_C.pdb: 1 heavy atoms
+  ZN coords: 1.218 1.308 3.354
+ZN coordinates: 1.218 1.308 3.354
+ERROR: ionized.psf not created — psfgen/solvation failed

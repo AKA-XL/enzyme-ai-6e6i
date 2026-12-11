@@ -1,0 +1,9 @@
+# MD production trajectories are stored via Git LFS (24 GB, 275 files).
+# Requires `git lfs install` and a GitHub LFS data pack to clone or push.
+*.dcd filter=lfs diff=lfs merge=lfs -text
+
+# Binary simulation artifacts: never line-ending-normalised or diffed as text.
+*.psf  -text
+*.coor -text
+*.vel  -text
+*.map  -text

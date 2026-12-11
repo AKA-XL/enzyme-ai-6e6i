@@ -1,0 +1,32 @@
+The following modules were not unloaded:
+  (Use "module --force purge" to unload all):
+
+  1) CCconfig        6)  ucx/1.14.1         11) flexiblas/3.3.1
+  2) gentoo/2023     7)  libfabric/1.18.0   12) imkl/2023.2.0
+  3) gcccore/.12.3   8)  pmix/4.2.4         13) StdEnv/2023
+  4) gcc/12.3        9)  ucc/1.2.0
+  5) hwloc/2.9.1     10) openmpi/4.1.5
+Traceback (most recent call last):
+  File "<stdin>", line 2, in <module>
+  File "/global/home/hpc4763/.local/lib/python3.12/site-packages/MDAnalysis/core/universe.py", line 593, in __init__
+    self.load_new(
+  File "/global/home/hpc4763/.local/lib/python3.12/site-packages/MDAnalysis/core/universe.py", line 852, in load_new
+    self.trajectory = reader(filename, format=format, **kwargs)
+                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/global/home/hpc4763/.local/lib/python3.12/site-packages/MDAnalysis/lib/util.py", line 2701, in wrapper
+    return func(self, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/global/home/hpc4763/.local/lib/python3.12/site-packages/MDAnalysis/coordinates/DCD.py", line 150, in __init__
+    self._file = DCDFile(self.filename)
+                 ^^^^^^^^^^^^^^^^^^^^^^
+  File "MDAnalysis/lib/formats/libdcd.pyx", line 168, in MDAnalysis.lib.formats.libdcd.DCDFile.__cinit__
+  File "MDAnalysis/lib/formats/libdcd.pyx", line 257, in MDAnalysis.lib.formats.libdcd.DCDFile.open
+OSError: DCD file does not exist
+Exception ignored in: <function ReaderBase.__del__ at 0x14a1946e5300>
+Traceback (most recent call last):
+  File "/global/home/hpc4763/.local/lib/python3.12/site-packages/MDAnalysis/coordinates/base.py", line 1533, in __del__
+    self.close()
+  File "/global/home/hpc4763/.local/lib/python3.12/site-packages/MDAnalysis/coordinates/DCD.py", line 187, in close
+    self._file.close()
+    ^^^^^^^^^^
+AttributeError: 'DCDReader' object has no attribute '_file'

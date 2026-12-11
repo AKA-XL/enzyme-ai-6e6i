@@ -1,0 +1,39 @@
+Job started: Tue Aug 25 12:55:23 PM EDT 2026
+Total frames: 1000  |  Plateau: 501 frames  (t=25.0–50.0 ns)
+Active-site atoms: 991
+  Pass 1  0/501
+  Pass 1  100/501
+  Pass 1  200/501
+  Pass 1  300/501
+  Pass 1  400/501
+  Pass 1  500/501
+  Plateau mean computed.
+  Pass 2  0/501
+  Pass 2  100/501
+  Pass 2  200/501
+  Pass 2  300/501
+  Pass 2  400/501
+  Pass 2  500/501
+
+Plateau representative frame : 608  (t = 30.45 ns)
+RMSD to plateau mean         : 2.0971 A
+Plateau RMSD stats           : mean=3.809 A  sigma=1.318 A
+Written: rep_frame_plateau.pdb
+Written: analysis/rep_plateau_rmsd.csv
+
+Done.
+
+Job finished: Tue Aug 25 12:55:36 PM EDT 2026
+Plateau Representative Frame — 6E6I_T100_d0_s3 (prod_v2.dcd)
+========================================================
+Frame index : 608
+Time        : 30.45 ns
+
+RMSD to plateau mean (25.0–50 ns): 2.0971 A
+Plateau RMSD: mean=3.809 A  sigma=1.318 A
+
+Active-site selection for RMSD:
+  backbone + Zn + His[36, 141, 188] heavy atoms
+
+Method: Kabsch backbone alignment, mean computed from plateau frames only.
+Output PDB: /global/home/hpc4763/RFdiffusion2/namd_md/systems/6E6I_T100_d0_s3/rep_frame_plateau.pdb

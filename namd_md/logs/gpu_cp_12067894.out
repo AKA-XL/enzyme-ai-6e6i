@@ -1,0 +1,42 @@
+Job started: Mon Aug 10 12:58:11 PM EDT 2026
+Node: frnt190.frontenac.local
+GPU: 5
+NVIDIA A100-SXM4-40GB, 40960 MiB
+NVIDIA A100-SXM4-40GB, 40960 MiB
+NVIDIA A100-SXM4-40GB, 40960 MiB
+NVIDIA A100-SXM4-40GB, 40960 MiB
+NVIDIA A100-SXM4-40GB, 40960 MiB
+NVIDIA A100-SXM4-40GB, 40960 MiB
+NVIDIA A100-SXM4-40GB, 40960 MiB
+NVIDIA A100-SXM4-40GB, 40960 MiB
+  3) gentoo/2023 => gentoo/2020           7) ucx/1.14.1 => ucx/1.8.0
+  4) imkl/2023.2.0 => imkl/2020.1.217
+
+NAMD binary: /cvmfs/soft.computecanada.ca/easybuild/software/2020/avx2/CUDA/intel2020/cuda11.0/namd-ucx-smp/2.14/namd2
+
+=== Minimization (GPU, UCX-SMP) ===
+------- Partition 0 Processor 0 Exiting: Called CmiAbort ------
+Reason: UCX: runtime_init failed: 3
+[0] Stack Traceback:
+  [0:0] namd2 0x155a346 CmiAbortHelper(char const*, char const*, char const*, int, int)
+  [0:1] namd2 0x155a2eb CmiAbort
+  [0:2] namd2 0x155a0ee LrtsInit(int*, char***, int*, int*)
+  [0:3] namd2 0x155a706 ConverseInit
+  [0:4] namd2 0x774554 BackEnd::init(int, char**)
+  [0:5] namd2 0x76da52 main
+  [0:6] libc.so.6 0x15477c069e1b __libc_start_main
+  [0:7] namd2 0x67c12a _start
+
+UCX-SMP failed — retrying with ++local (shared-memory Charm++ mode)...
+------- Partition 0 Processor 0 Exiting: Called CmiAbort ------
+Reason: UCX: runtime_init failed: 3
+[0] Stack Traceback:
+  [0:0] namd2 0x155a346 CmiAbortHelper(char const*, char const*, char const*, int, int)
+  [0:1] namd2 0x155a2eb CmiAbort
+  [0:2] namd2 0x155a0ee LrtsInit(int*, char***, int*, int*)
+  [0:3] namd2 0x155a706 ConverseInit
+  [0:4] namd2 0x774554 BackEnd::init(int, char**)
+  [0:5] namd2 0x76da52 main
+  [0:6] libc.so.6 0x154eb5669e1b __libc_start_main
+  [0:7] namd2 0x67c12a _start
+ERROR: GPU NAMD minimization failed. Check logs.

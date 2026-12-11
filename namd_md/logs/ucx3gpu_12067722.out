@@ -1,0 +1,8 @@
+GPU: NVIDIA A100-PCIE-40GB
+  4) hwloc/2.9.1 => hwloc/2.10.0              9) ucx/1.14.1 => ucx/1.16.0
+  5) libfabric/1.18.0 => libfabric/1.21.0
+
+--- Testing GPU flag (+devices 0) ---
+Exit GPU: 0
+--- Testing CPU only (no +devices) ---
+Exit CPU: 0

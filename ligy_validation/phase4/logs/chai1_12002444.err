@@ -1,0 +1,48 @@
+/global/home/hpc4763/miniconda3/envs/chai1_env/lib/python3.10/site-packages/pandera/_pandas_deprecated.py:154: FutureWarning: Importing pandas-specific classes and functions from the
+top-level pandera module will be **removed in a future version of pandera**.
+If you're using pandera to validate pandas objects, we highly recommend updating
+your import:
+
+```
+# old import
+import pandera as pa
+
+# new import
+import pandera.pandas as pa
+```
+
+If you're using pandera to validate objects from other compatible libraries
+like pyspark or polars, see the supported libraries section of the documentation
+for more information on how to import pandera:
+
+https://pandera.readthedocs.io/en/stable/supported_libraries.html
+
+To disable this warning, set the environment variable:
+
+```
+export DISABLE_PANDERA_IMPORT_WARNING=True
+```
+
+  warnings.warn(_future_warning, FutureWarning)
+Traceback (most recent call last):
+  File "/global/home/hpc4763/RFdiffusion2/ligy_validation/phase4/run_chai1_ligy.py", line 133, in <module>
+    main()
+  File "/global/home/hpc4763/RFdiffusion2/ligy_validation/phase4/run_chai1_ligy.py", line 72, in main
+    from chai_lab.chai1 import run_inference
+  File "/global/home/hpc4763/miniconda3/envs/chai1_env/lib/python3.10/site-packages/chai_lab/chai1.py", line 21, in <module>
+    from chai_lab.data.collate.collate import Collate
+  File "/global/home/hpc4763/miniconda3/envs/chai1_env/lib/python3.10/site-packages/chai_lab/data/collate/collate.py", line 12, in <module>
+    from chai_lab.data.dataset.all_atom_feature_context import AllAtomFeatureContext
+  File "/global/home/hpc4763/miniconda3/envs/chai1_env/lib/python3.10/site-packages/chai_lab/data/dataset/all_atom_feature_context.py", line 16, in <module>
+    from chai_lab.data.dataset.templates.context import TemplateContext
+  File "/global/home/hpc4763/miniconda3/envs/chai1_env/lib/python3.10/site-packages/chai_lab/data/dataset/templates/context.py", line 24, in <module>
+    from chai_lab.data.parsing.msas.aligned_pqt import hash_sequence
+  File "/global/home/hpc4763/miniconda3/envs/chai1_env/lib/python3.10/site-packages/chai_lab/data/parsing/msas/aligned_pqt.py", line 22, in <module>
+    from chai_lab.data.parsing.msas.a3m import tokenize_sequences_to_arrays
+  File "/global/home/hpc4763/miniconda3/envs/chai1_env/lib/python3.10/site-packages/chai_lab/data/parsing/msas/a3m.py", line 19, in <module>
+    import numba
+  File "/global/home/hpc4763/miniconda3/envs/chai1_env/lib/python3.10/site-packages/numba/__init__.py", line 59, in <module>
+    _ensure_critical_deps()
+  File "/global/home/hpc4763/miniconda3/envs/chai1_env/lib/python3.10/site-packages/numba/__init__.py", line 45, in _ensure_critical_deps
+    raise ImportError(msg)
+ImportError: Numba needs NumPy 2.1 or less. Got NumPy 2.2.

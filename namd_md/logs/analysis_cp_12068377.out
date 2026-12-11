@@ -1,0 +1,38 @@
+Job started: Tue Aug 11 11:30:29 AM EDT 2026
+Node: frnt152.frontenac.local
+Design: 6E6I_cp_d0_s3
+Python: Python 3.12.4
+
+Loading /global/home/hpc4763/RFdiffusion2/namd_md/systems/6E6I_cp_d0_s3/ionized.psf + /global/home/hpc4763/RFdiffusion2/namd_md/systems/6E6I_cp_d0_s3/prod.dcd ...
+  1000 frames, 32458 atoms
+Computing backbone RMSD ...
+  -> /global/home/hpc4763/RFdiffusion2/namd_md/systems/6E6I_cp_d0_s3/analysis/rmsd.csv
+Aligning trajectory for RMSF ...
+Computing per-residue Cα RMSF ...
+  -> /global/home/hpc4763/RFdiffusion2/namd_md/systems/6E6I_cp_d0_s3/analysis/rmsf.csv
+
+=== Summary ===
+Design         : 6E6I_cp_d0_s3
+Frames         : 1000
+Simulation time: 50.0 ns
+
+Backbone RMSD  : min=0.000 Å  mean=2.048 Å  max=2.507 Å  final=2.264 Å
+
+Cα RMSF        : min=0.388 Å  mean=0.893 Å  max=5.142 Å
+
+Top 5 most flexible residues:
+  ALA243 (PROT)  5.142 Å
+  ALA242 (PROT)  3.166 Å
+  GLY76 (PROT)  2.981 Å
+  PRO75 (PROT)  2.330 Å
+  ALA46 (PROT)  2.132 Å
+
+  -> /global/home/hpc4763/RFdiffusion2/namd_md/systems/6E6I_cp_d0_s3/analysis/summary.txt
+Done.
+
+Job finished: Tue Aug 11 11:30:42 AM EDT 2026
+Output files:
+total 33K
+-rw-------. 1 hpc4763 hpc4763  21K Aug 11 11:30 rmsd.csv
+-rw-------. 1 hpc4763 hpc4763 5.2K Aug 11 11:30 rmsf.csv
+-rw-------. 1 hpc4763 hpc4763  373 Aug 11 11:30 summary.txt

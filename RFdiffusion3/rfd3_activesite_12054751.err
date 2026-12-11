@@ -1,0 +1,348 @@
+/global/home/hpc4763/miniconda3/envs/rfd3/lib/python3.12/site-packages/hydra/_internal/config_loader_impl.py:216: UserWarning: provider=hydra.searchpath in main, path=configs is not available.
+  warnings.warn(
+W0727 00:36:59.822000 809871 torch/utils/flop_counter.py:29] triton not found; flop counting will not work for triton kernels
+Environment variable CCD_MIRROR_PATH not set. Will not be able to use function requiring this variable. To set it you may:
+  (1) add the line 'export VAR_NAME=path/to/variable' to your .bashrc or .zshrc file
+  (2) set it in your current shell with 'export VAR_NAME=path/to/variable'
+  (3) write it to a .env file in the root of the atomworks.io repository
+Environment variable PDB_MIRROR_PATH not set. Will not be able to use function requiring this variable. To set it you may:
+  (1) add the line 'export VAR_NAME=path/to/variable' to your .bashrc or .zshrc file
+  (2) set it in your current shell with 'export VAR_NAME=path/to/variable'
+  (3) write it to a .env file in the root of the atomworks.io repository
+00:37:04 DEBUG transforms: Debug mode is on
+00:37:08 INFO rfd3.engine: [rank: 0] Outputs will be written to /global/home/hpc4763/RFdiffusion2/RFdiffusion3/rfd3_activesite.
+00:37:08 INFO rfd3.engine: [rank: 0] Prevalidating design specification for example: 6E6I_as_rfd3_6E6I_active_site_rfd3
+00:37:08 WARNING atomworks.io: We can't fix formal charges without building from templates, as we need to know the true number of hydrogens bonded to a given atom, not the inferred number. This may lead to occasional inaccuracies after adding inter-residue bonds. To avoid this and fix formal charges, set `add_missing_atoms = True`.
+00:37:08 WARNING atomworks.io: Chain C contains both polymer and non-polymer residues; separating them for processing, naming the non-polymer residues as A.
+00:37:09 INFO rfd3.engine: [rank: 0] Found 0 existing example IDs in the output directory (0 total).
+Using bfloat16 Automatic Mixed Precision (AMP)
+╭───────────────────── Traceback (most recent call last) ──────────────────────╮
+│ /global/home/hpc4763/miniconda3/envs/rfd3/lib/python3.12/site-packages/hydra │
+│ /_internal/instantiate/_instantiate2.py:182 in _call_target                  │
+│                                                                              │
+│   179 │   │   │   raise InstantiationException(msg) from e                   │
+│   180 │   else:                                                              │
+│   181 │   │   try:                                                           │
+│ ❱ 182 │   │   │   return _target_(*args, **kwargs)                           │
+│   183 │   │   except Exception as e:                                         │
+│   184 │   │   │   msg = f"Error in call to target                            │
+│       '{_convert_target_to_string(_target_)}':\n{repr(e)}"                   │
+│   185 │   │   │   if full_key:                                               │
+│                                                                              │
+│ /global/home/hpc4763/miniconda3/envs/rfd3/lib/python3.12/site-packages/rfd3/ │
+│ model/RFD3.py:51 in __init__                                                 │
+│                                                                              │
+│    48 │   │   # `**token_initializer` / `**inference_sampler` below:         │
+│       omegaconf's DictConfig                                                 │
+│    49 │   │   # supports the mapping protocol at runtime but its stubs don't │
+│       satisfy                                                                │
+│    50 │   │   # SupportsKeysAndGetItem, so mypy rejects `**(DictConfig |     │
+│       dict)`. Hydra sub-configs.                                             │
+│ ❱  51 │   │   self.token_initializer = TokenInitializer(  # type:            │
+│       ignore[arg-type]                                                       │
+│    52 │   │   │   c_s=c_s,                                                   │
+│    53 │   │   │   c_z=c_z,                                                   │
+│    54 │   │   │   c_atom=c_atom,                                             │
+│                                                                              │
+│ /global/home/hpc4763/miniconda3/envs/rfd3/lib/python3.12/site-packages/rfd3/ │
+│ model/layers/encoders.py:62 in __init__                                      │
+│                                                                              │
+│    59 │   │   self.use_chunked_pll = use_chunked_pll                         │
+│    60 │   │                                                                  │
+│    61 │   │   # Features                                                     │
+│ ❱  62 │   │   self.atom_1d_embedder_1 =                                      │
+│       OneDFeatureEmbedder(atom_1d_features, c_s)                             │
+│    63 │   │   self.atom_1d_embedder_2 =                                      │
+│       OneDFeatureEmbedder(atom_1d_features, c_atom)                          │
+│    64 │   │   self.token_1d_embedder =                                       │
+│       OneDFeatureEmbedder(token_1d_features, c_s)                            │
+│    65                                                                        │
+│                                                                              │
+│ /global/home/hpc4763/miniconda3/envs/rfd3/lib/python3.12/site-packages/rfd3/ │
+│ model/layers/blocks.py:131 in __init__                                       │
+│                                                                              │
+│   128 │   │   total_embedding_input_features = sum(self.features.values())   │
+│   129 │   │   self.embedders = nn.ModuleDict(                                │
+│   130 │   │   │   {                                                          │
+│ ❱ 131 │   │   │   │   feature: EmbeddingLayer(                               │
+│   132 │   │   │   │   │   n_channels, total_embedding_input_features,        │
+│       output_channels                                                        │
+│   133 │   │   │   │   )                                                      │
+│   134 │   │   │   │   for feature, n_channels in self.features.items()       │
+│                                                                              │
+│ /global/home/hpc4763/miniconda3/envs/rfd3/lib/python3.12/site-packages/rfd3/ │
+│ model/layers/layer_utils.py:65 in __init__                                   │
+│                                                                              │
+│    62 │   ):                                                                 │
+│    63 │   │   self.total_embedding_features = total_embedding_features       │
+│    64 │   │   self.out_features = out_features                               │
+│ ❱  65 │   │   super().__init__(                                              │
+│    66 │   │   │   this_in_features, out_features, bias=False, device=device, │
+│       dtype=dtype                                                            │
+│    67 │   │   )                                                              │
+│    68 │   │   self.reset_parameters()                                        │
+│                                                                              │
+│ /global/home/hpc4763/miniconda3/envs/rfd3/lib/python3.12/site-packages/torch │
+│ /nn/modules/linear.py:115 in __init__                                        │
+│                                                                              │
+│   112 │   │   │   self.bias = Parameter(torch.empty(out_features,            │
+│       **factory_kwargs))                                                     │
+│   113 │   │   else:                                                          │
+│   114 │   │   │   self.register_parameter("bias", None)                      │
+│ ❱ 115 │   │   self.reset_parameters()                                        │
+│   116 │                                                                      │
+│   117 │   def reset_parameters(self) -> None:                                │
+│   118 │   │   """                                                            │
+│                                                                              │
+│ /global/home/hpc4763/miniconda3/envs/rfd3/lib/python3.12/site-packages/rfd3/ │
+│ model/layers/layer_utils.py:71 in reset_parameters                           │
+│                                                                              │
+│    68 │   │   self.reset_parameters()                                        │
+│    69 │                                                                      │
+│    70 │   def reset_parameters(self, **kwargs):                              │
+│ ❱  71 │   │   super().reset_parameters()                                     │
+│    72 │   │   a = math.sqrt(6.0 / float(self.total_embedding_features +      │
+│       self.out_features))                                                    │
+│    73 │   │   nn.init._no_grad_uniform_(self.weight, -a, a)                  │
+│    74                                                                        │
+│                                                                              │
+│ /global/home/hpc4763/miniconda3/envs/rfd3/lib/python3.12/site-packages/torch │
+│ /nn/modules/linear.py:124 in reset_parameters                                │
+│                                                                              │
+│   121 │   │   # Setting a=sqrt(5) in kaiming_uniform is the same as          │
+│       initializing with                                                      │
+│   122 │   │   # uniform(-1/sqrt(in_features), 1/sqrt(in_features)). For      │
+│       details, see                                                           │
+│   123 │   │   # https://github.com/pytorch/pytorch/issues/57109              │
+│ ❱ 124 │   │   init.kaiming_uniform_(self.weight, a=math.sqrt(5))             │
+│   125 │   │   if self.bias is not None:                                      │
+│   126 │   │   │   fan_in, _ =                                                │
+│       init._calculate_fan_in_and_fan_out(self.weight)                        │
+│   127 │   │   │   bound = 1 / math.sqrt(fan_in) if fan_in > 0 else 0         │
+│                                                                              │
+│ /global/home/hpc4763/miniconda3/envs/rfd3/lib/python3.12/site-packages/torch │
+│ /nn/init.py:598 in kaiming_uniform_                                          │
+│                                                                              │
+│   595 │   │   pass in a transposed weight matrix, i.e.                       │
+│       ``nn.init.kaiming_uniform_(w.T, ...)``.                                │
+│   596 │   """                                                                │
+│   597 │   if torch.overrides.has_torch_function_variadic(tensor):            │
+│ ❱ 598 │   │   return torch.overrides.handle_torch_function(                  │
+│   599 │   │   │   kaiming_uniform_,                                          │
+│   600 │   │   │   (tensor,),                                                 │
+│   601 │   │   │   tensor=tensor,                                             │
+│                                                                              │
+│ /global/home/hpc4763/miniconda3/envs/rfd3/lib/python3.12/site-packages/torch │
+│ /overrides.py:1771 in handle_torch_function                                  │
+│                                                                              │
+│   1768 │   │   # if we're here, the mode must be set to a                    │
+│        TorchFunctionStackMode                                                │
+│   1769 │   │   # this unsets it and calls directly into                      │
+│        TorchFunctionStackMode's torch function                               │
+│   1770 │   │   with _pop_mode_temporarily() as mode:                         │
+│ ❱ 1771 │   │   │   result = mode.__torch_function__(public_api, types, args, │
+│        kwargs)                                                               │
+│   1772 │   │   if result is not NotImplemented:                              │
+│   1773 │   │   │   return result                                             │
+│   1774                                                                       │
+│                                                                              │
+│ /global/home/hpc4763/miniconda3/envs/rfd3/lib/python3.12/site-packages/light │
+│ ning/fabric/utilities/init.py:54 in __torch_function__                       │
+│                                                                              │
+│    51 │   ) -> Any:                                                          │
+│    52 │   │   kwargs = kwargs or {}                                          │
+│    53 │   │   if not self.enabled:                                           │
+│ ❱  54 │   │   │   return func(*args, **kwargs)                               │
+│    55 │   │   if getattr(func, "__module__", None) == "torch.nn.init":       │
+│    56 │   │   │   if "tensor" in kwargs:                                     │
+│    57 │   │   │   │   return kwargs["tensor"]                                │
+│                                                                              │
+│ /global/home/hpc4763/miniconda3/envs/rfd3/lib/python3.12/site-packages/torch │
+│ /nn/init.py:598 in kaiming_uniform_                                          │
+│                                                                              │
+│   595 │   │   pass in a transposed weight matrix, i.e.                       │
+│       ``nn.init.kaiming_uniform_(w.T, ...)``.                                │
+│   596 │   """                                                                │
+│   597 │   if torch.overrides.has_torch_function_variadic(tensor):            │
+│ ❱ 598 │   │   return torch.overrides.handle_torch_function(                  │
+│   599 │   │   │   kaiming_uniform_,                                          │
+│   600 │   │   │   (tensor,),                                                 │
+│   601 │   │   │   tensor=tensor,                                             │
+│                                                                              │
+│ /global/home/hpc4763/miniconda3/envs/rfd3/lib/python3.12/site-packages/torch │
+│ /overrides.py:1771 in handle_torch_function                                  │
+│                                                                              │
+│   1768 │   │   # if we're here, the mode must be set to a                    │
+│        TorchFunctionStackMode                                                │
+│   1769 │   │   # this unsets it and calls directly into                      │
+│        TorchFunctionStackMode's torch function                               │
+│   1770 │   │   with _pop_mode_temporarily() as mode:                         │
+│ ❱ 1771 │   │   │   result = mode.__torch_function__(public_api, types, args, │
+│        kwargs)                                                               │
+│   1772 │   │   if result is not NotImplemented:                              │
+│   1773 │   │   │   return result                                             │
+│   1774                                                                       │
+│                                                                              │
+│ /global/home/hpc4763/miniconda3/envs/rfd3/lib/python3.12/site-packages/torch │
+│ /utils/_device.py:122 in __torch_function__                                  │
+│                                                                              │
+│   119 │   │   kwargs = kwargs or {}                                          │
+│   120 │   │   if func in _device_constructors() and kwargs.get("device") is  │
+│       None:                                                                  │
+│   121 │   │   │   kwargs["device"] = self.device                             │
+│ ❱ 122 │   │   return func(*args, **kwargs)                                   │
+│   123                                                                        │
+│   124                                                                        │
+│   125 # NB: This is directly called from C++ in torch/csrc/Device.cpp        │
+│                                                                              │
+│ /global/home/hpc4763/miniconda3/envs/rfd3/lib/python3.12/site-packages/torch │
+│ /nn/init.py:616 in kaiming_uniform_                                          │
+│                                                                              │
+│   613 │   std = gain / math.sqrt(fan)                                        │
+│   614 │   bound = math.sqrt(3.0) * std  # Calculate uniform bounds from      │
+│       standard deviation                                                     │
+│   615 │   with torch.no_grad():                                              │
+│ ❱ 616 │   │   return tensor.uniform_(-bound, bound, generator=generator)     │
+│   617                                                                        │
+│   618                                                                        │
+│   619 def kaiming_normal_(                                                   │
+╰──────────────────────────────────────────────────────────────────────────────╯
+AcceleratorError: CUDA error: no kernel image is available for execution on the 
+device
+Search for `cudaErrorNoKernelImageForDevice' in 
+https://docs.nvidia.com/cuda/cuda-runtime-api/group__CUDART__TYPES.html for more
+information.
+For more detailed error information, run with CUDA_LOG_FILE=stderr
+
+
+The above exception was the direct cause of the following exception:
+
+╭───────────────────── Traceback (most recent call last) ──────────────────────╮
+│ /global/home/hpc4763/miniconda3/envs/rfd3/lib/python3.12/site-packages/rfd3/ │
+│ cli.py:43 in design                                                          │
+│                                                                              │
+│   40 │   │   from rfd3.run_inference import run_inference                    │
+│   41 │   │                                                                   │
+│   42 │   │   with suppress_warnings(is_inference=True):                      │
+│ ❱ 43 │   │   │   run_inference(cfg)                                          │
+│   44                                                                         │
+│   45                                                                         │
+│   46 if __name__ == "__main__":                                              │
+│                                                                              │
+│ /global/home/hpc4763/miniconda3/envs/rfd3/lib/python3.12/site-packages/hydra │
+│ /main.py:83 in decorated_main                                                │
+│                                                                              │
+│    80 │   │   @functools.wraps(task_function)                                │
+│    81 │   │   def decorated_main(cfg_passthrough: Optional[DictConfig] =     │
+│       None) -> Any:                                                          │
+│    82 │   │   │   if cfg_passthrough is not None:                            │
+│ ❱  83 │   │   │   │   return task_function(cfg_passthrough)                  │
+│    84 │   │   │   else:                                                      │
+│    85 │   │   │   │   args_parser = get_args_parser()                        │
+│    86 │   │   │   │   args = args_parser.parse_args()                        │
+│                                                                              │
+│ /global/home/hpc4763/miniconda3/envs/rfd3/lib/python3.12/site-packages/rfd3/ │
+│ run_inference.py:42 in run_inference                                         │
+│                                                                              │
+│   39 │                                                                       │
+│   40 │   # Run                                                               │
+│   41 │   engine =                                                            │
+│      RFD3InferenceEngine(**RFD3InferenceConfig(**init_cfg_dict))             │
+│ ❱ 42 │   engine.run(**run_params)                                            │
+│   43                                                                         │
+│   44                                                                         │
+│   45 if __name__ == "__main__":                                              │
+│                                                                              │
+│ /global/home/hpc4763/miniconda3/envs/rfd3/lib/python3.12/site-packages/rfd3/ │
+│ engine.py:227 in run                                                         │
+│                                                                              │
+│   224 │   │   │   design_specifications, self.inference_sampler_overrides    │
+│   225 │   │   )                                                              │
+│   226 │   │   # init before                                                  │
+│ ❱ 227 │   │   self.initialize()                                              │
+│   228 │   │   outputs = self._run_multi(design_specifications)               │
+│   229 │   │   return outputs                                                 │
+│   230                                                                        │
+│                                                                              │
+│ /global/home/hpc4763/miniconda3/envs/rfd3/lib/python3.12/site-packages/found │
+│ ry/inference_engines/base.py:142 in initialize                               │
+│                                                                              │
+│   139 │   │                                                                  │
+│   140 │   │   # Load pipeline first before trainer/model                     │
+│   141 │   │   self._construct_pipeline(cfg)                                  │
+│ ❱ 142 │   │   self._construct_trainer(cfg, checkpoint=checkpoint)            │
+│   143 │   │                                                                  │
+│   144 │   │   ranked_logger.info("Model loaded and ready for inference.")    │
+│   145 │   │   self.initialized_ = True                                       │
+│                                                                              │
+│ /global/home/hpc4763/miniconda3/envs/rfd3/lib/python3.12/site-packages/found │
+│ ry/inference_engines/base.py:191 in _construct_trainer                       │
+│                                                                              │
+│   188 │   │   trainer.initialize_or_update_trainer_state(                    │
+│   189 │   │   │   {"train_cfg": cfg}                                         │
+│   190 │   │   )  # config from training stores net params                    │
+│ ❱ 191 │   │   trainer.construct_model()                                      │
+│   192 │   │                                                                  │
+│   193 │   │   ranked_logger.info("Loading model weights from checkpoint...") │
+│   194 │   │   trainer.load_checkpoint(checkpoint=checkpoint or               │
+│       self.ckpt_path)                                                        │
+│                                                                              │
+│ /global/home/hpc4763/miniconda3/envs/rfd3/lib/python3.12/site-packages/found │
+│ ry/trainers/fabric.py:291 in construct_model                                 │
+│                                                                              │
+│   288 │   │   with self.fabric.init_module():                                │
+│   289 │   │   │   ranked_logger.info("Instantiating model...")               │
+│   290 │   │   │                                                              │
+│ ❱ 291 │   │   │   model = hydra.utils.instantiate(                           │
+│   292 │   │   │   │   self.state["train_cfg"].model.net,                     │
+│   293 │   │   │   │   _recursive_=False,                                     │
+│   294 │   │   │   )                                                          │
+│                                                                              │
+│ /global/home/hpc4763/miniconda3/envs/rfd3/lib/python3.12/site-packages/hydra │
+│ /_internal/instantiate/_instantiate2.py:331 in instantiate                   │
+│                                                                              │
+│   328 │   │   _convert_ = config.pop(_Keys.CONVERT, ConvertMode.NONE)        │
+│   329 │   │   _partial_ = config.pop(_Keys.PARTIAL, False)                   │
+│   330 │   │                                                                  │
+│ ❱ 331 │   │   return instantiate_node(                                       │
+│   332 │   │   │   config, *args, recursive=_recursive_, convert=_convert_,   │
+│       partial=_partial_                                                      │
+│   333 │   │   )                                                              │
+│   334 │   elif OmegaConf.is_list(config):                                    │
+│                                                                              │
+│ /global/home/hpc4763/miniconda3/envs/rfd3/lib/python3.12/site-packages/hydra │
+│ /_internal/instantiate/_instantiate2.py:452 in instantiate_node              │
+│                                                                              │
+│   449 │   │   │   │   │   │   )                                              │
+│   450 │   │   │   │   │   kwargs[key] = _convert_node(value, convert)        │
+│   451 │   │   │                                                              │
+│ ❱ 452 │   │   │   return _call_target(_target_, partial, args, kwargs,       │
+│       full_key)                                                              │
+│   453 │   │   else:                                                          │
+│   454 │   │   │   # If ALL or PARTIAL non structured or OBJECT non           │
+│       structured,                                                            │
+│   455 │   │   │   # instantiate in dict and resolve interpolations eagerly.  │
+│                                                                              │
+│ /global/home/hpc4763/miniconda3/envs/rfd3/lib/python3.12/site-packages/hydra │
+│ /_internal/instantiate/_instantiate2.py:187 in _call_target                  │
+│                                                                              │
+│   184 │   │   │   msg = f"Error in call to target                            │
+│       '{_convert_target_to_string(_target_)}':\n{repr(e)}"                   │
+│   185 │   │   │   if full_key:                                               │
+│   186 │   │   │   │   msg += f"\nfull_key: {full_key}"                       │
+│ ❱ 187 │   │   │   raise InstantiationException(msg) from e                   │
+│   188                                                                        │
+│   189                                                                        │
+│   190 def _convert_target_to_string(t: Any) -> Any:                          │
+╰──────────────────────────────────────────────────────────────────────────────╯
+InstantiationException: Error in call to target 'rfd3.model.RFD3.RFD3':
+AcceleratorError("CUDA error: no kernel image is available for execution on the 
+device\nSearch for `cudaErrorNoKernelImageForDevice' in 
+https://docs.nvidia.com/cuda/cuda-runtime-api/group__CUDART__TYPES.html for more
+information.\nFor more detailed error information, run with 
+CUDA_LOG_FILE=stderr\n")
+full_key: model.net
+
+real	1m6.340s
+user	0m17.637s
+sys	0m5.259s

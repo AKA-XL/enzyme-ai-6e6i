@@ -1,0 +1,14 @@
+Job started: Thu Aug  6 11:33:46 PM EDT 2026
+Running on: frnt152.frontenac.local
+numpy: 1.26.4
+Vina:   AutoDock Vina v1.2.7
+No input file or format spec or possibly a misplaced option.
+
+--- Step 11: Mock filtering pipeline ---
+Loaded 10 kinetics entries, 11 pLDDT entries
+Consensus: 4 structures, 4 ligand structures
+
+[NDM-1]
+  Step1  pLDDT_overall=97.48  pLDDT_cat=98.11  → ✓
+
+Job finished: Thu Aug  6 11:33:55 PM EDT 2026

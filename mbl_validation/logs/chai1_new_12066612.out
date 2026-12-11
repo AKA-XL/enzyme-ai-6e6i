@@ -1,0 +1,118 @@
+Job started: Thu Aug  6 11:18:51 PM EDT 2026
+Running on: frnt109.frontenac.local
+Thu Aug  6 23:18:51 2026       
++-----------------------------------------------------------------------------------------+
+| NVIDIA-SMI 610.43.02              KMD Version: 610.43.02     CUDA UMD Version: 13.3     |
++-----------------------------------------+------------------------+----------------------+
+| GPU  Name                 Persistence-M | Bus-Id          Disp.A | Volatile Uncorr. ECC |
+| Fan  Temp   Perf          Pwr:Usage/Cap |           Memory-Usage | GPU-Util  Compute M. |
+|                                         |                        |               MIG M. |
+|=========================================+========================+======================|
+|   0  Quadro RTX 6000                On  |   00000000:3B:00.0 Off |                    0 |
+| N/A   14C    P8             12W /  250W |       0MiB /  23040MiB |      0%      Default |
+|                                         |                        |                  N/A |
++-----------------------------------------+------------------------+----------------------+
+|   1  Quadro RTX 6000                On  |   00000000:D8:00.0 Off |                    0 |
+| N/A   18C    P8             13W /  250W |       0MiB /  23040MiB |      0%      Default |
+|                                         |                        |                  N/A |
++-----------------------------------------+------------------------+----------------------+
+
++-----------------------------------------------------------------------------------------+
+| Processes:                                                                              |
+|  GPU   GI   CI              PID   Type   Process name                        GPU Memory |
+|        ID   ID                                                               Usage      |
+|=========================================================================================|
+|  No running processes found                                                             |
++-----------------------------------------------------------------------------------------+
+numpy: 1.26.4
+torch 2.3.1 | CUDA: True
+
+--- Step 10: Chai-1 holo predictions for 5 new B1 variants ---
+Catalytic positions sourced from crystal Zn-coordination analysis.
+
+[NDM-4/4TYF]  230 residues
+  Catalytic positions (crystal-verified, 1-idx): [80, 82, 84, 149, 168, 210]
+    pos=80  aa=H
+    pos=82  aa=H
+    pos=84  aa=D
+    pos=149  aa=H
+    pos=168  aa=C
+    pos=210  aa=H
+  folding holo ...
+Score=0.8536, writing output to /tmp/tmpqa5trurc/chai_out/pred.model_idx_0.cif
+Score=0.8531, writing output to /tmp/tmpqa5trurc/chai_out/pred.model_idx_1.cif
+Score=0.8531, writing output to /tmp/tmpqa5trurc/chai_out/pred.model_idx_2.cif
+Score=0.8532, writing output to /tmp/tmpqa5trurc/chai_out/pred.model_idx_3.cif
+Score=0.8538, writing output to /tmp/tmpqa5trurc/chai_out/pred.model_idx_4.cif
+  done
+  pLDDT_overall=97.83  pLDDT_cat=98.13
+
+[VIM-1/5N5G]  233 residues
+  Catalytic positions (crystal-verified, 1-idx): [88, 90, 92, 153, 172, 214]
+    pos=88  aa=H
+    pos=90  aa=H
+    pos=92  aa=D
+    pos=153  aa=H
+    pos=172  aa=C
+    pos=214  aa=H
+  folding holo ...
+Score=0.8283, writing output to /tmp/tmpfwy0kte3/chai_out/pred.model_idx_0.cif
+Score=0.8298, writing output to /tmp/tmpfwy0kte3/chai_out/pred.model_idx_1.cif
+Score=0.8301, writing output to /tmp/tmpfwy0kte3/chai_out/pred.model_idx_2.cif
+Score=0.8281, writing output to /tmp/tmpfwy0kte3/chai_out/pred.model_idx_3.cif
+Score=0.8307, writing output to /tmp/tmpfwy0kte3/chai_out/pred.model_idx_4.cif
+  done
+  pLDDT_overall=94.8  pLDDT_cat=97.45
+
+[SPM-1/2FHX]  234 residues
+  Catalytic positions (crystal-verified, 1-idx): [74, 76, 154]
+    pos=74  aa=H
+    pos=76  aa=H
+    pos=154  aa=H
+  NOTE: SPM-1 mononuclear in 2FHX — 3 positions only
+  folding holo ...
+Score=0.6311, writing output to /tmp/tmpo032y0wl/chai_out/pred.model_idx_0.cif
+Score=0.6472, writing output to /tmp/tmpo032y0wl/chai_out/pred.model_idx_1.cif
+Score=0.6489, writing output to /tmp/tmpo032y0wl/chai_out/pred.model_idx_2.cif
+Score=0.6411, writing output to /tmp/tmpo032y0wl/chai_out/pred.model_idx_3.cif
+Score=0.6748, writing output to /tmp/tmpo032y0wl/chai_out/pred.model_idx_4.cif
+  done
+  pLDDT_overall=93.27  pLDDT_cat=95.08
+
+[GIM-1/2YNT]  221 residues
+  Catalytic positions (crystal-verified, 1-idx): [77, 79, 81, 139, 158, 200]
+    pos=77  aa=H
+    pos=79  aa=H
+    pos=81  aa=D
+    pos=139  aa=H
+    pos=158  aa=C
+    pos=200  aa=H
+  folding holo ...
+Score=0.8220, writing output to /tmp/tmp6vu_e3st/chai_out/pred.model_idx_0.cif
+Score=0.8250, writing output to /tmp/tmp6vu_e3st/chai_out/pred.model_idx_1.cif
+Score=0.8248, writing output to /tmp/tmp6vu_e3st/chai_out/pred.model_idx_2.cif
+Score=0.8257, writing output to /tmp/tmp6vu_e3st/chai_out/pred.model_idx_3.cif
+Score=0.8249, writing output to /tmp/tmp6vu_e3st/chai_out/pred.model_idx_4.cif
+  done
+  pLDDT_overall=97.06  pLDDT_cat=98.2
+
+[VIM-4/2WHG]  230 residues
+  Catalytic positions (crystal-verified, 1-idx): [83, 85, 87, 148, 167, 209]
+    pos=83  aa=H
+    pos=85  aa=H
+    pos=87  aa=D
+    pos=148  aa=H
+    pos=167  aa=C
+    pos=209  aa=H
+  folding holo ...
+Score=0.8415, writing output to /tmp/tmp0pnwfl7x/chai_out/pred.model_idx_0.cif
+Score=0.8426, writing output to /tmp/tmp0pnwfl7x/chai_out/pred.model_idx_1.cif
+Score=0.8418, writing output to /tmp/tmp0pnwfl7x/chai_out/pred.model_idx_2.cif
+Score=0.8407, writing output to /tmp/tmp0pnwfl7x/chai_out/pred.model_idx_3.cif
+Score=0.8414, writing output to /tmp/tmp0pnwfl7x/chai_out/pred.model_idx_4.cif
+  done
+  pLDDT_overall=97.28  pLDDT_cat=98.06
+
+Summary → /global/home/hpc4763/RFdiffusion2/mbl_validation/data/plddt/plddt_summary_new.json
+
+Job finished: Thu Aug  6 11:29:05 PM EDT 2026

@@ -1,0 +1,143 @@
+Job started: Sun Aug  9 11:46:58 PM EDT 2026
+Test design: 6E6I_T100_d0_s0
+Node: frnt153.frontenac.local
+CUDA_VISIBLE_DEVICES: 0
+
+=== Step A: Building solvated system with VMD psfgen ===
+VMD binary: /cvmfs/restricted.computecanada.ca/easybuild/software/2023/x86-64-v3/Compiler/gcc12/vmd/1.9.4a57/lib/vmd_LINUXAMD64
+  chain_A.pdb: 1758 heavy atoms
+  chain_B.pdb: 17 heavy atoms
+  chain_C.pdb: 1 heavy atoms
+  ZN coords: 1.218 1.308 3.354
+ZN coordinates: 1.218 1.308 3.354
+Info) VMD for LINUXAMD64, version 1.9.4a57 (January 9, 2024)
+Info) http://www.ks.uiuc.edu/Research/vmd/                         
+Info) Email questions and bug reports to vmd@ks.uiuc.edu           
+Info) Please include this reference in published work using VMD:   
+Info)    Humphrey, W., Dalke, A. and Schulten, K., `VMD - Visual   
+Info)    Molecular Dynamics', J. Molec. Graphics 1996, 14.1, 33-38.
+Info) -------------------------------------------------------------
+Info) Multithreading available, 20 CPUs.
+Info)   CPU features: SSE2 SSE4.1 AVX AVX2 FMA F16 AVX512F AVX512CD HT 
+Info) Free system memory: 185GB (98%)
+2.0
+1.7
+1.5
+/global/home/hpc4763/RFdiffusion2/namd_md/toppar
+/global/home/hpc4763/RFdiffusion2/namd_md/systems/6E6I_T100_d0_s0
+psfgen) reading topology file /global/home/hpc4763/RFdiffusion2/namd_md/toppar/top_all36_prot.rtf
+
+psfgen) >>>>>>>>CHARMM36 All-Hydrogen Topology File for Proteins <<<<<<
+psfgen) >>>>> Includes phi, psi cross term map (CMAP) correction <<<<<<<
+psfgen) >>>>>>>>>>>>>>>>>>>>>>>>>> May 2011 <<<<<<<<<<<<<<<<<<<<<<<<<<<<
+psfgen)  All comments to the CHARMM web site: www.charmm.org
+psfgen)              parameter set discussion forum
+psfgen) 
+psfgen) Created by CHARMM version 36 1
+psfgen) cross-term entries present in topology definitions
+psfgen) reading topology file /global/home/hpc4763/RFdiffusion2/namd_md/toppar/toppar_water_ions.str
+
+psfgen)  Toplogy and parameter information for water and ions.
+psfgen) 
+psfgen) ERROR!  FAILED TO RECOGNIZE SET.  Line 35: set nat ?NATC
+
+psfgen) ERROR!  FAILED TO RECOGNIZE SET.  Line 36: set app
+
+psfgen) ERROR!  FAILED TO RECOGNIZE IF.  Line 40: if "@NAT" ne "?NATC" if @nat ne 0 set app append
+
+psfgen) reading topology from stream file
+psfgen)  Topology for water and ions
+psfgen) 
+psfgen) Created by CHARMM version 31 1
+psfgen) skipping parameters in stream file
+psfgen)  Parameters for water and ions
+psfgen) 
+psfgen) ERROR!  FAILED TO RECOGNIZE SET.  Line 285: set para
+
+psfgen) ERROR!  FAILED TO RECOGNIZE IF.  Line 286: if ?NUMNODE gt 1 set para node 0
+
+psfgen) ERROR!  FAILED TO RECOGNIZE SET.  Line 288: set wrn ?WRNLEV
+
+psfgen) ERROR!  FAILED TO RECOGNIZE IF.  Line 290: if "@WRN" eq "?WRNLEV" set wrn 5
+
+psfgen) ERROR!  FAILED TO RECOGNIZE SET.  Line 291: set bom ?bomlev
+
+psfgen) ERROR!  FAILED TO RECOGNIZE WRNLEV.  Line 292: WRNLEV -1 @PARA
+
+psfgen) ERROR!  FAILED TO RECOGNIZE BOMLEV.  Line 293: BOMLEV -1 @PARA
+
+psfgen) skipping parameters in stream file
+psfgen)  NBFix between carboxylate and sodium
+psfgen) 
+psfgen) ERROR!  FAILED TO RECOGNIZE BOMLEV.  Line 305: BOMLEV @bom @PARA
+
+psfgen) ERROR!  FAILED TO RECOGNIZE WRNLEV.  Line 306: WRNLEV @wrn @PARA
+
+psfgen) reading topology file /global/home/hpc4763/RFdiffusion2/namd_md/toppar/hvs.str
+
+psfgen)  HVS parameters from GAFF2 via ParmEd
+psfgen) 
+psfgen) ERROR!  Failed to parse bond statement.  Line 35: BOND
+
+psfgen) ERROR!  FAILED TO RECOGNIZE C01.  Line 36: C01  C02   C02  C03   C02  C09   C03  C04   C04  C06   C04  O05   
+
+psfgen) ERROR!  FAILED TO RECOGNIZE C06.  Line 37: C06  O07   C06  O08   C09  C10   C10  O11   C10  C12   C12  C13   
+
+psfgen) ERROR!  FAILED TO RECOGNIZE C12.  Line 38: C12  C17   C13  C14   C14  C15   C15  C16   C16  C17   C01  H     
+
+psfgen) ERROR!  FAILED TO RECOGNIZE C01.  Line 39: C01  H1    C01  H2    C03  H3    C09  H4    C09  H5    C13  H6    
+
+psfgen) ERROR!  FAILED TO RECOGNIZE C14.  Line 40: C14  H7    C15  H8    C16  H9    C17  H10   
+
+psfgen) skipping statements at end of file due to end or return statement
+psfgen) clearing structure, preserving topology and aliases
+psfgen) building segment PROT
+psfgen) reading residues from pdb file /global/home/hpc4763/RFdiffusion2/namd_md/systems/6E6I_T100_d0_s0/chain_A.pdb
+psfgen) unknown residue type HIS
+psfgen) unknown residue type HIS
+psfgen) unknown residue type HIS
+psfgen) unknown residue type HIS
+psfgen) unknown residue type HIS
+psfgen) unknown residue type HIS
+psfgen) unknown residue type HIS
+psfgen) extracted 242 residues from pdb file
+psfgen) setting patch for first residue to ACE
+psfgen) setting patch for last residue to CT3
+psfgen) residue HIS does not exist
+ERROR: failed on mutate
+MOLECULE DESTROYED BY FATAL ERROR!  Use resetpsf to start over.
+ERROR: failed while building segment
+
+MOLECULE MISSING!  Use resetpsf to start over.
+
+MOLECULE MISSING!  Use resetpsf to start over.
+
+MOLECULE MISSING!  Use resetpsf to start over.
+
+MOLECULE MISSING!  Use resetpsf to start over.
+
+MOLECULE MISSING!  Use resetpsf to start over.
+
+MOLECULE MISSING!  Use resetpsf to start over.
+
+MOLECULE MISSING!  Use resetpsf to start over.
+
+MOLECULE MISSING!  Use resetpsf to start over.
+PSF written to /global/home/hpc4763/RFdiffusion2/namd_md/systems/6E6I_T100_d0_s0/unsolvated.psf
+ERROR) Could not read file /global/home/hpc4763/RFdiffusion2/namd_md/systems/6E6I_T100_d0_s0/unsolvated.psf
+Unable to load file '/global/home/hpc4763/RFdiffusion2/namd_md/systems/6E6I_T100_d0_s0/unsolvated.psf' using file type 'psf'.
+Solvation done
+Autoionize) ERROR: Multiple ion placement modes requested.
+Ionization done
+ERROR) Could not read file /global/home/hpc4763/RFdiffusion2/namd_md/systems/6E6I_T100_d0_s0/ionized.psf
+Unable to load file '/global/home/hpc4763/RFdiffusion2/namd_md/systems/6E6I_T100_d0_s0/ionized.psf' using file type 'psf'.
+ERROR) Could not read file /global/home/hpc4763/RFdiffusion2/namd_md/systems/6E6I_T100_d0_s0/ionized.pdb
+Unable to load file '/global/home/hpc4763/RFdiffusion2/namd_md/systems/6E6I_T100_d0_s0/ionized.pdb' using file type 'pdb'.
+can't read "mol": no such variable
+can't read "sel": no such variable
+can't read "minmax": no such variable
+can't read "minmax": no such variable
+There is no 'top' molecule  in atomselect's 'molId'
+Info) VMD for LINUXAMD64, version 1.9.4a57 (January 9, 2024)
+Info) Exiting normally.
+ERROR: ionized.psf not created — psfgen/solvation failed

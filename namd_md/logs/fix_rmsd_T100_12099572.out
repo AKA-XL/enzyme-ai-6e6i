@@ -1,0 +1,28 @@
+Job started: Mon Aug 24 02:12:25 PM EDT 2026
+Node: frnt151.frontenac.local
+=== Segment 1: prod.dcd (0–11 ns) ===
+  prod.dcd frame 0/220  t=0.05 ns
+  prod.dcd frame 100/220  t=5.05 ns
+  prod.dcd frame 200/220  t=10.05 ns
+
+=== Segment 2: prod_gpu.dcd (5.5–19.5 ns, keep >11 ns only) ===
+  prod_gpu.dcd frame 0/560  t=5.53 ns
+  prod_gpu.dcd frame 100/560  t=8.03 ns
+  prod_gpu.dcd frame 200/560  t=10.53 ns
+  prod_gpu.dcd frame 300/560  t=13.03 ns
+  prod_gpu.dcd frame 400/560  t=15.53 ns
+  prod_gpu.dcd frame 500/560  t=18.03 ns
+  Kept 341 frames (11.000–19.500 ns)
+
+=== Segment 3: prod_gpu2.dcd (39–50 ns) ===
+  prod_gpu2.dcd frame 0/220  t=39.05 ns
+  prod_gpu2.dcd frame 100/220  t=44.05 ns
+  prod_gpu2.dcd frame 200/220  t=49.05 ns
+
+Total frames: 781
+Covered: 0–19.50 ns  +  39.05–50.00 ns
+Gap: 19.50 – 39.05 ns  (19.55 ns missing)
+Saved rmsd_corrected.csv
+Saved rmsd_plot.png
+Done.
+Job finished: Mon Aug 24 02:12:50 PM EDT 2026

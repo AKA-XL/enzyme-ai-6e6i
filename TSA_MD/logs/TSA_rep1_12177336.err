@@ -1,0 +1,15 @@
+The following modules were not unloaded:
+  (Use "module --force purge" to unload all):
+
+  1) CCconfig        6)  ucx/1.14.1         11) flexiblas/3.3.1
+  2) gentoo/2023     7)  libfabric/1.18.0   12) imkl/2023.2.0
+  3) gcccore/.12.3   8)  pmix/4.2.4         13) StdEnv/2023
+  4) gcc/12.3        9)  ucc/1.2.0
+  5) hwloc/2.9.1     10) openmpi/4.1.5
+------------- Processor 0 Exiting: Called CmiAbort ------------
+Reason: REPLICA 0 FATAL ERROR: Error in the collective variables module (see above for details)
+
+Charm++ fatal error:
+REPLICA 0 FATAL ERROR: Error in the collective variables module (see above for details)
+
+/var/spool/slurm/d/job12177336/slurm_script: line 24: 4064415 Aborted                 (core dumped) /global/home/hpc4763/software/NAMD_3.0.2_Linux-x86_64-multicore-CUDA/namd3 +p8 +setcpuaffinity +devices 0 /global/home/hpc4763/RFdiffusion2/TSA_MD/systems/T100_d0_s3/rep1/heat.conf > /global/home/hpc4763/RFdiffusion2/TSA_MD/systems/T100_d0_s3/rep1/heat.log

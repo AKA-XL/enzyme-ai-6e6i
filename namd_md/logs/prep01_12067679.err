@@ -1,0 +1,8 @@
+Traceback (most recent call last):
+  File "/global/home/hpc4763/RFdiffusion2/namd_md/01_prepare_structures.py", line 246, in <module>
+    main()
+  File "/global/home/hpc4763/RFdiffusion2/namd_md/01_prepare_structures.py", line 222, in main
+    res = prepare_design(pdb, out_dir)
+  File "/global/home/hpc4763/RFdiffusion2/namd_md/01_prepare_structures.py", line 188, in prepare_design
+    f"hvs_lig_rmsd: {rmsd:.3f}",
+NameError: name 'rmsd' is not defined

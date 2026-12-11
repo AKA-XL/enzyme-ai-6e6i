@@ -1,0 +1,15 @@
+rep1: 500 frames, discarding first 50 (ZN=1, C6=1, O3=1, WAT-O=9682)
+  → 0 frames had no Zn-coordinated water (<2.5 Å)
+rep2: 500 frames, discarding first 50 (ZN=1, C6=1, O3=1, WAT-O=9682)
+  → 0 frames had no Zn-coordinated water (<2.5 Å)
+rep3: 500 frames, discarding first 50 (ZN=1, C6=1, O3=1, WAT-O=9682)
+  → 0 frames had no Zn-coordinated water (<2.5 Å)
+
+=== NAC fractions (O_w–C6 ≤ 3.2 Å AND BD angle 77–137°) ===
+  rep1:   0.0%  (0/450 frames)
+  rep2:   0.0%  (0/450 frames)
+  rep3:   0.0%  (0/450 frames)
+  overall: 0.0%
+
+Plot: /global/home/hpc4763/RFdiffusion2/TSA_GAFF2_MD/systems/T100_d0_s3_keto/analysis/nac_analysis.png
+CSV:  /global/home/hpc4763/RFdiffusion2/TSA_GAFF2_MD/systems/T100_d0_s3_keto/analysis/nac_analysis.csv

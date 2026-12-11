@@ -1,0 +1,15 @@
+=== TSA Replicate 2 | seed 23456 | started Mon Sep  7 11:45:08 PM EDT 2026 ===
+Node: frnt148.frontenac.local
+GPU:  Quadro RTX 6000
+Quadro RTX 6000
+Quadro RTX 6000
+Quadro RTX 6000
+--- Minimization (5000 steps) ---
+--- Heating (0.5 ns) ---
+--- Equilibration (2 ns) ---
+--- Production (50 ns) ---
+
+=== TSA Replicate 2 complete: Tue Sep  8 10:07:12 AM EDT 2026 ===
+PERFORMANCE: 25000000  averaging 121.472 ns/day, 0.00142255 sec/step with standard deviation 3.06156e-06
+Frame count:
+  1000 frames, last t = 50.00 ns

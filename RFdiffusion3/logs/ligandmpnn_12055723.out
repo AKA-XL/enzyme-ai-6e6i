@@ -1,0 +1,8 @@
+Job started: Tue Jul 28 01:46:39 AM EDT 2026
+Running on node: frnt152.frontenac.local
+ERROR: Could not find a version that satisfies the requirement numpy==1.23.5 (from versions: 1.21.2+computecanada, 1.22.4+computecanada, 1.24.4+computecanada, 1.25.2+computecanada, 1.26.4+computecanada, 2.1.1+computecanada, 2.2.2+computecanada)
+ERROR: No matching distribution found for numpy==1.23.5
+numpy: 2.2.2 /global/home/hpc4763/miniconda3/envs/chai1_env/lib/python3.10/site-packages/numpy/__init__.py
+biopython OK
+torch: 2.3.1 | CUDA: True
+Job finished: Tue Jul 28 01:46:53 AM EDT 2026

@@ -1,0 +1,20 @@
+Job started: Tue Jul  7 12:30:34 AM EDT 2026
+Node: frnt110.frontenac.local
+--- Building holo input PDBs ---
+LigY_WT: 5060 protein ATOM + 25 ligand HETATM → LigY_WT_holo.pdb
+LigY_S222A: 5058 protein ATOM + 25 ligand HETATM → LigY_S222A_holo.pdb
+LigY_H223Q: 5056 protein ATOM + 25 ligand HETATM → LigY_H223Q_holo.pdb
+LigY_R234K: 5053 protein ATOM + 25 ligand HETATM → LigY_R234K_holo.pdb
+
+Done. Holo inputs ready for LigandMPNN scoring.
+--- Running LigandMPNN scoring ---
+  Scoring LigY_WT...
+  Done: /global/home/hpc4763/RFdiffusion2/ligy_validation/phase5_ligmpnn/scores/LigY_WT_holo.pt
+  Scoring LigY_S222A...
+  Done: /global/home/hpc4763/RFdiffusion2/ligy_validation/phase5_ligmpnn/scores/LigY_S222A_holo.pt
+  Scoring LigY_H223Q...
+  Done: /global/home/hpc4763/RFdiffusion2/ligy_validation/phase5_ligmpnn/scores/LigY_H223Q_holo.pt
+  Scoring LigY_R234K...
+  Done: /global/home/hpc4763/RFdiffusion2/ligy_validation/phase5_ligmpnn/scores/LigY_R234K_holo.pt
+--- Extracting scores ---
+Job finished: Tue Jul  7 12:30:43 AM EDT 2026

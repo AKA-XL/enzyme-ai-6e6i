@@ -1,0 +1,63 @@
+Started: Mon Aug 10 12:54:12 AM EDT 2026
+=== Heat (no extraBonds, 100 steps) ===
+Charm++: standalone mode (not using charmrun)
+Charm++> Running in Multicore mode: 8 threads (PEs)
+Charm++> Using recursive bisection (scheme 3) for topology aware partitions
+Converse/Charm++ Commit ID: v80000
+CharmLB> Load balancer assumes all CPUs are same.
+Charm++> Running on 1 hosts (2 sockets x 4 cores x 1 PUs = 8-way SMP)
+Charm++> cpu topology info is gathered in 0.001 seconds.
+CharmLB> Load balancing instrumentation for communication is off.
+Info: NAMD 3.0.2 for Linux-x86_64-multicore
+Info: 
+Info: Please visit http://www.ks.uiuc.edu/Research/namd/
+Info: for updates, documentation, and support information.
+Info: 
+Info: Please cite Phillips et al., J. Chem. Phys. 153:044130 (2020) doi:10.1063/5.0014475
+Info: in all publications reporting results obtained with NAMD.
+Info: 
+Info: Based on Charm++/Converse 80000 for multicore-linux-x86_64
+Info: Built Mon Sep 29 06:17:20 PM UTC 2025 by ebuser on node4.int.archimedes.c3.ca
+Info: 1 NAMD  3.0.2  Linux-x86_64-multicore  8    frnt152.frontenac.local  hpc4763
+Info: Running on 8 processors, 1 nodes, 1 physical nodes.
+Info: CPU topology information available.
+Info: Charm++/Converse parallel runtime startup completed at 0.00897498 s
+CkLoopLib is used in SMP with simple dynamic scheduling (converse-level notification)
+Info: 496.867 MB of memory in use based on /proc/self/stat
+Info: Configuration file is /global/home/hpc4763/RFdiffusion2/namd_md/systems/6E6I_T100_d0_s0/heat_test100.conf
+Info: Changed directory to /global/home/hpc4763/RFdiffusion2/namd_md/systems/6E6I_T100_d0_s0
+TCL: Suspending until startup complete.
+Warning: The following variables were set in the
+Warning: configuration file but will be ignored:
+Warning:    extraBondsFile (extraBonds)
+Info: EXTENDED SYSTEM FILE   /global/home/hpc4763/RFdiffusion2/namd_md/systems/6E6I_T100_d0_s0/min.xsc
+Warning: The Langevin gamma parameters differ over the particles,
+Warning: requiring extra work per step to constrain rigid bonds.
+Info: SIMULATION PARAMETERS:
+Info: TIMESTEP               2
+Info: NUMBER OF STEPS        100
+Info: STEPS PER CYCLE        20
+Info: PERIODIC CELL BASIS 1  59.504 0 0
+Info: PERIODIC CELL BASIS 2  0 76.582 0
+Info: PERIODIC CELL BASIS 3  0 0 70.246
+Info: PERIODIC CELL CENTER   2.249 0.004 0.588
+Info: WRAPPING WATERS AROUND PERIODIC BOUNDARIES ON OUTPUT.
+Info: WRAPPING ALL CLUSTERS AROUND PERIODIC BOUNDARIES ON OUTPUT.
+Info: LOAD BALANCER  Centralized
+Info: LOAD BALANCING STRATEGY  New Load Balancers -- DEFAULT
+Info: LDB PERIOD             4000 steps
+Info: FIRST LDB TIMESTEP     100
+Info: LAST LDB TIMESTEP     -1
+Info: LDB BACKGROUND SCALING 1
+Info: HOM BACKGROUND SCALING 1
+Info: PME BACKGROUND SCALING 1
+Info: MIN ATOMS PER PATCH    40
+Info: EMPTY PATCH LOAD       40 ATOMS
+Info: VELOCITY FILE          /global/home/hpc4763/RFdiffusion2/namd_md/systems/6E6I_T100_d0_s0/min.vel
+Info: CENTER OF MASS MOVING INITIALLY? NO
+Info: DIELECTRIC             1
+Info: EXCLUDE                SCALED ONE-FOUR
+Info: 1-4 ELECTROSTATICS SCALED BY 1
+Info: MODIFIED 1-4 VDW PARAMETERS WILL BE USED
+Info: DCD FILENAME           /global/home/hpc4763/RFdiffusion2/namd_md/systems/6E6I_T100_d0_s0/heat.dcd
+=== DONE: Mon Aug 10 12:54:16 AM EDT 2026 ===

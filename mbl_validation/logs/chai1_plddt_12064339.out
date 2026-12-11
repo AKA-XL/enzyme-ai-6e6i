@@ -1,0 +1,131 @@
+Job started: Wed Aug  5 03:19:17 AM EDT 2026
+Running on: frnt152.frontenac.local
+Wed Aug  5 03:19:17 2026       
++-----------------------------------------------------------------------------------------+
+| NVIDIA-SMI 610.43.02              KMD Version: 610.43.02     CUDA UMD Version: 13.3     |
++-----------------------------------------+------------------------+----------------------+
+| GPU  Name                 Persistence-M | Bus-Id          Disp.A | Volatile Uncorr. ECC |
+| Fan  Temp   Perf          Pwr:Usage/Cap |           Memory-Usage | GPU-Util  Compute M. |
+|                                         |                        |               MIG M. |
+|=========================================+========================+======================|
+|   0  Quadro RTX 6000                On  |   00000000:06:00.0 Off |                    0 |
+| N/A   19C    P8             13W /  250W |       0MiB /  23040MiB |      0%      Default |
+|                                         |                        |                  N/A |
++-----------------------------------------+------------------------+----------------------+
+|   1  Quadro RTX 6000                On  |   00000000:2F:00.0 Off |                    0 |
+| N/A   20C    P8             14W /  250W |       0MiB /  23040MiB |      0%      Default |
+|                                         |                        |                  N/A |
++-----------------------------------------+------------------------+----------------------+
+|   2  Quadro RTX 6000                On  |   00000000:86:00.0 Off |                    0 |
+| N/A   17C    P8             13W /  250W |       0MiB /  23040MiB |      0%      Default |
+|                                         |                        |                  N/A |
++-----------------------------------------+------------------------+----------------------+
+|   3  Quadro RTX 6000                On  |   00000000:D8:00.0 Off |                    0 |
+| N/A   18C    P8             13W /  250W |       0MiB /  23040MiB |      0%      Default |
+|                                         |                        |                  N/A |
++-----------------------------------------+------------------------+----------------------+
+
++-----------------------------------------------------------------------------------------+
+| Processes:                                                                              |
+|  GPU   GI   CI              PID   Type   Process name                        GPU Memory |
+|        ID   ID                                                               Usage      |
+|=========================================================================================|
+|  No running processes found                                                             |
++-----------------------------------------------------------------------------------------+
+numpy: 1.26.4
+numba OK: 0.61.0
+torch 2.3.1 | CUDA: True
+
+--- Step 6: Chai-1 holo prediction (6 MBL variants) ---
+[NDM-1] (3SPU, 232 aa) — folding holo...
+Score=0.8416, writing output to /tmp/tmpzqtremn3/chai_out/pred.model_idx_0.cif
+Score=0.8423, writing output to /tmp/tmpzqtremn3/chai_out/pred.model_idx_1.cif
+Score=0.8430, writing output to /tmp/tmpzqtremn3/chai_out/pred.model_idx_2.cif
+Score=0.8427, writing output to /tmp/tmpzqtremn3/chai_out/pred.model_idx_3.cif
+Score=0.8433, writing output to /tmp/tmpzqtremn3/chai_out/pred.model_idx_4.cif
+  done — pLDDT_overall=97.48  pLDDT_cat=98.11
+[CcrA] (1ZNB, 228 aa) — folding holo...
+Score=0.7876, writing output to /tmp/tmp6cjikz_o/chai_out/pred.model_idx_0.cif
+Score=0.7853, writing output to /tmp/tmp6cjikz_o/chai_out/pred.model_idx_1.cif
+Score=0.7999, writing output to /tmp/tmp6cjikz_o/chai_out/pred.model_idx_2.cif
+Score=0.7695, writing output to /tmp/tmp6cjikz_o/chai_out/pred.model_idx_3.cif
+Score=0.7867, writing output to /tmp/tmp6cjikz_o/chai_out/pred.model_idx_4.cif
+  done — pLDDT_overall=95.94  pLDDT_cat=96.24
+[L1] (1SML, 266 aa) — folding holo...
+Score=0.5729, writing output to /tmp/tmp5i8iqx9_/chai_out/pred.model_idx_0.cif
+Score=0.6430, writing output to /tmp/tmp5i8iqx9_/chai_out/pred.model_idx_1.cif
+Score=0.5970, writing output to /tmp/tmp5i8iqx9_/chai_out/pred.model_idx_2.cif
+Score=0.6061, writing output to /tmp/tmp5i8iqx9_/chai_out/pred.model_idx_3.cif
+Score=0.5566, writing output to /tmp/tmp5i8iqx9_/chai_out/pred.model_idx_4.cif
+  done — pLDDT_overall=95.0  pLDDT_cat=96.89
+[VIM-2] (1KO3, 230 aa) — folding holo...
+Score=0.8385, writing output to /tmp/tmpgve7q4bj/chai_out/pred.model_idx_0.cif
+Score=0.8361, writing output to /tmp/tmpgve7q4bj/chai_out/pred.model_idx_1.cif
+Score=0.8368, writing output to /tmp/tmpgve7q4bj/chai_out/pred.model_idx_2.cif
+Score=0.8399, writing output to /tmp/tmpgve7q4bj/chai_out/pred.model_idx_3.cif
+Score=0.8414, writing output to /tmp/tmpgve7q4bj/chai_out/pred.model_idx_4.cif
+  done — pLDDT_overall=97.7  pLDDT_cat=98.28
+[IMP-1] (1DDK, 220 aa) — folding holo...
+Score=0.8413, writing output to /tmp/tmpsk_6na88/chai_out/pred.model_idx_0.cif
+Score=0.8435, writing output to /tmp/tmpsk_6na88/chai_out/pred.model_idx_1.cif
+Score=0.8389, writing output to /tmp/tmpsk_6na88/chai_out/pred.model_idx_2.cif
+Score=0.8435, writing output to /tmp/tmpsk_6na88/chai_out/pred.model_idx_3.cif
+Score=0.8460, writing output to /tmp/tmpsk_6na88/chai_out/pred.model_idx_4.cif
+  done — pLDDT_overall=97.78  pLDDT_cat=98.4
+[BcII] (1BMC, 213 aa) — folding holo...
+Score=0.7961, writing output to /tmp/tmp2fxa3wpn/chai_out/pred.model_idx_0.cif
+Score=0.7953, writing output to /tmp/tmp2fxa3wpn/chai_out/pred.model_idx_1.cif
+Score=0.7874, writing output to /tmp/tmp2fxa3wpn/chai_out/pred.model_idx_2.cif
+Score=0.7957, writing output to /tmp/tmp2fxa3wpn/chai_out/pred.model_idx_3.cif
+Score=0.7958, writing output to /tmp/tmp2fxa3wpn/chai_out/pred.model_idx_4.cif
+  done — pLDDT_overall=98.07  pLDDT_cat=98.61
+
+PDB files  : /global/home/hpc4763/RFdiffusion2/mbl_validation/data/plddt/
+Summary    : /global/home/hpc4763/RFdiffusion2/mbl_validation/data/plddt/plddt_summary.json
+
+--- Step 7: pLDDT vs kcat/KM Spearman correlation ---
+Loaded 6 variants
+
+  Plot → /global/home/hpc4763/RFdiffusion2/mbl_validation/results/plddt_cat_kcat_km.png
+  Plot → /global/home/hpc4763/RFdiffusion2/mbl_validation/results/plddt_overall_kcat_km.png
+  Plot → /global/home/hpc4763/RFdiffusion2/mbl_validation/results/plddt_cat_km.png
+
+Report → /global/home/hpc4763/RFdiffusion2/mbl_validation/results/plddt_report.md
+
+============================================================
+# MBL pLDDT Validation — Spearman ρ Report
+
+Chai-1 holo predictions (protein + nitrocefin SMILES, apo of crystal structure).
+Variants: 6 with pdb_confidence, km_confidence, kcat_confidence all ≥ MEDIUM.
+
+## Correlation Results
+
+| Metric | n | Spearman ρ | p-value | Interpretation |
+|--------|---|------------|---------|----------------|
+| pLDDT_cat     vs log₁₀(kcat/KM) | 6 | -0.771 | 0.072 | negative (unexpected) |
+| pLDDT_overall vs log₁₀(kcat/KM) | 6 | -0.829 | 0.042 | negative (unexpected) |
+| pLDDT_cat     vs log₁₀(KM) | 6 | +0.829 | 0.042 | significant positive ✓ |
+
+## Per-Variant Results
+
+| Variant | Seq len | pLDDT_overall | pLDDT_cat | kcat/KM (M⁻¹s⁻¹) | log₁₀(kcat/KM) |
+|---------|---------|--------------|-----------|-----------------|----------------|
+| NDM-1 | 232 | 97.5 | 98.1 | 2.60e+06 | 6.415 |
+| L1 | 266 | 95.0 | 96.9 | 1.43e+06 | 6.156 |
+| CcrA | 228 | 95.9 | 96.2 | 4.29e+05 | 5.632 |
+| VIM-2 | 230 | 97.7 | 98.3 | 2.86e+05 | 5.456 |
+| IMP-1 | 220 | 97.8 | 98.4 | 2.00e+05 | 5.301 |
+| BcII | 213 | 98.1 | 98.6 | 1.00e+05 | 5.000 |
+
+## Notes
+
+- pLDDT_cat = mean pLDDT at Cα of zinc-coordinating residues
+  (identified from crystal structures; positions hardcoded in step6).
+- **Expected direction**: positive ρ — a more ordered/confident active site
+  (high pLDDT_cat) should correlate with higher catalytic efficiency (high kcat/KM).
+- Chai-1 settings: use_esm_embeddings=True, num_trunk_recycles=3,
+  num_diffn_timesteps=50, seed=42 — identical to RFD3 step4 for comparability.
+
+Data CSV → /global/home/hpc4763/RFdiffusion2/mbl_validation/results/plddt_data.csv
+
+Job finished: Wed Aug  5 03:32:39 AM EDT 2026

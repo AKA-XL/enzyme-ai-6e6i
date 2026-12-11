@@ -1,0 +1,8 @@
+Job started: Tue Jul 28 10:28:59 AM EDT 2026
+Running on node: frnt110.frontenac.local
+vina:   /global/home/hpc4763/miniconda3/envs/chai1_env/bin/vina
+obabel: /global/home/hpc4763/miniconda3/envs/chai1_env/bin/obabel
+  Ligand PDBQT exists: /global/home/hpc4763/RFdiffusion2/RFdiffusion3/pipeline_outputs/vina_docking/ligand/HVS.pdbqt
+
+[rfd3_T100_m0_s0]
+Job finished: Tue Jul 28 10:29:07 AM EDT 2026

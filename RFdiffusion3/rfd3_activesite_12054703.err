@@ -1,0 +1,116 @@
+/global/home/hpc4763/miniconda3/envs/rfd3/lib/python3.12/site-packages/hydra/_internal/config_loader_impl.py:216: UserWarning: provider=hydra.searchpath in main, path=configs is not available.
+  warnings.warn(
+W0726 23:55:56.812000 1982144 torch/utils/flop_counter.py:29] triton not found; flop counting will not work for triton kernels
+Environment variable CCD_MIRROR_PATH not set. Will not be able to use function requiring this variable. To set it you may:
+  (1) add the line 'export VAR_NAME=path/to/variable' to your .bashrc or .zshrc file
+  (2) set it in your current shell with 'export VAR_NAME=path/to/variable'
+  (3) write it to a .env file in the root of the atomworks.io repository
+Environment variable PDB_MIRROR_PATH not set. Will not be able to use function requiring this variable. To set it you may:
+  (1) add the line 'export VAR_NAME=path/to/variable' to your .bashrc or .zshrc file
+  (2) set it in your current shell with 'export VAR_NAME=path/to/variable'
+  (3) write it to a .env file in the root of the atomworks.io repository
+23:56:00 DEBUG transforms: Debug mode is on
+╭───────────────────── Traceback (most recent call last) ──────────────────────╮
+│ /global/home/hpc4763/miniconda3/envs/rfd3/lib/python3.12/site-packages/rfd3/ │
+│ cli.py:40 in design                                                          │
+│                                                                              │
+│   37 │   │                                                                   │
+│   38 │   │   # Lazy import to avoid loading heavy dependencies at CLI        │
+│      startup                                                                 │
+│   39 │   │   from foundry.utils.logging import suppress_warnings             │
+│ ❱ 40 │   │   from rfd3.run_inference import run_inference                    │
+│   41 │   │                                                                   │
+│   42 │   │   with suppress_warnings(is_inference=True):                      │
+│   43 │   │   │   run_inference(cfg)                                          │
+│                                                                              │
+│ /global/home/hpc4763/miniconda3/envs/rfd3/lib/python3.12/site-packages/rfd3/ │
+│ run_inference.py:10 in <module>                                              │
+│                                                                              │
+│    7 from dotenv import load_dotenv                                          │
+│    8 from omegaconf import DictConfig, OmegaConf                             │
+│    9                                                                         │
+│ ❱ 10 from rfd3.engine import RFD3InferenceConfig, RFD3InferenceEngine        │
+│   11                                                                         │
+│   12 load_dotenv(override=True)                                              │
+│   13                                                                         │
+│                                                                              │
+│ /global/home/hpc4763/miniconda3/envs/rfd3/lib/python3.12/site-packages/rfd3/ │
+│ engine.py:21 in <module>                                                     │
+│                                                                              │
+│    18 from foundry.utils.alignment import weighted_rigid_align               │
+│    19 from foundry.utils.ddp import RankedLogger                             │
+│    20 from rfd3.constants import SAVED_CONDITIONING_ANNOTATIONS              │
+│ ❱  21 from rfd3.inference.datasets import (                                  │
+│    22 │   assemble_distributed_inference_loader_from_json,                   │
+│    23 )                                                                      │
+│    24 from rfd3.inference.input_parsing import (                             │
+│                                                                              │
+│ /global/home/hpc4763/miniconda3/envs/rfd3/lib/python3.12/site-packages/rfd3/ │
+│ inference/datasets.py:12 in <module>                                         │
+│                                                                              │
+│     9 from typing import Any, Dict, List                                     │
+│    10                                                                        │
+│    11 import yaml                                                            │
+│ ❱  12 from atomworks.ml.datasets import MolecularDataset                     │
+│    13 from atomworks.ml.transforms.base import Compose, Transform            │
+│    14 from omegaconf import DictConfig, OmegaConf                            │
+│    15 from rfd3.inference.input_parsing import (                             │
+│                                                                              │
+│ /global/home/hpc4763/miniconda3/envs/rfd3/lib/python3.12/site-packages/atomw │
+│ orks/ml/datasets/__init__.py:7 in <module>                                   │
+│                                                                              │
+│    4 # In the future, we will just import from their respective modules      │
+│      (e.g., from .pandas_dataset import PandasDataset)                       │
+│    5 from .base import ExampleIDMixin, MolecularDataset                      │
+│    6 from .concat_dataset import ConcatDatasetWithID,                        │
+│      FallbackDatasetWrapper, get_row_and_index_by_example_id                 │
+│ ❱  7 from .file_dataset import FileDataset                                   │
+│    8 from .pandas_dataset import PandasDataset, StructuralDatasetWrapper     │
+│    9                                                                         │
+│   10 logger = logging.getLogger("datasets")                                  │
+│                                                                              │
+│ /global/home/hpc4763/miniconda3/envs/rfd3/lib/python3.12/site-packages/atomw │
+│ orks/ml/datasets/file_dataset.py:8 in <module>                               │
+│                                                                              │
+│     5 from pathlib import Path                                               │
+│     6 from typing import Any                                                 │
+│     7                                                                        │
+│ ❱   8 from atomworks.ml.utils.io import scan_directory                       │
+│     9                                                                        │
+│    10 from .base import ExampleIDMixin, MolecularDataset                     │
+│    11                                                                        │
+│                                                                              │
+│ /global/home/hpc4763/miniconda3/envs/rfd3/lib/python3.12/site-packages/atomw │
+│ orks/ml/utils/io.py:18 in <module>                                           │
+│                                                                              │
+│    15 from typing import Any, TextIO                                         │
+│    16                                                                        │
+│    17 import pandas as pd                                                    │
+│ ❱  18 import pyarrow as pa                                                   │
+│    19 import pyarrow.parquet as pq                                           │
+│    20 import zstandard as zstd                                               │
+│    21                                                                        │
+│                                                                              │
+│ /global/home/hpc4763/miniconda3/envs/rfd3/lib/python3.12/site-packages/pyarr │
+│ ow/__init__.py:59 in <module>                                                │
+│                                                                              │
+│    56 │   except ImportError:                                                │
+│    57 │   │   __version__ = None                                             │
+│    58                                                                        │
+│ ❱  59 from pyarrow.lib import (BuildInfo, CppBuildInfo, RuntimeInfo,         │
+│       set_timezone_db_path,                                                  │
+│    60 │   │   │   │   │   │    MonthDayNano, VersionInfo, build_info,        │
+│       cpp_build_info,                                                        │
+│    61 │   │   │   │   │   │    cpp_version, cpp_version_info, runtime_info,  │
+│    62 │   │   │   │   │   │    cpu_count, set_cpu_count,                     │
+│       enable_signal_handlers,                                                │
+╰──────────────────────────────────────────────────────────────────────────────╯
+ImportError: 
+/cvmfs/soft.computecanada.ca/gentoo/2023/x86-64-v3/usr/lib64/libssl.so.3: 
+version `OPENSSL_3.2.0' not found (required by 
+/global/home/hpc4763/miniconda3/envs/rfd3/lib/python3.12/site-packages/pyarrow/.
+./../../././libcurl.so.4)
+
+real	0m33.225s
+user	0m7.976s
+sys	0m1.924s

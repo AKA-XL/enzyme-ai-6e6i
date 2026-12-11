@@ -1,0 +1,35 @@
+=== OS ===
+NAME="Rocky Linux"
+VERSION="8.10 (Green Obsidian)"
+=== glibc ===
+GNU C Library (GNU libc) stable release version 2.28.
+=== libm ===
+=== CVMFS ze_loader ===
+/cvmfs/soft.computecanada.ca/gentoo/2023/x86-64-v3/usr/lib64/libze_loader.so.1
+=== ldconfig ze ===
+	libze_loader.so.1 (libc6,x86-64) => /cvmfs/soft.computecanada.ca/gentoo/2023/x86-64-v3/usr/lib64/libze_loader.so.1
+	libze_loader.so (libc6,x86-64) => /cvmfs/soft.computecanada.ca/gentoo/2023/x86-64-v3/usr/lib64/libze_loader.so
+=== LD_LIBRARY_PATH ===
+
+=== ldd libtorch_global_deps ===
+	libmpi_cxx.so.40 => /cvmfs/soft.computecanada.ca/easybuild/software/2023/x86-64-v3/Compiler/gcc12/openmpi/4.1.5/lib/libmpi_cxx.so.40 (0x00001482b91b2000)
+	libmpi.so.40 => /cvmfs/soft.computecanada.ca/easybuild/software/2023/x86-64-v3/Compiler/gcc12/openmpi/4.1.5/lib/libmpi.so.40 (0x00001482b8efa000)
+	libcudart.so.12 => /cvmfs/soft.computecanada.ca/easybuild/software/2023/x86-64-v3/Core/cudacore/12.2.2/lib/libcudart.so.12 (0x00001482b8c00000)
+	libnvToolsExt.so.1 => /cvmfs/soft.computecanada.ca/easybuild/software/2023/x86-64-v3/Core/cudacore/12.2.2/lib/libnvToolsExt.so.1 (0x00001482b8800000)
+	libopen-rte.so.40 => /cvmfs/soft.computecanada.ca/easybuild/software/2023/x86-64-v3/Compiler/gcc12/openmpi/4.1.5/lib/libopen-rte.so.40 (0x00001482b86df000)
+	libopen-pal.so.40 => /cvmfs/soft.computecanada.ca/easybuild/software/2023/x86-64-v3/Compiler/gcc12/openmpi/4.1.5/lib/libopen-pal.so.40 (0x00001482b85ef000)
+	libhwloc.so.15 => /cvmfs/soft.computecanada.ca/easybuild/software/2023/x86-64-v3/Compiler/gcccore/hwloc/2.9.1/lib/libhwloc.so.15 (0x00001482b858c000)
+	libze_loader.so.1 => /cvmfs/soft.computecanada.ca/gentoo/2023/x86-64-v3/usr/lib64/libze_loader.so.1 (0x00001482b853b000)
+	libicudata.so.73 => /cvmfs/soft.computecanada.ca/gentoo/2023/x86-64-v3/usr/lib64/libicudata.so.73 (0x00001482b5fa0000)
+=== python torch test ===
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+  File "/global/home/hpc4763/miniconda3/envs/chai1_env/lib/python3.10/site-packages/torch/__init__.py", line 238, in <module>
+    _load_global_deps()
+  File "/global/home/hpc4763/miniconda3/envs/chai1_env/lib/python3.10/site-packages/torch/__init__.py", line 197, in _load_global_deps
+    raise err
+  File "/global/home/hpc4763/miniconda3/envs/chai1_env/lib/python3.10/site-packages/torch/__init__.py", line 178, in _load_global_deps
+    ctypes.CDLL(lib_path, mode=ctypes.RTLD_GLOBAL)
+  File "/global/home/hpc4763/miniconda3/envs/chai1_env/lib/python3.10/ctypes/__init__.py", line 374, in __init__
+    self._handle = _dlopen(self._name, mode)
+OSError: libze_loader.so.1: cannot open shared object file: No such file or directory

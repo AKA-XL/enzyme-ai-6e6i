@@ -1,0 +1,10 @@
+GPU: NVIDIA A100-PCIE-40GB
+  3) gentoo/2023 => gentoo/2020           7) ucx/1.14.1 => ucx/1.8.0
+  4) imkl/2023.2.0 => imkl/2020.1.217
+
+--- Try 1: UCX_TLS=self,sm ---
+------- Partition 0 Processor 0 Exiting: Called CmiAbort ------
+Exit: 0
+--- Try 2: single thread (no GPU) ---
+------- Partition 0 Processor 0 Exiting: Called CmiAbort ------
+Exit: 0

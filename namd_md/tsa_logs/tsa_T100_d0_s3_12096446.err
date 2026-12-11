@@ -1,0 +1,4 @@
+/var/spool/slurm/d/job12096446/slurm_script: line 15: /global/software/namd/NAMD_3.0.2_Linux-x86_64-multicore-CUDA/namd3: No such file or directory
+/var/spool/slurm/d/job12096446/slurm_script: line 18: /global/software/namd/NAMD_3.0.2_Linux-x86_64-multicore-CUDA/namd3: No such file or directory
+/var/spool/slurm/d/job12096446/slurm_script: line 21: /global/software/namd/NAMD_3.0.2_Linux-x86_64-multicore-CUDA/namd3: No such file or directory
+/var/spool/slurm/d/job12096446/slurm_script: line 24: /global/software/namd/NAMD_3.0.2_Linux-x86_64-multicore-CUDA/namd3: No such file or directory

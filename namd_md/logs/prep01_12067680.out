@@ -1,0 +1,172 @@
+Job started: Sun Aug  9 10:42:10 PM EDT 2026
+torchtext 0.18.0+computecanada requires torch>=2.3.0, which is not installed.
+torchvision 0.18.1+torch23.computecanada requires torch==2.3.1, which is not installed.
+numpy: 1.26.4
+Found 32 design PDBs (16 T100 + 16 crossprotomer)
+
+[6E6I_T100_d0_s0]
+  Placed Zn at His-NE2 centroid: (1.218, 1.308, 3.354)
+  Coordinating His (3 nearest NE2 to LIG centroid): [(141, 'NE2', 6.283255225743572), (36, 'NE2', 6.850019591819027), (188, 'NE2', 7.71208030964552)]
+
+[6E6I_T100_d0_s1]
+  Placed Zn at His-NE2 centroid: (9.204, -8.305, 1.109)
+  Coordinating His (3 nearest NE2 to LIG centroid): [(188, 'NE2', 8.952341562590604), (141, 'NE2', 9.360066008772659)]
+
+[6E6I_T100_d0_s2]
+  Placed Zn at His-NE2 centroid: (2.884, -0.031, 4.933)
+  Coordinating His (3 nearest NE2 to LIG centroid): [(36, 'NE2', 2.982160144597819), (141, 'NE2', 4.422060560261009), (188, 'NE2', 7.04266818244532)]
+
+[6E6I_T100_d0_s3]
+  Placed Zn at His-NE2 centroid: (-0.407, 0.943, -3.102)
+  Coordinating His (3 nearest NE2 to LIG centroid): [(141, 'NE2', 4.942905736969649), (188, 'NE2', 5.564884899806724), (36, 'NE2', 6.6275406099345915)]
+
+[6E6I_T100_d0_s4]
+  Placed Zn at His-NE2 centroid: (-1.749, 4.037, 3.406)
+  Coordinating His (3 nearest NE2 to LIG centroid): [(36, 'NE2', 3.9576162213773767), (10, 'NE2', 5.5542345035490905), (141, 'NE2', 5.699586959477898)]
+
+[6E6I_T100_d0_s5]
+  Placed Zn at His-NE2 centroid: (2.510, 0.421, -2.684)
+  Coordinating His (3 nearest NE2 to LIG centroid): [(141, 'NE2', 4.356123454820032), (188, 'NE2', 5.474441477887008), (36, 'NE2', 7.051183994912045)]
+
+[6E6I_T100_d0_s6]
+  Placed Zn at His-NE2 centroid: (1.775, 1.686, 3.970)
+  Coordinating His (3 nearest NE2 to LIG centroid): [(36, 'NE2', 5.028108373594288), (141, 'NE2', 5.96145978906249), (188, 'NE2', 7.1277409913757666)]
+
+[6E6I_T100_d0_s7]
+  Placed Zn at His-NE2 centroid: (5.361, -7.781, -0.340)
+  Coordinating His (3 nearest NE2 to LIG centroid): [(209, 'NE2', 3.5127666700480824), (141, 'NE2', 6.756090069791985), (36, 'NE2', 7.070134255025362)]
+
+[6E6I_T100_d1_s0]
+  Placed Zn at His-NE2 centroid: (0.849, -8.379, 0.030)
+  Coordinating His (3 nearest NE2 to LIG centroid): [(236, 'NE2', 7.064166450728536)]
+
+[6E6I_T100_d1_s1]
+  Placed Zn at His-NE2 centroid: (6.521, -4.347, 6.883)
+  Coordinating His (3 nearest NE2 to LIG centroid): [(236, 'NE2', 7.613141408822422), (28, 'NE2', 7.781739250179581)]
+
+[6E6I_T100_d1_s2]
+  Placed Zn at His-NE2 centroid: (-5.346, -2.748, 5.881)
+  Coordinating His (3 nearest NE2 to LIG centroid): [(58, 'NE2', 5.924917133434212), (236, 'NE2', 7.128103821977189)]
+
+[6E6I_T100_d1_s3]
+  Placed Zn at His-NE2 centroid: (5.344, -5.766, 1.434)
+  Coordinating His (3 nearest NE2 to LIG centroid): [(236, 'NE2', 3.748340759104858)]
+
+[6E6I_T100_d1_s4]
+  Placed Zn at His-NE2 centroid: (6.684, 5.894, 0.684)
+  Coordinating His (3 nearest NE2 to LIG centroid): [(58, 'NE2', 6.950570572780139), (236, 'NE2', 7.821995713004199), (28, 'NE2', 9.753943959126763)]
+
+[6E6I_T100_d1_s5]
+  Placed Zn at His-NE2 centroid: (1.691, -2.089, -3.377)
+  Coordinating His (3 nearest NE2 to LIG centroid): [(236, 'NE2', 8.475998018626758)]
+
+[6E6I_T100_d1_s6]
+  Placed Zn at His-NE2 centroid: (5.698, 4.150, 2.127)
+  Coordinating His (3 nearest NE2 to LIG centroid): [(58, 'NE2', 5.129519278757208), (236, 'NE2', 6.455685358109283), (28, 'NE2', 7.702304836595846)]
+
+[6E6I_T100_d1_s7]
+  Placed Zn at His-NE2 centroid: (9.003, 3.291, 2.747)
+  Coordinating His (3 nearest NE2 to LIG centroid): [(236, 'NE2', 7.101674386365894), (28, 'NE2', 9.253631737067318), (58, 'NE2', 9.682627464659433)]
+
+[6E6I_cp_d0_s0]
+  Placed Zn at His-NE2 centroid: (3.762, 0.496, 4.804)
+  Coordinating His (3 nearest NE2 to LIG centroid): [(10, 'NE2', 6.4255796892234205), (6, 'NE2', 7.816649003036928), (140, 'NE2', 7.816674649609939)]
+
+[6E6I_cp_d0_s1]
+  Placed Zn at His-NE2 centroid: (3.037, 1.366, 7.115)
+  Coordinating His (3 nearest NE2 to LIG centroid): [(140, 'NE2', 5.0824040459031945), (10, 'NE2', 6.677075936537172), (40, 'NE2', 7.975558933239591)]
+
+[6E6I_cp_d0_s2]
+  Placed Zn at His-NE2 centroid: (0.587, -4.439, 10.305)
+  Coordinating His (3 nearest NE2 to LIG centroid): [(140, 'NE2', 5.2750985238179355), (10, 'NE2', 6.457877056978167), (43, 'NE2', 7.103396794789197)]
+
+[6E6I_cp_d0_s3]
+  Placed Zn at His-NE2 centroid: (3.204, -1.485, -0.702)
+  Coordinating His (3 nearest NE2 to LIG centroid): [(43, 'NE2', 5.458096219930605), (6, 'NE2', 6.9091544850988775), (69, 'NE2', 8.430473445927658)]
+
+[6E6I_cp_d0_s4]
+  Placed Zn at His-NE2 centroid: (-1.405, -6.004, -1.782)
+  Coordinating His (3 nearest NE2 to LIG centroid): [(10, 'NE2', 3.8542816608425583), (69, 'NE2', 8.255965518975902), (43, 'NE2', 9.214985289506062)]
+
+[6E6I_cp_d0_s5]
+  Placed Zn at His-NE2 centroid: (7.704, 3.422, 7.948)
+  Coordinating His (3 nearest NE2 to LIG centroid): [(43, 'NE2', 6.3447899019316605), (10, 'NE2', 8.782149386159999), (140, 'NE2', 9.177825336083378)]
+
+[6E6I_cp_d0_s6]
+  Placed Zn at His-NE2 centroid: (2.790, -0.032, 5.652)
+  Coordinating His (3 nearest NE2 to LIG centroid): [(10, 'NE2', 5.133298497088165), (69, 'NE2', 9.476879207789406)]
+
+[6E6I_cp_d0_s7]
+  Placed Zn at His-NE2 centroid: (-2.503, -3.932, 8.530)
+  Coordinating His (3 nearest NE2 to LIG centroid): [(10, 'NE2', 4.439705085049516), (140, 'NE2', 4.609384622176338), (40, 'NE2', 7.571054791373474)]
+
+[6E6I_cp_d1_s0]
+  Placed Zn at His-NE2 centroid: (2.150, 1.989, 1.276)
+  Coordinating His (3 nearest NE2 to LIG centroid): [(6, 'NE2', 4.279354335980134), (36, 'NE2', 7.029586399258259), (164, 'NE2', 7.248725827420103)]
+
+[6E6I_cp_d1_s1]
+  Placed Zn at His-NE2 centroid: (-3.792, 1.854, 0.134)
+  Coordinating His (3 nearest NE2 to LIG centroid): [(7, 'NE2', 6.086547986136578), (164, 'NE2', 7.299935517798349), (11, 'NE2', 7.480870740401953)]
+
+[6E6I_cp_d1_s2]
+  Placed Zn at His-NE2 centroid: (3.316, -2.657, 1.960)
+  Coordinating His (3 nearest NE2 to LIG centroid): [(36, 'NE2', 6.652367536771451), (99, 'NE2', 8.803917240948323), (164, 'NE2', 9.75692564692305)]
+
+[6E6I_cp_d1_s3]
+  Placed Zn at His-NE2 centroid: (0.426, -1.799, -0.113)
+  Coordinating His (3 nearest NE2 to LIG centroid): [(6, 'NE2', 5.992446429265134), (36, 'NE2', 6.025882344614925), (99, 'NE2', 6.037421774085416)]
+
+[6E6I_cp_d1_s4]
+  Placed Zn at His-NE2 centroid: (3.134, -0.514, -1.470)
+  Coordinating His (3 nearest NE2 to LIG centroid): [(36, 'NE2', 3.6515194211512814), (164, 'NE2', 5.774325804352373), (7, 'NE2', 7.715029348469835)]
+
+[6E6I_cp_d1_s5]
+  Placed Zn at His-NE2 centroid: (1.989, -1.795, 3.450)
+  Coordinating His (3 nearest NE2 to LIG centroid): [(6, 'NE2', 4.950024188539691), (36, 'NE2', 5.078455936839675), (164, 'NE2', 6.218262869498752)]
+
+[6E6I_cp_d1_s6]
+  Placed Zn at His-NE2 centroid: (0.250, -3.696, 5.631)
+  Coordinating His (3 nearest NE2 to LIG centroid): [(164, 'NE2', 4.024259473239579), (11, 'NE2', 6.27359053884894), (36, 'NE2', 7.100480374119247)]
+
+[6E6I_cp_d1_s7]
+  Placed Zn at His-NE2 centroid: (-2.617, -1.553, 0.729)
+  Coordinating His (3 nearest NE2 to LIG centroid): [(6, 'NE2', 3.9899431802113274), (36, 'NE2', 5.136416568927229), (164, 'NE2', 5.919882147487263)]
+
+============================================================
+Prepared 32/32 structures
+
+  6E6I_T100_d0_s0                      coord_His=141(NE2) 36(NE2) 188(NE2)
+  6E6I_T100_d0_s1                      coord_His=188(NE2) 141(NE2)
+  6E6I_T100_d0_s2                      coord_His=36(NE2) 141(NE2) 188(NE2)
+  6E6I_T100_d0_s3                      coord_His=141(NE2) 188(NE2) 36(NE2)
+  6E6I_T100_d0_s4                      coord_His=36(NE2) 10(NE2) 141(NE2)
+  6E6I_T100_d0_s5                      coord_His=141(NE2) 188(NE2) 36(NE2)
+  6E6I_T100_d0_s6                      coord_His=36(NE2) 141(NE2) 188(NE2)
+  6E6I_T100_d0_s7                      coord_His=209(NE2) 141(NE2) 36(NE2)
+  6E6I_T100_d1_s0                      coord_His=236(NE2)
+  6E6I_T100_d1_s1                      coord_His=236(NE2) 28(NE2)
+  6E6I_T100_d1_s2                      coord_His=58(NE2) 236(NE2)
+  6E6I_T100_d1_s3                      coord_His=236(NE2)
+  6E6I_T100_d1_s4                      coord_His=58(NE2) 236(NE2) 28(NE2)
+  6E6I_T100_d1_s5                      coord_His=236(NE2)
+  6E6I_T100_d1_s6                      coord_His=58(NE2) 236(NE2) 28(NE2)
+  6E6I_T100_d1_s7                      coord_His=236(NE2) 28(NE2) 58(NE2)
+  6E6I_cp_d0_s0                        coord_His=10(NE2) 6(NE2) 140(NE2)
+  6E6I_cp_d0_s1                        coord_His=140(NE2) 10(NE2) 40(NE2)
+  6E6I_cp_d0_s2                        coord_His=140(NE2) 10(NE2) 43(NE2)
+  6E6I_cp_d0_s3                        coord_His=43(NE2) 6(NE2) 69(NE2)
+  6E6I_cp_d0_s4                        coord_His=10(NE2) 69(NE2) 43(NE2)
+  6E6I_cp_d0_s5                        coord_His=43(NE2) 10(NE2) 140(NE2)
+  6E6I_cp_d0_s6                        coord_His=10(NE2) 69(NE2)
+  6E6I_cp_d0_s7                        coord_His=10(NE2) 140(NE2) 40(NE2)
+  6E6I_cp_d1_s0                        coord_His=6(NE2) 36(NE2) 164(NE2)
+  6E6I_cp_d1_s1                        coord_His=7(NE2) 164(NE2) 11(NE2)
+  6E6I_cp_d1_s2                        coord_His=36(NE2) 99(NE2) 164(NE2)
+  6E6I_cp_d1_s3                        coord_His=6(NE2) 36(NE2) 99(NE2)
+  6E6I_cp_d1_s4                        coord_His=36(NE2) 164(NE2) 7(NE2)
+  6E6I_cp_d1_s5                        coord_His=6(NE2) 36(NE2) 164(NE2)
+  6E6I_cp_d1_s6                        coord_His=164(NE2) 11(NE2) 36(NE2)
+  6E6I_cp_d1_s7                        coord_His=6(NE2) 36(NE2) 164(NE2)
+
+Output in: /global/home/hpc4763/RFdiffusion2/namd_md/structures
+Job finished: Sun Aug  9 10:42:19 PM EDT 2026

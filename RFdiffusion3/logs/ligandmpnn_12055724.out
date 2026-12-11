@@ -1,0 +1,102 @@
+Job started: Tue Jul 28 01:48:43 AM EDT 2026
+Running on node: frnt110.frontenac.local
+scipy 1.15.2 requires numpy<2.5,>=1.23.5, but you have numpy 1.22.4+computecanada which is incompatible.
+torch 2.3.1+computecanada requires numpy<2.0,>=1.26, but you have numpy 1.22.4+computecanada which is incompatible.
+scikit-learn 1.5.0+computecanada requires numpy>=1.26, but you have numpy 1.22.4+computecanada which is incompatible.
+biotite 0.41.2+computecanada requires numpy<2.0,>=1.14.5, but you have numpy 2.2.2+computecanada which is incompatible.
+WARNING: Target directory /tmp/numpy_fix_lmpnn_12055724/numpy already exists. Specify --upgrade to force replacement.
+WARNING: Target directory /tmp/numpy_fix_lmpnn_12055724/bin already exists. Specify --upgrade to force replacement.
+numpy: 1.22.4 /tmp/numpy_fix_lmpnn_12055724/numpy/__init__.py
+ml_collections OK
+dm-tree (tree) OK
+biopython OK
+torch: 2.3.1 | CUDA: True
+Designing protein from this path: /global/home/hpc4763/RFdiffusion2/RFdiffusion3/backbones/rfd3_T100_m0.pdb
+These residues will be redesigned:  ['A1', 'A2', 'A3', 'A4', 'A5', 'A6', 'A7', 'A8', 'A9', 'A10', 'A11', 'A12', 'A13', 'A14', 'A15', 'A16', 'A17', 'A18', 'A19', 'A20', 'A21', 'A22', 'A23', 'A24', 'A25', 'A26', 'A27', 'A28', 'A29', 'A30', 'A31', 'A32', 'A33', 'A34', 'A35', 'A36', 'A37', 'A38', 'A39', 'A40', 'A41', 'A42', 'A43', 'A44', 'A45', 'A46', 'A47', 'A48', 'A49', 'A50', 'A51', 'A53', 'A54', 'A55', 'A56', 'A57', 'A58', 'A59', 'A60', 'A61', 'A62', 'A63', 'A64', 'A65', 'A66', 'A67', 'A68', 'A69', 'A70', 'A71', 'A72', 'A73', 'A74', 'A75', 'A76', 'A77', 'A78', 'A79', 'A80', 'A81', 'A82', 'A83', 'A84', 'A85', 'A86', 'A87', 'A88', 'A89', 'A90', 'A91', 'A93', 'A94', 'A95', 'A96', 'A97', 'A98', 'A99', 'A100', 'A101', 'A102', 'A103', 'A104', 'A105', 'A106', 'A107', 'A111', 'A112', 'A113', 'A114', 'A115', 'A117', 'A118', 'A119', 'A120', 'A121', 'A122', 'A123', 'A124', 'A125', 'A126', 'A127', 'A128', 'A129', 'A130', 'A131', 'A132', 'A133', 'A134', 'A135', 'A136', 'A137', 'A138', 'A139', 'A140', 'A141', 'A142', 'A143', 'A144', 'A145', 'A146', 'A147', 'A148', 'A149', 'A150', 'A151', 'A152', 'A153', 'A154', 'A155', 'A156', 'A157', 'A158', 'A159', 'A160', 'A162', 'A163', 'A164', 'A165', 'A166', 'A167', 'A168', 'A170', 'A171', 'A172', 'A173', 'A174', 'A175', 'A176', 'A177', 'A178', 'A179', 'A180', 'A181', 'A182', 'A183', 'A185', 'A186', 'A187', 'A188', 'A189']
+These residues will be fixed:  ['A52', 'A92', 'A108', 'A109', 'A110', 'A116', 'A161', 'A169', 'A184']
+The number of ligand atoms parsed is equal to: 18
+Type: C, Coords [-1.529  3.828  0.053], Mask 1
+Type: C, Coords [-1.848  2.423  0.259], Mask 1
+Type: C, Coords [-1.078  1.297 -0.088], Mask 1
+Type: C, Coords [ 0.301  1.07  -0.594], Mask 1
+Type: O, Coords [ 1.188  1.883 -0.379], Mask 1
+Type: C, Coords [ 0.668 -0.178 -1.414], Mask 1
+Type: O, Coords [-0.242 -0.707 -2.125], Mask 1
+Type: O, Coords [ 1.836 -0.652 -1.344], Mask 1
+Type: C, Coords [-3.288  2.175  0.168], Mask 1
+Type: C, Coords [-3.993  1.735  1.362], Mask 1
+Type: O, Coords [-3.443  1.934  2.531], Mask 1
+Type: C, Coords [-5.328  1.137  1.318], Mask 1
+Type: C, Coords [-6.074  1.081  0.177], Mask 1
+Type: C, Coords [-7.29   0.447  0.153], Mask 1
+Type: C, Coords [-7.745 -0.183  1.308], Mask 1
+Type: C, Coords [-7.041 -0.067  2.461], Mask 1
+Type: C, Coords [-5.828  0.586  2.493], Mask 1
+Type: ZN, Coords [ 2.984  0.088 -0.309], Mask 1
+Designing protein from this path: /global/home/hpc4763/RFdiffusion2/RFdiffusion3/backbones/rfd3_T100_m1.pdb
+These residues will be redesigned:  ['A1', 'A2', 'A3', 'A4', 'A5', 'A6', 'A7', 'A8', 'A9', 'A10', 'A11', 'A12', 'A13', 'A14', 'A15', 'A16', 'A17', 'A18', 'A19', 'A20', 'A21', 'A22', 'A23', 'A24', 'A25', 'A26', 'A28', 'A29', 'A31', 'A32', 'A33', 'A34', 'A35', 'A36', 'A37', 'A38', 'A39', 'A40', 'A41', 'A42', 'A43', 'A44', 'A45', 'A46', 'A47', 'A48', 'A49', 'A50', 'A51', 'A52', 'A53', 'A54', 'A55', 'A56', 'A57', 'A58', 'A59', 'A60', 'A61', 'A64', 'A65', 'A67', 'A68', 'A69', 'A70', 'A71', 'A72', 'A73', 'A74', 'A75', 'A76', 'A77', 'A78', 'A79', 'A80', 'A81', 'A82', 'A83', 'A84', 'A85', 'A86', 'A87', 'A88', 'A89', 'A90', 'A91', 'A92', 'A93', 'A94', 'A95', 'A96', 'A97', 'A98', 'A99', 'A100', 'A101', 'A102', 'A103', 'A104', 'A105', 'A106', 'A107', 'A108', 'A109', 'A110', 'A111', 'A112', 'A113', 'A114', 'A115', 'A116', 'A117', 'A118', 'A119', 'A120', 'A121', 'A122', 'A123', 'A124', 'A125', 'A126', 'A127', 'A128', 'A129', 'A130', 'A131', 'A132', 'A133', 'A134', 'A135', 'A136', 'A138', 'A139', 'A140', 'A141', 'A144', 'A145', 'A146', 'A147', 'A148', 'A149', 'A150', 'A151', 'A152', 'A153', 'A154', 'A155', 'A156', 'A157', 'A158', 'A159', 'A160', 'A161', 'A162', 'A163', 'A164', 'A165', 'A166', 'A167', 'A168', 'A169', 'A171', 'A172', 'A173', 'A174', 'A175', 'A176', 'A177', 'A178', 'A179', 'A180', 'A181', 'A182', 'A183', 'A184', 'A185', 'A186', 'A187', 'A188', 'A189']
+These residues will be fixed:  ['A27', 'A30', 'A62', 'A63', 'A66', 'A137', 'A142', 'A143', 'A170']
+The number of ligand atoms parsed is equal to: 18
+Type: C, Coords [-0.977  3.742 -0.078], Mask 1
+Type: C, Coords [-1.503  2.521  0.525], Mask 1
+Type: C, Coords [-1.078  1.297 -0.088], Mask 1
+Type: C, Coords [ 0.301  1.07  -0.594], Mask 1
+Type: O, Coords [ 1.188  1.883 -0.379], Mask 1
+Type: C, Coords [ 0.668 -0.178 -1.414], Mask 1
+Type: O, Coords [-0.242 -0.707 -2.125], Mask 1
+Type: O, Coords [ 1.836 -0.652 -1.344], Mask 1
+Type: C, Coords [-2.418  2.431  1.522], Mask 1
+Type: C, Coords [-3.346  3.408  1.895], Mask 1
+Type: O, Coords [-4.652  3.196  1.808], Mask 1
+Type: C, Coords [-2.876  4.609  2.547], Mask 1
+Type: C, Coords [-1.581  5.08   2.422], Mask 1
+Type: C, Coords [-1.175  6.176  3.115], Mask 1
+Type: C, Coords [-2.069  6.817  3.979], Mask 1
+Type: C, Coords [-3.336  6.34   4.098], Mask 1
+Type: C, Coords [-3.762  5.263  3.347], Mask 1
+Type: ZN, Coords [ 2.984  0.088 -0.309], Mask 1
+Designing protein from this path: /global/home/hpc4763/RFdiffusion2/RFdiffusion3/backbones/rfd3_cp_m0.pdb
+These residues will be redesigned:  ['A1', 'A2', 'A3', 'A4', 'A5', 'A6', 'A7', 'A8', 'A9', 'A10', 'A11', 'A13', 'A14', 'A15', 'A16', 'A17', 'A18', 'A19', 'A20', 'A21', 'A22', 'A23', 'A24', 'A25', 'A26', 'A27', 'A28', 'A29', 'A30', 'A31', 'A32', 'A33', 'A34', 'A35', 'A36', 'A37', 'A38', 'A39', 'A41', 'A42', 'A43', 'A44', 'A45', 'A46', 'A47', 'A48', 'A49', 'A50', 'A51', 'A53', 'A54', 'A55', 'A56', 'A57', 'A58', 'A59', 'A60', 'A61', 'A62', 'A63', 'A64', 'A65', 'A66', 'A67', 'A68', 'A69', 'A71', 'A72', 'A73', 'A74', 'A75', 'A76', 'A77', 'A78', 'A79', 'A80', 'A81', 'A82', 'A83', 'A85', 'A87', 'A88', 'A89', 'A90', 'A91', 'A92', 'A93', 'A94', 'A95', 'A96', 'A97', 'A98', 'A99', 'A100', 'A101', 'A102', 'A103', 'A104', 'A105', 'A106', 'A107', 'A108', 'A111', 'A112', 'A116', 'A117', 'A118', 'A119', 'A120', 'A121', 'A122', 'A123', 'A124', 'A125', 'A126', 'A127', 'A128', 'A129', 'A130', 'A131', 'A132', 'A133', 'A134', 'A135', 'A136', 'A137', 'A138', 'A139', 'A140', 'A141', 'A142', 'A143', 'A144', 'A145', 'A146', 'A147', 'A148', 'A149', 'A150', 'A151', 'A152', 'A153']
+These residues will be fixed:  ['A12', 'A40', 'A52', 'A70', 'A84', 'A86', 'A109', 'A110', 'A113', 'A114', 'A115']
+The number of ligand atoms parsed is equal to: 18
+Type: C, Coords [-0.045  3.57   0.423], Mask 1
+Type: C, Coords [-0.519  2.43   1.277], Mask 1
+Type: C, Coords [-0.404  1.164  0.559], Mask 1
+Type: C, Coords [0.977 0.938 0.051], Mask 1
+Type: O, Coords [1.867 1.742 0.266], Mask 1
+Type: C, Coords [ 1.344 -0.314 -0.77 ], Mask 1
+Type: O, Coords [ 0.434 -0.844 -1.484], Mask 1
+Type: O, Coords [ 2.516 -0.785 -0.699], Mask 1
+Type: C, Coords [-1.888  2.737  1.684], Mask 1
+Type: C, Coords [-2.628  1.613  2.06 ], Mask 1
+Type: O, Coords [-2.239  0.604  2.578], Mask 1
+Type: C, Coords [-4.006  1.665  1.756], Mask 1
+Type: C, Coords [-4.88   2.086  2.69 ], Mask 1
+Type: C, Coords [-6.241  2.029  2.413], Mask 1
+Type: C, Coords [-6.645  1.54   1.189], Mask 1
+Type: C, Coords [-5.749  1.152  0.254], Mask 1
+Type: C, Coords [-4.416  1.248  0.529], Mask 1
+Type: ZN, Coords [ 3.656 -0.048  0.338], Mask 1
+Designing protein from this path: /global/home/hpc4763/RFdiffusion2/RFdiffusion3/backbones/rfd3_cp_m1.pdb
+These residues will be redesigned:  ['A1', 'A2', 'A3', 'A4', 'A5', 'A6', 'A7', 'A8', 'A9', 'A10', 'A11', 'A12', 'A13', 'A14', 'A15', 'A16', 'A17', 'A18', 'A19', 'A21', 'A22', 'A23', 'A24', 'A25', 'A26', 'A27', 'A28', 'A29', 'A30', 'A31', 'A32', 'A33', 'A34', 'A35', 'A36', 'A37', 'A38', 'A39', 'A40', 'A41', 'A42', 'A43', 'A44', 'A45', 'A46', 'A47', 'A48', 'A49', 'A50', 'A51', 'A52', 'A53', 'A54', 'A55', 'A56', 'A57', 'A58', 'A60', 'A61', 'A62', 'A63', 'A64', 'A65', 'A66', 'A67', 'A68', 'A69', 'A70', 'A71', 'A72', 'A76', 'A77', 'A78', 'A79', 'A81', 'A82', 'A83', 'A84', 'A85', 'A86', 'A87', 'A88', 'A89', 'A90', 'A91', 'A92', 'A93', 'A94', 'A95', 'A96', 'A97', 'A98', 'A99', 'A101', 'A102', 'A103', 'A104', 'A105', 'A106', 'A107', 'A108', 'A109', 'A110', 'A111', 'A112', 'A113', 'A114', 'A115', 'A116', 'A117', 'A118', 'A120', 'A121', 'A122', 'A123', 'A124', 'A125', 'A126', 'A127', 'A128', 'A129', 'A130', 'A131', 'A132', 'A133', 'A134', 'A135', 'A136', 'A137', 'A138', 'A139', 'A140', 'A143', 'A144', 'A146', 'A147', 'A148', 'A149', 'A150', 'A151', 'A152', 'A153']
+These residues will be fixed:  ['A20', 'A59', 'A73', 'A74', 'A75', 'A80', 'A100', 'A119', 'A141', 'A142', 'A145']
+The number of ligand atoms parsed is equal to: 18
+Type: C, Coords [-2.762  1.371  0.813], Mask 1
+Type: C, Coords [-1.441  1.976  0.864], Mask 1
+Type: C, Coords [-0.404  1.164  0.559], Mask 1
+Type: C, Coords [0.977 0.938 0.051], Mask 1
+Type: O, Coords [1.867 1.742 0.266], Mask 1
+Type: C, Coords [ 1.344 -0.314 -0.77 ], Mask 1
+Type: O, Coords [ 0.434 -0.844 -1.484], Mask 1
+Type: O, Coords [ 2.516 -0.785 -0.699], Mask 1
+Type: C, Coords [-1.275  3.18   1.276], Mask 1
+Type: C, Coords [-2.191  4.059  1.769], Mask 1
+Type: O, Coords [-3.472  3.917  1.747], Mask 1
+Type: C, Coords [-1.586  5.281  2.248], Mask 1
+Type: C, Coords [-2.36   6.385  2.367], Mask 1
+Type: C, Coords [-1.691  7.58   2.66 ], Mask 1
+Type: C, Coords [-0.334  7.552  2.844], Mask 1
+Type: C, Coords [0.377 6.403 2.774], Mask 1
+Type: C, Coords [-0.26   5.279  2.504], Mask 1
+Type: ZN, Coords [ 3.656 -0.048  0.338], Mask 1
+Job finished: Tue Jul 28 01:49:17 AM EDT 2026

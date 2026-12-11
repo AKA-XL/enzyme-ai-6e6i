@@ -1,0 +1,16 @@
+Job started: Mon Jul  6 03:38:09 AM EDT 2026
+Node: frnt191.frontenac.local
+Mon Jul  6 03:38:09 2026       
++-----------------------------------------------------------------------------------------+
+| NVIDIA-SMI 580.167.08             Driver Version: 580.167.08     CUDA Version: 13.0     |
++-----------------------------------------+------------------------+----------------------+
+| GPU  Name                 Persistence-M | Bus-Id          Disp.A | Volatile Uncorr. ECC |
+| Fan  Temp   Perf          Pwr:Usage/Cap |           Memory-Usage | GPU-Util  Compute M. |
+|                                         |                        |               MIG M. |
+|=========================================+========================+======================|
+|   0  NVIDIA A100-SXM4-40GB          On  |   00000000:07:00.0 Off |                    0 |
+| N/A   34C    P0             55W /  400W |       0MiB /  40960MiB |      0%      Default |
+Python: /cvmfs/soft.computecanada.ca/easybuild/software/2023/x86-64-v3/Compiler/gcccore/python/3.10.13/bin/python3
+torch 2.3.1 | CUDA: True
+--- Running Chai-1 for LigY WT + S222A + H223Q + R234K ---
+Job finished: Mon Jul  6 03:38:27 AM EDT 2026

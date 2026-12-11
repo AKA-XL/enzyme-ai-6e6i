@@ -1,0 +1,63 @@
+Job started: Fri Sep 18 12:38:51 AM EDT 2026
+Node: frnt117.frontenac.local
+============================================================
+GAFF2 TSA-MD Trajectory Clustering (Cα)
+============================================================
+
+Reference frame : rep1 frame 50 (first kept after 10% discard)
+Cα atoms        : 242
+Coordinate dims : 726 per frame
+
+Collecting aligned Cα coordinates...
+  rep1: 500 frames total, discarding 50, keeping 450
+  rep2: 500 frames total, discarding 50, keeping 450
+  rep3: 500 frames total, discarding 50, keeping 450
+
+Total frames collected : 1350
+Coordinate matrix      : (1350, 726)
+
+Scanning k=2–15 (k-means, n_init=10)...
+  k= 2  inertia=1.7844e+06  silhouette=0.4441
+  k= 3  inertia=8.4090e+05  silhouette=0.5533
+  k= 4  inertia=7.2033e+05  silhouette=0.5056
+  k= 5  inertia=6.1540e+05  silhouette=0.4408
+  k= 6  inertia=5.6519e+05  silhouette=0.3214
+  k= 7  inertia=5.1844e+05  silhouette=0.2965
+  k= 8  inertia=4.7715e+05  silhouette=0.2853
+  k= 9  inertia=4.4510e+05  silhouette=0.2858
+  k=10  inertia=4.1702e+05  silhouette=0.2929
+  k=11  inertia=3.9484e+05  silhouette=0.2768
+  k=12  inertia=3.8130e+05  silhouette=0.2664
+  k=13  inertia=3.6983e+05  silhouette=0.2639
+  k=14  inertia=3.5675e+05  silhouette=0.2655
+  k=15  inertia=3.4612e+05  silhouette=0.2527
+
+Selection plot → /global/home/hpc4763/RFdiffusion2/TSA_GAFF2_MD/systems/T100_d0_s3/analysis/clustering/clustering_selection.png
+Optimal k (highest silhouette): 3
+
+Final k-means with k=3 (n_init=10)...
+
+Cluster composition:
+  Cluster     Total   rep1   rep2   rep3
+  0             450      0    450      0
+  1             450      0      0    450
+  2             450    450      0      0
+
+Extracting medoid frames (frame nearest to cluster centroid)...
+  Cluster 0: global frame 756  → rep2, traj-frame 356, 35.7 ns  (dist=13.838)
+  Cluster 1: global frame 1013  → rep3, traj-frame 163, 16.4 ns  (dist=16.256)
+  Cluster 2: global frame 217  → rep1, traj-frame 267, 26.8 ns  (dist=15.996)
+
+Writing aligned medoid PDB files...
+  → /global/home/hpc4763/RFdiffusion2/TSA_GAFF2_MD/systems/T100_d0_s3/analysis/clustering/cluster_00_medoid.pdb  (rep2, 35.7 ns)
+  → /global/home/hpc4763/RFdiffusion2/TSA_GAFF2_MD/systems/T100_d0_s3/analysis/clustering/cluster_01_medoid.pdb  (rep3, 16.4 ns)
+  → /global/home/hpc4763/RFdiffusion2/TSA_GAFF2_MD/systems/T100_d0_s3/analysis/clustering/cluster_02_medoid.pdb  (rep1, 26.8 ns)
+
+Assignments CSV → /global/home/hpc4763/RFdiffusion2/TSA_GAFF2_MD/systems/T100_d0_s3/analysis/clustering/cluster_assignments.csv
+Assignment plot  → /global/home/hpc4763/RFdiffusion2/TSA_GAFF2_MD/systems/T100_d0_s3/analysis/clustering/cluster_assignments.png
+
+============================================================
+Clustering complete.  Optimal k = 3
+Output directory: /global/home/hpc4763/RFdiffusion2/TSA_GAFF2_MD/systems/T100_d0_s3/analysis/clustering
+============================================================
+Job finished: Fri Sep 18 12:39:23 AM EDT 2026

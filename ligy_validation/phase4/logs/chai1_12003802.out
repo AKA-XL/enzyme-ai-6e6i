@@ -1,0 +1,52 @@
+Job started: Mon Jul  6 06:03:42 PM EDT 2026
+Node: frnt191.frontenac.local
+Mon Jul  6 18:03:42 2026       
++-----------------------------------------------------------------------------------------+
+| NVIDIA-SMI 580.167.08             Driver Version: 580.167.08     CUDA Version: 13.0     |
++-----------------------------------------+------------------------+----------------------+
+| GPU  Name                 Persistence-M | Bus-Id          Disp.A | Volatile Uncorr. ECC |
+| Fan  Temp   Perf          Pwr:Usage/Cap |           Memory-Usage | GPU-Util  Compute M. |
+|                                         |                        |               MIG M. |
+|=========================================+========================+======================|
+|   0  NVIDIA A100-SXM4-40GB          On  |   00000000:07:00.0 Off |                    0 |
+| N/A   29C    P0             53W /  400W |       0MiB /  40960MiB |      0%      Default |
+Python: /cvmfs/soft.computecanada.ca/easybuild/software/2023/x86-64-v3/Compiler/gcccore/python/3.10.13/bin/python3
+torch 2.3.1 | CUDA: True
+Installing numpy 1.26.4 override to /tmp/numpy_fix_12003802 ...
+numpy override active: 1.26.4 /tmp/numpy_fix_12003802/numpy/__init__.py
+--- Running Chai-1 for LigY WT + S222A + H223Q + R234K ---
+Loaded 4 variants: ['LigY_WT', 'LigY_S222A', 'LigY_H223Q', 'LigY_R234K']
+Ligand SMILES: OC(=O)/C(O)=C/C(C(=O)O)=C/C(=O)c1c(O)c(OC)cc(C(=O)O)c1
+
+[1/4] LigY_WT (334 aa) — predicting holo...
+Score=0.4679, writing output to /tmp/tmpsqa4g7gg/chai_out/pred.model_idx_0.cif
+Score=0.4577, writing output to /tmp/tmpsqa4g7gg/chai_out/pred.model_idx_1.cif
+Score=0.4672, writing output to /tmp/tmpsqa4g7gg/chai_out/pred.model_idx_2.cif
+Score=0.4692, writing output to /tmp/tmpsqa4g7gg/chai_out/pred.model_idx_3.cif
+Score=0.4641, writing output to /tmp/tmpsqa4g7gg/chai_out/pred.model_idx_4.cif
+  done — pLDDT_all=85.8, pLDDT_cat=89.3
+[2/4] LigY_S222A (334 aa) — predicting holo...
+Score=0.4767, writing output to /tmp/tmp2g7xnjyr/chai_out/pred.model_idx_0.cif
+Score=0.4737, writing output to /tmp/tmp2g7xnjyr/chai_out/pred.model_idx_1.cif
+Score=0.4724, writing output to /tmp/tmp2g7xnjyr/chai_out/pred.model_idx_2.cif
+Score=0.4745, writing output to /tmp/tmp2g7xnjyr/chai_out/pred.model_idx_3.cif
+Score=0.4743, writing output to /tmp/tmp2g7xnjyr/chai_out/pred.model_idx_4.cif
+  done — pLDDT_all=85.6, pLDDT_cat=89.4
+[3/4] LigY_H223Q (334 aa) — predicting holo...
+Score=0.4125, writing output to /tmp/tmps3ba0vo5/chai_out/pred.model_idx_0.cif
+Score=0.4819, writing output to /tmp/tmps3ba0vo5/chai_out/pred.model_idx_1.cif
+Score=0.4619, writing output to /tmp/tmps3ba0vo5/chai_out/pred.model_idx_2.cif
+Score=0.4790, writing output to /tmp/tmps3ba0vo5/chai_out/pred.model_idx_3.cif
+Score=0.4745, writing output to /tmp/tmps3ba0vo5/chai_out/pred.model_idx_4.cif
+  done — pLDDT_all=85.3, pLDDT_cat=88.4
+[4/4] LigY_R234K (334 aa) — predicting holo...
+Score=0.4171, writing output to /tmp/tmpp0wjap7i/chai_out/pred.model_idx_0.cif
+Score=0.4976, writing output to /tmp/tmpp0wjap7i/chai_out/pred.model_idx_1.cif
+Score=0.4228, writing output to /tmp/tmpp0wjap7i/chai_out/pred.model_idx_2.cif
+Score=0.4182, writing output to /tmp/tmpp0wjap7i/chai_out/pred.model_idx_3.cif
+Score=0.4186, writing output to /tmp/tmpp0wjap7i/chai_out/pred.model_idx_4.cif
+  done — pLDDT_all=85.4, pLDDT_cat=88.3
+
+PDB files : /global/home/hpc4763/RFdiffusion2/ligy_validation/phase4/chai1_predictions/
+Log       : /global/home/hpc4763/RFdiffusion2/ligy_validation/phase4/chai1_ligy_log.json
+Job finished: Mon Jul  6 06:09:15 PM EDT 2026

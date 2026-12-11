@@ -1,0 +1,517 @@
+Job started: $(date)
+Node: $(hostname)
+NVIDIA A100-SXM4-40GB, 40960 MiB
+NVIDIA A100-SXM4-40GB, 40960 MiB
+NVIDIA A100-SXM4-40GB, 40960 MiB
+NVIDIA A100-SXM4-40GB, 40960 MiB
+NVIDIA A100-SXM4-40GB, 40960 MiB
+NVIDIA A100-SXM4-40GB, 40960 MiB
+NVIDIA A100-SXM4-40GB, 40960 MiB
+NVIDIA A100-SXM4-40GB, 40960 MiB
+Design: 6E6I_cp_d1_s6  restart_step=12600000  remaining=12400000
+
+Charm++: standalone mode (not using charmrun)
+Charm++> Running in Multicore mode: 8 threads (PEs)
+Charm++> Using recursive bisection (scheme 3) for topology aware partitions
+Converse/Charm++ Commit ID: 
+CharmLB> Load balancer assumes all CPUs are same.
+Charm++> cpu affinity enabled. 
+Charm++> Running on 1 hosts (2 sockets x 4 cores x 1 PUs = 8-way SMP)
+Charm++> cpu topology info is gathered in 0.002 seconds.
+Info: Built with CUDA version 11080
+Pe 7 physical rank 7 will use CUDA device of pe 4
+Pe 0 physical rank 0 will use CUDA device of pe 4
+Pe 3 physical rank 3 will use CUDA device of pe 4
+Pe 5 physical rank 5 will use CUDA device of pe 4
+Pe 6 physical rank 6 will use CUDA device of pe 4
+Pe 2 physical rank 2 will use CUDA device of pe 4
+Pe 1 physical rank 1 will use CUDA device of pe 4
+Pe 4 physical rank 4 binding to CUDA device 0 on frnt191.frontenac.local: 'NVIDIA A100-SXM4-40GB'  Mem: 40440MB  Rev: 8.0  PCI: 0:90:0
+CharmLB> Load balancing instrumentation for communication is off.
+Info: NAMD 3.0.2 for Linux-x86_64-multicore-CUDA
+Info: 
+Info: Please visit http://www.ks.uiuc.edu/Research/namd/
+Info: for updates, documentation, and support information.
+Info: 
+Info: Please cite Phillips et al., J. Chem. Phys. 153:044130 (2020) doi:10.1063/5.0014475
+Info: in all publications reporting results obtained with NAMD.
+Info: 
+Info: Based on Charm++/Converse 80000 for multicore-linux-x86_64-gcc
+Info: Built Wed Aug 27 15:48:11 CDT 2025 by dhardy on athine.ks.uiuc.edu
+Info: 1 NAMD  3.0.2  Linux-x86_64-multicore-CUDA  8    frnt191.frontenac.local  hpc4763
+Info: Running on 8 processors, 1 nodes, 1 physical nodes.
+Info: CPU topology information available.
+Info: Charm++/Converse parallel runtime startup completed at 3.02667 s
+CkLoopLib is used in SMP with simple dynamic scheduling (converse-level notification)
+Info: 0 MB of memory in use based on /proc/self/stat
+Info: Configuration file is /global/home/hpc4763/RFdiffusion2/namd_md/systems/6E6I_cp_d1_s6/prod_gpu.conf
+Info: Changed directory to /global/home/hpc4763/RFdiffusion2/namd_md/systems/6E6I_cp_d1_s6
+TCL: Suspending until startup complete.
+Info: EXTENDED SYSTEM FILE   /global/home/hpc4763/RFdiffusion2/namd_md/systems/6E6I_cp_d1_s6/prod.restart.xsc
+Info: Tuning parameters to improve GPU-resident performance
+Warning: Keeping margin at user-specified value 2
+Warning: Performance might be improved by increasing margin size to >= 4
+Warning: The Langevin gamma parameters differ over the particles,
+Warning: requiring extra work per step to constrain rigid bonds.
+Warning: The parameter fullElectFrequency now defaults to nonbondedFreq (1) rather than stepsPerCycle.
+Warning: Disabling lonepair support due to incompatability with GPU-resident.
+Info: Running with GPU-resident mode
+Info: SIMULATION PARAMETERS:
+Info: TIMESTEP               1
+Info: NUMBER OF STEPS        12600000
+Info: STEPS PER CYCLE        20
+Info: PERIODIC CELL BASIS 1  78.6892 0 0
+Info: PERIODIC CELL BASIS 2  0 73.1328 0
+Info: PERIODIC CELL BASIS 3  0 0 66.0122
+Info: PERIODIC CELL CENTER   -0.729 0.257 -1.079
+Info: WRAPPING WATERS AROUND PERIODIC BOUNDARIES ON OUTPUT.
+Info: WRAPPING TO IMAGE NEAREST TO PERIODIC CELL CENTER.
+Info: LOAD BALANCER  Centralized
+Info: LOAD BALANCING STRATEGY  New Load Balancers -- DEFAULT
+Info: LDB PERIOD             4000 steps
+Info: FIRST LDB TIMESTEP     100
+Info: LAST LDB TIMESTEP     -1
+Info: LDB BACKGROUND SCALING 1
+Info: HOM BACKGROUND SCALING 1
+Info: PME BACKGROUND SCALING 1
+Info: MIN ATOMS PER PATCH    40
+Info: EMPTY PATCH LOAD       40 ATOMS
+Info: VELOCITY FILE          /global/home/hpc4763/RFdiffusion2/namd_md/systems/6E6I_cp_d1_s6/prod.restart.vel
+Info: CENTER OF MASS MOVING INITIALLY? NO
+Info: DIELECTRIC             1
+Info: EXCLUDE                SCALED ONE-FOUR
+Info: 1-4 ELECTROSTATICS SCALED BY 1
+Info: MODIFIED 1-4 VDW PARAMETERS WILL BE USED
+Info: DCD FILENAME           /global/home/hpc4763/RFdiffusion2/namd_md/systems/6E6I_cp_d1_s6/prod_gpu.dcd
+Info: DCD FREQUENCY          25000
+Info: DCD FIRST STEP         12625000
+Info: DCD FILE WILL CONTAIN UNIT CELL DATA
+Info: XST FILENAME           /global/home/hpc4763/RFdiffusion2/namd_md/systems/6E6I_cp_d1_s6/prod_gpu.xst
+Info: XST FREQUENCY          50000
+Info: NO VELOCITY DCD OUTPUT
+Info: NO FORCE DCD OUTPUT
+Info: OUTPUT FILENAME        /global/home/hpc4763/RFdiffusion2/namd_md/systems/6E6I_cp_d1_s6/prod_gpu
+Info: BINARY OUTPUT FILES WILL BE USED
+Info: RESTART FILENAME       /global/home/hpc4763/RFdiffusion2/namd_md/systems/6E6I_cp_d1_s6/prod_gpu.restart
+Info: RESTART FREQUENCY      50000
+Info: BINARY RESTART FILES WILL BE USED
+Info: SWITCHING ACTIVE
+Info: SWITCHING ON           10
+Info: SWITCHING OFF          12
+Info: PAIRLIST DISTANCE      14
+Info: PAIRLIST SHRINK RATE   0.01
+Info: PAIRLIST GROW RATE     0.01
+Info: PAIRLIST TRIGGER       0.3
+Info: PAIRLISTS PER CYCLE    2
+Info: PAIRLISTS ENABLED
+Info: MARGIN                 2
+Info: HYDROGEN GROUP CUTOFF  2.5
+Info: PATCH DIMENSION        18.5
+Info: ENERGY OUTPUT STEPS    5000
+Info: ENERGY EVALUATION STEPS    5000
+Info: OUTPUT ENERGY PRECISION 4
+Info: CROSSTERM ENERGY INCLUDED IN DIHEDRAL
+Info: TIMING OUTPUT STEPS    50000
+Info: COLLECTIVE VARIABLES CALCULATION REQUESTED
+Info: COLLECTIVE VARIABLES CONFIGURATION   /global/home/hpc4763/RFdiffusion2/namd_md/systems/6E6I_cp_d1_s6/zn_colvars.conf
+Info: LANGEVIN DYNAMICS ACTIVE
+Info: LANGEVIN TEMPERATURE   298
+Info: LANGEVIN USING BBK INTEGRATOR
+Info: LANGEVIN DAMPING COEFFICIENT IS 1 INVERSE PS
+Info: LANGEVIN DYNAMICS NOT APPLIED TO HYDROGENS
+Warning: Option useGroupPressure is being enabled due to pressure control with rigidBonds.
+Info: LANGEVIN PISTON PRESSURE CONTROL ACTIVE
+Info:        TARGET PRESSURE IS 1.01325 BAR
+Info:     OSCILLATION PERIOD IS 200 FS
+Info:             DECAY TIME IS 100 FS
+Info:     PISTON TEMPERATURE IS 298 K
+Info:       PRESSURE CONTROL IS GROUP-BASED
+Info:    INITIAL STRAIN RATE IS -9.41121e-06 -9.41121e-06 -9.41121e-06
+Info:       CELL FLUCTUATION IS ISOTROPIC
+Info: PARTICLE MESH EWALD (PME) ACTIVE
+Info: PME TOLERANCE               1e-06
+Info: PME EWALD COEFFICIENT       0.257952
+Info: PME INTERPOLATION ORDER     4
+Info: PME GRID DIMENSIONS         80 80 72
+Info: PME MAXIMUM GRID SPACING    1
+Info: PME CALCULATION WILL BE PERFORMED ON GPU
+Info: FULL ELECTROSTATIC EVALUATION FREQUENCY      1
+Info: USING VERLET I (r-RESPA) MTS SCHEME.
+Info: C1 SPLITTING OF LONG RANGE ELECTROSTATICS
+Info: PLACING ATOMS IN PATCHES BY HYDROGEN GROUPS
+Info: RIGID BONDS TO HYDROGEN : ALL
+Info:         ERROR TOLERANCE : 1e-05
+Info:          MAX ITERATIONS : 100
+Info: RIGID WATER USING SETTLE ALGORITHM
+Info: RANDOM NUMBER SEED     1786936599
+Info: USE HYDROGEN BONDS?    NO
+Info: COORDINATE PDB         /global/home/hpc4763/RFdiffusion2/namd_md/systems/6E6I_cp_d1_s6/ionized.pdb
+Info: STRUCTURE FILE         /global/home/hpc4763/RFdiffusion2/namd_md/systems/6E6I_cp_d1_s6/ionized.psf
+Info: PARAMETER file: CHARMM format! 
+Info: PARAMETERS             /global/home/hpc4763/RFdiffusion2/namd_md/toppar/par_all36_prot.prm
+Info: PARAMETERS             /global/home/hpc4763/RFdiffusion2/namd_md/toppar/par_water_ions.prm
+Info: PARAMETERS             /global/home/hpc4763/RFdiffusion2/namd_md/toppar/par_hvs.prm
+Info: USING ARITHMETIC MEAN TO COMBINE L-J SIGMA PARAMETERS
+Info: BINARY COORDINATES     /global/home/hpc4763/RFdiffusion2/namd_md/systems/6E6I_cp_d1_s6/prod.restart.coor
+Info: FIRST TIMESTEP         12600000
+Info: SUMMARY OF PARAMETERS:
+Info: 145 BONDS
+Info: 371 ANGLES
+Info: 702 DIHEDRAL
+Info: 46 IMPROPER
+Info: 6 CROSSTERM
+Info: 76 VDW
+Info: 3 VDW_PAIRS
+Info: 0 NBTHOLE_PAIRS
+Info: TIME FOR READING PSF FILE: 0.198405
+Info: Reading pdb file /global/home/hpc4763/RFdiffusion2/namd_md/systems/6E6I_cp_d1_s6/ionized.pdb
+Info: TIME FOR READING PDB FILE: 0.0767491
+Info: 
+Info: ****************************
+Info: STRUCTURE SUMMARY:
+Info: 38888 ATOMS
+Info: 27166 BONDS
+Info: 18588 ANGLES
+Info: 10008 DIHEDRALS
+Info: 649 IMPROPERS
+Info: 250 CROSSTERMS
+Info: 0 EXCLUSIONS
+Info: 36955 RIGID BONDS
+Info: 79709 DEGREES OF FREEDOM
+Info: 13615 HYDROGEN GROUPS
+Info: 4 ATOMS IN LARGEST HYDROGEN GROUP
+Info: 13615 MIGRATION GROUPS
+Info: 4 ATOMS IN LARGEST MIGRATION GROUP
+Info: TOTAL MASS = 238981 amu
+Info: TOTAL CHARGE = -0.00209687 e
+Info: MASS DENSITY = 1.04465 g/cm^3
+Info: ATOM DENSITY = 0.102368 atoms/A^3
+Info: *****************************
+Info: Reading from binary file /global/home/hpc4763/RFdiffusion2/namd_md/systems/6E6I_cp_d1_s6/prod.restart.coor
+Info: 
+Info: Entering startup at 3.32971 s, 0 MB of memory in use
+Info: Startup phase 0 took 0.000178869 s, 0 MB of memory in use
+Info: ADDED 55635 IMPLICIT EXCLUSIONS
+Info: Startup phase 1 took 0.0140707 s, 0 MB of memory in use
+Info: NONBONDED TABLE R-SQUARED SPACING: 0.0625
+Info: NONBONDED TABLE SIZE: 769 POINTS
+Info: INCONSISTENCY IN FAST TABLE ENERGY VS FORCE: 0.000325096 AT 11.9556
+Info: INCONSISTENCY IN SCOR TABLE ENERGY VS FORCE: 0.000324844 AT 11.9556
+Info: INCONSISTENCY IN VDWA TABLE ENERGY VS FORCE: 0.0040507 AT 0.251946
+Info: INCONSISTENCY IN VDWB TABLE ENERGY VS FORCE: 0.00150189 AT 0.251946
+Info: Startup phase 2 took 0.000429374 s, 0 MB of memory in use
+Info: Startup phase 3 took 0.000135206 s, 0 MB of memory in use
+Info: Startup phase 4 took 0.00022187 s, 0 MB of memory in use
+Info: Startup phase 5 took 0.000124436 s, 0 MB of memory in use
+Info: PATCH GRID IS 4 (PERIODIC) BY 3 (PERIODIC) BY 3 (PERIODIC)
+Info: PATCH GRID IS 1-AWAY BY 1-AWAY BY 1-AWAY
+Info: Reading from binary file /global/home/hpc4763/RFdiffusion2/namd_md/systems/6E6I_cp_d1_s6/prod.restart.vel
+Info: REMOVING COM VELOCITY -0.0160082 0.0431951 0.0185357
+Info: LARGEST PATCH (5) HAS 1146 ATOMS
+Info: TORUS A SIZE 1 USING 0
+Info: TORUS B SIZE 1 USING 0
+Info: TORUS C SIZE 1 USING 0
+Info: TORUS MINIMAL MESH SIZE IS 1 BY 1 BY 1
+Info: Placed 100% of base nodes on same physical node as patch
+Info: Startup phase 6 took 0.0173718 s, 0 MB of memory in use
+Info: Use 3D box decompostion in PME FFT.
+Info: PME using 1 x 1 x 1 pencil grid for FFT and reciprocal sum.
+Info: Startup phase 7 took 0.000799756 s, 0 MB of memory in use
+Info: Updated CUDA force table with 4096 elements.
+Info: Updated CUDA LJ table with 76 x 76 elements.
+Info: Startup phase 8 took 0.00117593 s, 0 MB of memory in use
+Info: Startup phase 9 took 0.000137 s, 0 MB of memory in use
+Info: Startup phase 10 took 0.00012703 s, 0 MB of memory in use
+Info: Startup phase 11 took 0.006424 s, 0 MB of memory in use
+LDB: Central LB being created...
+Info: Startup phase 12 took 0.11963 s, 0 MB of memory in use
+Info: CREATING 828 COMPUTE OBJECTS
+colvars: ----------------------------------------------------------------------
+colvars: Initializing the collective variables module, version 2024-06-04 (patch 1).
+colvars: Please cite Fiorin et al, Mol Phys 2013:
+colvars:   https://doi.org/10.1080/00268976.2013.813594
+colvars: as well as all other papers listed below for individual features used.
+colvars: This version was built with the C++11 standard or higher.
+colvars: Summary of compile-time features available in this build:
+colvars:   - SMP parallelism: enabled (num. threads = 8)
+colvars:   - Lepton custom functions: available
+colvars:   - Tcl interpreter: available
+colvars: Redefining the Tcl "cv" command to the new script interface.
+colvars: Using NAMD interface, version "2023-12-05".
+colvars: ----------------------------------------------------------------------
+colvars: Reading new configuration from file "/global/home/hpc4763/RFdiffusion2/namd_md/systems/6E6I_cp_d1_s6/zn_colvars.conf":
+colvars: # units = "" [default]
+colvars: # smp = on [default]
+colvars: # colvarsTrajFrequency = 100 [default]
+colvars: # colvarsRestartFrequency = 50000 [default]
+colvars: # scriptedColvarForces = off [default]
+colvars: # scriptingAfterBiases = off [default]
+colvars: # sourceTclFile = "" [default]
+colvars: ----------------------------------------------------------------------
+colvars:   Initializing a new collective variable.
+colvars:   # name = "Zn_HSD11_NE2"
+colvars:   Initializing a new "distance" component.
+colvars:     # name = "" [default]
+colvars:     # componentCoeff = 1 [default]
+colvars:     # componentExp = 1 [default]
+colvars:     # period = 0 [default]
+colvars:     # wrapAround = 0 [default]
+colvars:     # forceNoPBC = off [default]
+colvars:     # scalable = on [default]
+colvars:       Initializing atom group "group1".
+colvars:       # name = "" [default]
+colvars:       # centerToOrigin = off [default]
+colvars:       # centerToReference = off [default]
+colvars:       # rotateToReference = off [default]
+colvars:       # atomsOfGroup = "" [default]
+colvars:       # indexGroup = "" [default]
+colvars:       # psfSegID =  [default]
+colvars:       # atomsFile = "" [default]
+colvars:       # dummyAtom = ( 0 , 0 , 0 ) [default]
+colvars:       # enableFitGradients = on [default]
+colvars:       Enabling scalable calculation for group "group1".
+colvars:       # printAtomIDs = off [default]
+colvars:       Atom group "group1" defined with 1 atoms requested: total mass = 65.37, total charge = 2.
+colvars:       Initializing atom group "group2".
+colvars:       # name = "" [default]
+colvars:       # centerToOrigin = off [default]
+colvars:       # centerToReference = off [default]
+colvars:       # rotateToReference = off [default]
+colvars:       # atomsOfGroup = "" [default]
+colvars:       # indexGroup = "" [default]
+colvars:       # psfSegID =  [default]
+colvars:       # atomsFile = "" [default]
+colvars:       # dummyAtom = ( 0 , 0 , 0 ) [default]
+colvars:       # enableFitGradients = on [default]
+colvars:       Enabling scalable calculation for group "group2".
+colvars:       # printAtomIDs = off [default]
+colvars:       Atom group "group2" defined with 1 atoms requested: total mass = 14.007, total charge = -0.7.
+colvars:     # oneSiteSystemForce = off [default]
+colvars:     # oneSiteTotalForce = off [default]
+colvars:   All components initialized.
+colvars:   # timeStepFactor = 1 [default]
+colvars:   # width = 1 [default]
+colvars:   # lowerBoundary = 0 [default]
+colvars:   # upperBoundary = 1 [default]
+colvars:   # hardLowerBoundary = on [default]
+colvars:   # hardUpperBoundary = off [default]
+colvars:   # expandBoundaries = off [default]
+colvars:   # extendedLagrangian = off [default]
+colvars:   # outputValue = on [default]
+colvars:   # outputVelocity = off [default]
+colvars:   # outputTotalForce = off [default]
+colvars:   # outputAppliedForce = off [default]
+colvars:   # subtractAppliedForce = off [default]
+colvars:   # runAve = off [default]
+colvars:   # corrFunc = off [default]
+colvars: ----------------------------------------------------------------------
+colvars:   Initializing a new collective variable.
+colvars:   # name = "Zn_HSD36_NE2"
+colvars:   Initializing a new "distance" component.
+colvars:     # name = "" [default]
+colvars:     # componentCoeff = 1 [default]
+colvars:     # componentExp = 1 [default]
+colvars:     # period = 0 [default]
+colvars:     # wrapAround = 0 [default]
+colvars:     # forceNoPBC = off [default]
+colvars:     # scalable = on [default]
+colvars:       Initializing atom group "group1".
+colvars:       # name = "" [default]
+colvars:       # centerToOrigin = off [default]
+colvars:       # centerToReference = off [default]
+colvars:       # rotateToReference = off [default]
+colvars:       # atomsOfGroup = "" [default]
+colvars:       # indexGroup = "" [default]
+colvars:       # psfSegID =  [default]
+colvars:       # atomsFile = "" [default]
+colvars:       # dummyAtom = ( 0 , 0 , 0 ) [default]
+colvars:       # enableFitGradients = on [default]
+colvars:       Enabling scalable calculation for group "group1".
+colvars:       # printAtomIDs = off [default]
+colvars:       Atom group "group1" defined with 1 atoms requested: total mass = 65.37, total charge = 2.
+colvars:       Initializing atom group "group2".
+colvars:       # name = "" [default]
+colvars:       # centerToOrigin = off [default]
+colvars:       # centerToReference = off [default]
+colvars:       # rotateToReference = off [default]
+colvars:       # atomsOfGroup = "" [default]
+colvars:       # indexGroup = "" [default]
+colvars:       # psfSegID =  [default]
+colvars:       # atomsFile = "" [default]
+colvars:       # dummyAtom = ( 0 , 0 , 0 ) [default]
+colvars:       # enableFitGradients = on [default]
+colvars:       Enabling scalable calculation for group "group2".
+colvars:       # printAtomIDs = off [default]
+colvars:       Atom group "group2" defined with 1 atoms requested: total mass = 14.007, total charge = -0.7.
+colvars:     # oneSiteSystemForce = off [default]
+colvars:     # oneSiteTotalForce = off [default]
+colvars:   All components initialized.
+colvars:   # timeStepFactor = 1 [default]
+colvars:   # width = 1 [default]
+colvars:   # lowerBoundary = 0 [default]
+colvars:   # upperBoundary = 1 [default]
+colvars:   # hardLowerBoundary = on [default]
+colvars:   # hardUpperBoundary = off [default]
+colvars:   # expandBoundaries = off [default]
+colvars:   # extendedLagrangian = off [default]
+colvars:   # outputValue = on [default]
+colvars:   # outputVelocity = off [default]
+colvars:   # outputTotalForce = off [default]
+colvars:   # outputAppliedForce = off [default]
+colvars:   # subtractAppliedForce = off [default]
+colvars:   # runAve = off [default]
+colvars:   # corrFunc = off [default]
+colvars: ----------------------------------------------------------------------
+colvars:   Initializing a new collective variable.
+colvars:   # name = "Zn_HSD164_NE2"
+colvars:   Initializing a new "distance" component.
+colvars:     # name = "" [default]
+colvars:     # componentCoeff = 1 [default]
+colvars:     # componentExp = 1 [default]
+colvars:     # period = 0 [default]
+colvars:     # wrapAround = 0 [default]
+colvars:     # forceNoPBC = off [default]
+colvars:     # scalable = on [default]
+colvars:       Initializing atom group "group1".
+colvars:       # name = "" [default]
+colvars:       # centerToOrigin = off [default]
+colvars:       # centerToReference = off [default]
+colvars:       # rotateToReference = off [default]
+colvars:       # atomsOfGroup = "" [default]
+colvars:       # indexGroup = "" [default]
+colvars:       # psfSegID =  [default]
+colvars:       # atomsFile = "" [default]
+colvars:       # dummyAtom = ( 0 , 0 , 0 ) [default]
+colvars:       # enableFitGradients = on [default]
+colvars:       Enabling scalable calculation for group "group1".
+colvars:       # printAtomIDs = off [default]
+colvars:       Atom group "group1" defined with 1 atoms requested: total mass = 65.37, total charge = 2.
+colvars:       Initializing atom group "group2".
+colvars:       # name = "" [default]
+colvars:       # centerToOrigin = off [default]
+colvars:       # centerToReference = off [default]
+colvars:       # rotateToReference = off [default]
+colvars:       # atomsOfGroup = "" [default]
+colvars:       # indexGroup = "" [default]
+colvars:       # psfSegID =  [default]
+colvars:       # atomsFile = "" [default]
+colvars:       # dummyAtom = ( 0 , 0 , 0 ) [default]
+colvars:       # enableFitGradients = on [default]
+colvars:       Enabling scalable calculation for group "group2".
+colvars:       # printAtomIDs = off [default]
+colvars:       Atom group "group2" defined with 1 atoms requested: total mass = 14.007, total charge = -0.7.
+colvars:     # oneSiteSystemForce = off [default]
+colvars:     # oneSiteTotalForce = off [default]
+colvars:   All components initialized.
+colvars:   # timeStepFactor = 1 [default]
+colvars:   # width = 1 [default]
+colvars:   # lowerBoundary = 0 [default]
+colvars:   # upperBoundary = 1 [default]
+colvars:   # hardLowerBoundary = on [default]
+colvars:   # hardUpperBoundary = off [default]
+colvars:   # expandBoundaries = off [default]
+colvars:   # extendedLagrangian = off [default]
+colvars:   # outputValue = on [default]
+colvars:   # outputVelocity = off [default]
+colvars:   # outputTotalForce = off [default]
+colvars:   # outputAppliedForce = off [default]
+colvars:   # subtractAppliedForce = off [default]
+colvars:   # runAve = off [default]
+colvars:   # corrFunc = off [default]
+colvars: ----------------------------------------------------------------------
+colvars: Collective variables initialized, 3 in total.
+colvars: ----------------------------------------------------------------------
+colvars:   Initializing a new "harmonic" instance.
+colvars:   # name = "harmonic1" [default]
+colvars:   # colvars = { Zn_HSD11_NE2, Zn_HSD36_NE2, Zn_HSD164_NE2 }
+colvars:   # stepZeroData = off [default]
+colvars:   # outputEnergy = off [default]
+colvars:   # outputFreq = 50000 [default]
+colvars:   # timeStepFactor = 1 [default]
+colvars:   # writeTISamples = off [default]
+colvars:   # writeTIPMF = off [default]
+colvars:   # centers = { 2.1, 2.1, 2.1 }
+colvars:   # targetCenters = { 2.1, 2.1, 2.1 } [default]
+colvars:   # outputCenters = off [default]
+colvars:   # forceConstant = 20
+colvars:   # decoupling = off [default]
+colvars:   # targetForceConstant = -1 [default]
+colvars:   The force constant for colvar "Zn_HSD11_NE2" will be rescaled to 20 according to the specified width (1).
+colvars:   The force constant for colvar "Zn_HSD36_NE2" will be rescaled to 20 according to the specified width (1).
+colvars:   The force constant for colvar "Zn_HSD164_NE2" will be rescaled to 20 according to the specified width (1).
+colvars: ----------------------------------------------------------------------
+colvars: Collective variables biases initialized, 1 in total.
+colvars: ----------------------------------------------------------------------
+colvars: Collective variables module (re)initialized.
+colvars: ----------------------------------------------------------------------
+colvars: Updating NAMD interface:
+colvars: updating atomic data (0 atoms).
+colvars: updating group data (4 scalable groups, 4 atoms in total).
+colvars: updating grid object data (0 grid objects in total).
+colvars: 
+colvars: SUMMARY OF COLVARS FEATURES USED SO FAR AND THEIR CITATIONS:
+colvars: 
+colvars: - Colvars module:
+colvars: - Colvars-NAMD interface:
+colvars: - Harmonic colvar bias implementation:
+colvars: - Optimal rotation via flexible fitting:
+colvars: - distance colvar component:
+colvars:   Fiorin2013 https://doi.org/10.1080/00268976.2013.813594
+colvars: 
+colvars: - NAMD engine:
+colvars: - Scalable center-of-mass computation (NAMD):
+colvars:   Phillips2020 https://doi.org/10.1063/5.0014475
+colvars: 
+colvars: updating target temperature (T = 298 K).
+colvars: Current simulation parameters: initial step = 0, integration timestep = 1
+colvars: Updating atomic parameters (masses, charges, etc).
+colvars: Re-initialized atom group for variable "Zn_HSD11_NE2":0/0. 1 atoms: total mass = 65.37, total charge = 2.
+colvars: Re-initialized atom group for variable "Zn_HSD11_NE2":0/1. 1 atoms: total mass = 14.007, total charge = -0.7.
+colvars: Re-initialized atom group for variable "Zn_HSD36_NE2":0/0. 1 atoms: total mass = 65.37, total charge = 2.
+colvars: Re-initialized atom group for variable "Zn_HSD36_NE2":0/1. 1 atoms: total mass = 14.007, total charge = -0.7.
+colvars: Re-initialized atom group for variable "Zn_HSD164_NE2":0/0. 1 atoms: total mass = 65.37, total charge = 2.
+colvars: Re-initialized atom group for variable "Zn_HSD164_NE2":0/1. 1 atoms: total mass = 14.007, total charge = -0.7.
+colvars: The restart output state file will be "/global/home/hpc4763/RFdiffusion2/namd_md/systems/6E6I_cp_d1_s6/prod_gpu.restart.colvars.state".
+colvars: The final output state file will be "/global/home/hpc4763/RFdiffusion2/namd_md/systems/6E6I_cp_d1_s6/prod_gpu.colvars.state".
+colvars: Setting initial step number from MD engine: 12600000
+Info: Found 290 unique exclusion lists needing 920 bytes
+Info: useSync: 0 useProxySync: 0
+Info: Startup phase 13 took 0.104064 s, 0 MB of memory in use
+Info: Startup phase 14 took 0.000212673 s, 0 MB of memory in use
+Info: Startup phase 15 took 5.6507e-05 s, 0 MB of memory in use
+Info: Finished startup at 3.59487 s, 0 MB of memory in use
+
+colvars: Updating NAMD interface:
+colvars: updating atomic data (0 atoms).
+colvars: updating group data (4 scalable groups, 4 atoms in total).
+colvars: updating grid object data (0 grid objects in total).
+colvars: updating target temperature (T = 298 K).
+colvars: Current simulation parameters: initial step = 12600000, integration timestep = 1
+colvars: Updating atomic parameters (masses, charges, etc).
+colvars: Re-initialized atom group for variable "Zn_HSD11_NE2":0/0. 1 atoms: total mass = 65.37, total charge = 2.
+colvars: Re-initialized atom group for variable "Zn_HSD11_NE2":0/1. 1 atoms: total mass = 14.007, total charge = -0.7.
+colvars: Re-initialized atom group for variable "Zn_HSD36_NE2":0/0. 1 atoms: total mass = 65.37, total charge = 2.
+colvars: Re-initialized atom group for variable "Zn_HSD36_NE2":0/1. 1 atoms: total mass = 14.007, total charge = -0.7.
+colvars: Re-initialized atom group for variable "Zn_HSD164_NE2":0/0. 1 atoms: total mass = 65.37, total charge = 2.
+colvars: Re-initialized atom group for variable "Zn_HSD164_NE2":0/1. 1 atoms: total mass = 14.007, total charge = -0.7.
+colvars: The restart output state file will be "/global/home/hpc4763/RFdiffusion2/namd_md/systems/6E6I_cp_d1_s6/prod_gpu.restart.colvars.state".
+colvars: Synchronizing (emptying the buffer of) trajectory file "/global/home/hpc4763/RFdiffusion2/namd_md/systems/6E6I_cp_d1_s6/prod_gpu.colvars.traj".
+colvars: Saving collective variables state to "/global/home/hpc4763/RFdiffusion2/namd_md/systems/6E6I_cp_d1_s6/prod_gpu.colvars.state".
+ETITLE:      TS           BOND          ANGLE          DIHED          IMPRP               ELECT            VDW       BOUNDARY           MISC        KINETIC               TOTAL           TEMP      POTENTIAL       TOTALAVG        TEMPAVG            PRESSURE      GPRESSURE         VOLUME       PRESSAVG      GPRESSAVG
+
+ENERGY: 12600000       747.3107      2127.1918      2015.2943       126.5042        -142497.7660     11204.4894         0.0000         0.3354     23657.1350        -102619.5051       298.7068   -126276.6401   -102619.5051       298.7068            -16.4531       -13.9731    379884.1476       -16.4531       -13.9731
+
+OPENING EXTENDED SYSTEM TRAJECTORY FILE
+WRITING EXTENDED SYSTEM TO OUTPUT FILE AT STEP 12600000
+CLOSING EXTENDED SYSTEM TRAJECTORY FILE
+WRITING COORDINATES TO OUTPUT FILE AT STEP 12600000
+COORDINATE DCD FILE /global/home/hpc4763/RFdiffusion2/namd_md/systems/6E6I_cp_d1_s6/prod_gpu.dcd WAS NOT CREATED
+The last position output (seq=-2) takes 0.006 seconds, 0.000 MB of memory in use
+WRITING VELOCITIES TO OUTPUT FILE AT STEP 12600000
+The last velocity output (seq=-2) takes 0.004 seconds, 0.000 MB of memory in use
+====================================================
+
+WallClock: 3.813807  CPUTime: 1.492130  Memory: 0.000000 MB
+[Partition 0][Node 0] End of program
+
+Job finished: $(date)
