@@ -1,8 +1,15 @@
 # 6E6I de novo enzyme design — full working archive
 
-Archive of `/global/home/hpc4763/RFdiffusion2` on Queen's CAC (Frontenac),
-captured 2026-12-10. Target: the 6E6I active site (HVS / 4-methyl-HOPDA
-substrate + catalytic Zn²⁺), a class-B1-like metallo-hydrolase fold.
+This repository *is* the project directory — `/global/home/hpc4763/RFdiffusion2`
+on Queen's CAC (Frontenac), tracked in place rather than copied, so the working
+tree and the archive cannot drift apart. Target: the 6E6I active site
+(HVS / 4-methyl-HOPDA substrate + catalytic Zn²⁺), a class-B1-like
+metallo-hydrolase fold.
+
+Note on the name: the directory is named after RFdiffusion2 but does not
+contain it. The RFdiffusion2 source lives in a clone of the lab repository at
+`~/repos/qcsb-enzyme-ai`; the run configuration that produced the backbones in
+`input_pdbs/` is copied into `configs/rfd2/` for provenance.
 
 Two design generations, 32 designs each:
 

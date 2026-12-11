@@ -1,10 +1,12 @@
 # Archive manifest
 
 This repository is the **complete archive** of the 6E6I de novo enzyme design
-project. It mirrors the working tree on the Queen's CAC HPC cluster at:
+project. It is not a mirror: the `.git` directory lives inside the working
+tree itself on the Queen's CAC HPC cluster, so there is no second copy to keep
+in step.
 
 ```
-/global/home/hpc4763/RFdiffusion2        (47 GB, 8,806 files)
+/global/home/hpc4763/RFdiffusion2        (47 GB, ~8,800 files)
 ```
 
 Everything needed to reproduce, resume or re-analyse the work is tracked here.
@@ -79,10 +81,21 @@ samples). Git cannot track another repository's internals; the LigandMPNN
 *working files* are all tracked here. Upstream:
 <https://github.com/dauparas/LigandMPNN>.
 
+### 5. Cluster-specific library stubs — 5 symlinks
+
+`lib_stubs/*.so` are symlinks into `/cvmfs` (libicudata, libicuuc, libevent,
+libze_loader). They are runtime shims for this cluster's software stack, not
+project data, so they are committed as links and will dangle elsewhere — which
+is correct, since the targets would be the wrong binaries on another machine.
+
+The three CHARMM parameter files in `namd_md/toppar/` were also `/cvmfs`
+symlinks and **are** required to rerun the simulations, so they have been
+replaced with the real files.
+
 ## Audit result
 
-As of the latest commit, 7,259 of the 8,806 files in the cluster tree are
-tracked. All 1,547 absent files fall into the four categories above:
+As of the latest commit, 7,267 files are tracked. Everything absent falls into
+the categories above:
 
 | Category | Files |
 |---|---|
