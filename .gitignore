@@ -10,7 +10,6 @@
 *.bak_geometry_bug
 
 # 2. Redownloadable model weights and containers (provenance in MANIFEST.md)
-*.pt
 *.sif
 chai_weights/
 LigandMPNN/model_params/
