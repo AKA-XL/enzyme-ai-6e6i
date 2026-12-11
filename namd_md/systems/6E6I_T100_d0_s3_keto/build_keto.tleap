@@ -1,0 +1,40 @@
+# build_keto.tleap
+# Build ground-state (keto-TSA) system for T100_d0_s3 NAC simulation.
+# Uses ff14SB + GAFF2 (keto form) + TIP3P.
+# Protein and Zn reused directly from the GAFF2 gem-diol build.
+#
+# Run with: module load ambertools/25.0 && tleap -f build_keto.tleap
+
+source leaprc.protein.ff14SB
+source leaprc.gaff2
+source leaprc.water.tip3p
+
+# Zn2+: atomic_ions.lib and frcmod loaded automatically by leaprc.water.tip3p
+
+# Keto-TSA GAFF2 parameters
+loadamberparams ../../toppar/tsa_keto/tsa_keto_gaff2.frcmod
+TSA = loadmol2   ../../toppar/tsa_keto/tsa_keto_site.mol2
+
+# Load protein (HID residues) and Zn — same files as GAFF2 build
+prot = loadpdb ../6E6I_T100_d0_s3_gaff2/chain_A_amber.pdb
+zn   = loadpdb ../6E6I_T100_d0_s3_gaff2/chain_C_zn.pdb
+
+# Combine
+system = combine { prot TSA zn }
+
+charge system
+
+# Solvate (12 Å TIP3P buffer)
+solvatebox system TIP3PBOX 12.0
+
+# Neutralize then add ~0.15 M NaCl
+addIons system Na+ 0
+addIons system Cl- 0
+addIonsRand system Na+ 14 Cl- 14
+
+saveamberparm system system.prmtop system.inpcrd
+savepdb       system system.pdb
+
+check system
+
+quit

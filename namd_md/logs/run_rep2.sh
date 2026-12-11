@@ -1,0 +1,43 @@
+#!/bin/bash
+#SBATCH --job-name=T100_rep2
+#SBATCH --output=/global/home/hpc4763/RFdiffusion2/namd_md/logs/T100_rep2_%j.out
+#SBATCH --error=/global/home/hpc4763/RFdiffusion2/namd_md/logs/T100_rep2_%j.err
+#SBATCH --ntasks=1
+#SBATCH --cpus-per-task=8
+#SBATCH --mem=32G
+#SBATCH --gres=gpu:1
+#SBATCH --account=def-hpcg1830
+#SBATCH --time=24:00:00
+
+module purge
+module load cuda/12.2 2>/dev/null || module load cuda/11.0
+
+echo "=== Replicate 2 | seed 23456 | started $(date) ==="
+echo "Node: $(hostname)"
+echo "GPU:  $(nvidia-smi --query-gpu=name --format=csv,noheader 2>/dev/null)"
+
+echo "--- Heating (0.5 ns) ---"
+/global/home/hpc4763/software/NAMD_3.0.2_Linux-x86_64-multicore-CUDA/namd3 +p8 +setcpuaffinity +devices 0 /global/home/hpc4763/RFdiffusion2/namd_md/systems/6E6I_T100_d0_s3/rep2/heat.conf > /global/home/hpc4763/RFdiffusion2/namd_md/systems/6E6I_T100_d0_s3/rep2/heat.log
+[ $? -ne 0 ] && echo "HEAT FAILED" && exit 1
+
+echo "--- Equilibration (2 ns) ---"
+/global/home/hpc4763/software/NAMD_3.0.2_Linux-x86_64-multicore-CUDA/namd3 +p8 +setcpuaffinity +devices 0 /global/home/hpc4763/RFdiffusion2/namd_md/systems/6E6I_T100_d0_s3/rep2/equil.conf > /global/home/hpc4763/RFdiffusion2/namd_md/systems/6E6I_T100_d0_s3/rep2/equil.log
+[ $? -ne 0 ] && echo "EQUIL FAILED" && exit 1
+
+echo "--- Production (50 ns) ---"
+/global/home/hpc4763/software/NAMD_3.0.2_Linux-x86_64-multicore-CUDA/namd3 +p8 +setcpuaffinity +devices 0 /global/home/hpc4763/RFdiffusion2/namd_md/systems/6E6I_T100_d0_s3/rep2/prod.conf > /global/home/hpc4763/RFdiffusion2/namd_md/systems/6E6I_T100_d0_s3/rep2/prod.log
+[ $? -ne 0 ] && echo "PROD FAILED" && exit 1
+
+echo ""
+echo "=== Replicate 2 complete: $(date) ==="
+grep '^PERFORMANCE:' /global/home/hpc4763/RFdiffusion2/namd_md/systems/6E6I_T100_d0_s3/rep2/prod.log | tail -1
+
+echo "Frame count:"
+/global/software/python/anaconda3-2024.06-1/bin/python3 - << 'PYEOF'
+import MDAnalysis as mda, warnings; warnings.filterwarnings('ignore')
+import os
+d = '/global/home/hpc4763/RFdiffusion2/namd_md/systems/6E6I_T100_d0_s3/rep2'
+u = mda.Universe(os.path.join(d,'..','ionized.psf'), os.path.join(d,'prod.dcd'))
+u.trajectory[-1]
+print(f'  {u.trajectory.n_frames} frames, last t = {u.trajectory.time/1000:.2f} ns')
+PYEOF

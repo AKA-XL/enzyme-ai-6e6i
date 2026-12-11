@@ -1,0 +1,33 @@
+# build_keto.tleap — cp_d1_s3 keto-TSA AMBER system
+# His11/His36/His99 = HID (Zn-coord, NE2 free)
+# Zn: non-bonded model at optimized position for His11/His36/His99 triplet
+# Same GAFF2 parameters as native 6E6I and T100_d0_s3 (same molecule)
+#
+# Run: module load ambertools/25.0 && tleap -f build_keto.tleap
+
+source leaprc.protein.ff14SB
+source leaprc.gaff2
+source leaprc.water.tip3p
+
+loadamberparams /global/home/hpc4763/RFdiffusion2/namd_md/toppar/tsa_keto/tsa_keto_gaff2.frcmod
+TSA = loadmol2   /global/home/hpc4763/RFdiffusion2/namd_md/systems/6E6I_cp_d1_s3_keto/cp_d1_s3_keto_site.mol2
+
+prot = loadpdb   /global/home/hpc4763/RFdiffusion2/namd_md/systems/6E6I_cp_d1_s3_keto/chain_A_amber.pdb
+zn   = loadpdb   /global/home/hpc4763/RFdiffusion2/namd_md/systems/6E6I_cp_d1_s3_keto/chain_A_zn.pdb
+
+system = combine { prot TSA zn }
+
+charge system
+
+solvatebox system TIP3PBOX 12.0
+
+addIons system Na+ 0
+addIons system Cl- 0
+addIonsRand system Na+ 14 Cl- 14
+
+saveamberparm system system.prmtop system.inpcrd
+savepdb       system system.pdb
+
+check system
+
+quit

@@ -1,0 +1,44 @@
+[
+  {
+    "variant": "NDM-1",
+    "pdb_id": "3SPU",
+    "seq_len": 232,
+    "plddt_overall": 97.48,
+    "plddt_cat": 98.11
+  },
+  {
+    "variant": "CcrA",
+    "pdb_id": "1ZNB",
+    "seq_len": 228,
+    "plddt_overall": 95.94,
+    "plddt_cat": 96.24
+  },
+  {
+    "variant": "L1",
+    "pdb_id": "1SML",
+    "seq_len": 266,
+    "plddt_overall": 95.0,
+    "plddt_cat": 96.89
+  },
+  {
+    "variant": "VIM-2",
+    "pdb_id": "1KO3",
+    "seq_len": 230,
+    "plddt_overall": 97.7,
+    "plddt_cat": 98.28
+  },
+  {
+    "variant": "IMP-1",
+    "pdb_id": "1DDK",
+    "seq_len": 220,
+    "plddt_overall": 97.78,
+    "plddt_cat": 98.4
+  },
+  {
+    "variant": "BcII",
+    "pdb_id": "1BMC",
+    "seq_len": 213,
+    "plddt_overall": 98.07,
+    "plddt_cat": 98.61
+  }
+]

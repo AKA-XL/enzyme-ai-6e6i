@@ -1,0 +1,441 @@
+MODEL 1
+REMARK VINA RESULT:    -8.756      0.000      0.000
+REMARK INTER + INTRA:         -10.868
+REMARK INTER:                 -10.248
+REMARK INTRA:                  -0.620
+REMARK CONF_INDEPENDENT:        1.492
+REMARK UNBOUND:                -0.620
+REMARK  Name = /tmp/hvs_chain_c.pdb
+REMARK  6 active torsions:
+REMARK  status: ('A' for Active; 'I' for Inactive)
+REMARK    1  A    between atoms: C10_1  and  C12_2
+REMARK    2  A    between atoms: C10_1  and  C09_9
+REMARK    3  A    between atoms: C01_4  and  C02_5
+REMARK    4  A    between atoms: C02_5  and  C09_9
+REMARK    5  A    between atoms: C03_6  and  C04_7
+REMARK    6  A    between atoms: C04_7  and  C06_8
+REMARK                            x       y       z     vdW  Elec       q    Type
+REMARK                         _______ _______ _______ _____ _____    ______ ____
+ROOT
+ATOM      1  C09 HVS C 401       0.971  -3.830  -3.134  0.00  0.00    +0.100 C 
+ENDROOT
+BRANCH   1   3
+ATOM      2  C01 HVS C 401       1.970  -1.517  -2.818  0.00  0.00    +0.040 C 
+ATOM      3  C02 HVS C 401       0.882  -2.380  -3.350  0.00  0.00    -0.057 C 
+ATOM      4  C03 HVS C 401      -0.148  -1.798  -4.007  0.00  0.00    +0.058 C 
+BRANCH   4   5
+ATOM      5  C04 HVS C 401      -0.354  -0.352  -4.293  0.00  0.00    +0.266 C 
+ATOM      6  O05 HVS C 401      -0.180   0.492  -3.430  0.00  0.00    -0.280 OA
+BRANCH   5   7
+ATOM      7  C06 HVS C 401      -0.801   0.140  -5.681  0.00  0.00    +0.425 C 
+ATOM      8  O07 HVS C 401      -1.402  -0.687  -6.438  0.00  0.00    -0.237 OA
+ATOM      9  O08 HVS C 401      -0.550   1.326  -6.035  0.00  0.00    -0.237 OA
+ENDBRANCH   5   7
+ENDBRANCH   4   5
+ENDBRANCH   1   3
+BRANCH   1  10
+ATOM     10  C10 HVS C 401       2.072  -4.433  -2.551  0.00  0.00    +0.171 C 
+ATOM     11  O11 HVS C 401       2.126  -5.021  -1.470  0.00  0.00    -0.291 OA
+BRANCH  10  12
+ATOM     12  C12 HVS C 401       3.435  -4.405  -3.271  0.00  0.00    +0.018 A 
+ATOM     13  C13 HVS C 401       3.589  -4.705  -4.627  0.00  0.00    +0.011 A 
+ATOM     14  C14 HVS C 401       4.820  -4.672  -5.255  0.00  0.00    +0.001 A 
+ATOM     15  C15 HVS C 401       5.982  -4.339  -4.577  0.00  0.00    +0.000 A 
+ATOM     16  C16 HVS C 401       5.852  -4.036  -3.222  0.00  0.00    +0.001 A 
+ATOM     17  C17 HVS C 401       4.614  -4.067  -2.582  0.00  0.00    +0.011 A 
+ENDBRANCH  10  12
+ENDBRANCH   1  10
+TORSDOF 5
+ENDMDL
+MODEL 2
+REMARK VINA RESULT:    -8.484      2.553      5.710
+REMARK INTER + INTRA:         -10.745
+REMARK INTER:                  -9.975
+REMARK INTRA:                  -0.770
+REMARK CONF_INDEPENDENT:        1.492
+REMARK UNBOUND:                -0.770
+REMARK  Name = /tmp/hvs_chain_c.pdb
+REMARK  6 active torsions:
+REMARK  status: ('A' for Active; 'I' for Inactive)
+REMARK    1  A    between atoms: C10_1  and  C12_2
+REMARK    2  A    between atoms: C10_1  and  C09_9
+REMARK    3  A    between atoms: C01_4  and  C02_5
+REMARK    4  A    between atoms: C02_5  and  C09_9
+REMARK    5  A    between atoms: C03_6  and  C04_7
+REMARK    6  A    between atoms: C04_7  and  C06_8
+REMARK                            x       y       z     vdW  Elec       q    Type
+REMARK                         _______ _______ _______ _____ _____    ______ ____
+ROOT
+ATOM      1  C09 HVS C 401       4.289  -0.824  -2.268  0.00  0.00    +0.100 C 
+ENDROOT
+BRANCH   1   3
+ATOM      2  C01 HVS C 401       5.719  -2.861  -1.768  0.00  0.00    +0.040 C 
+ATOM      3  C02 HVS C 401       4.980  -2.025  -2.752  0.00  0.00    -0.057 C 
+ATOM      4  C03 HVS C 401       4.978  -2.399  -4.053  0.00  0.00    +0.058 C 
+BRANCH   4   5
+ATOM      5  C04 HVS C 401       5.633  -3.587  -4.667  0.00  0.00    +0.266 C 
+ATOM      6  O05 HVS C 401       6.836  -3.613  -4.861  0.00  0.00    -0.280 OA
+BRANCH   5   7
+ATOM      7  C06 HVS C 401       4.823  -4.826  -5.088  0.00  0.00    +0.425 C 
+ATOM      8  O07 HVS C 401       5.435  -5.751  -5.712  0.00  0.00    -0.237 OA
+ATOM      9  O08 HVS C 401       3.589  -4.886  -4.824  0.00  0.00    -0.237 OA
+ENDBRANCH   5   7
+ENDBRANCH   4   5
+ENDBRANCH   1   3
+BRANCH   1  10
+ATOM     10  C10 HVS C 401       2.919  -0.654  -2.377  0.00  0.00    +0.171 C 
+ATOM     11  O11 HVS C 401       2.274   0.385  -2.230  0.00  0.00    -0.291 OA
+BRANCH  10  12
+ATOM     12  C12 HVS C 401       2.020  -1.860  -2.716  0.00  0.00    +0.018 A 
+ATOM     13  C13 HVS C 401       2.329  -3.171  -2.347  0.00  0.00    +0.011 A 
+ATOM     14  C14 HVS C 401       1.508  -4.238  -2.658  0.00  0.00    +0.001 A 
+ATOM     15  C15 HVS C 401       0.322  -4.074  -3.358  0.00  0.00    +0.000 A 
+ATOM     16  C16 HVS C 401      -0.006  -2.773  -3.737  0.00  0.00    +0.001 A 
+ATOM     17  C17 HVS C 401       0.817  -1.691  -3.427  0.00  0.00    +0.011 A 
+ENDBRANCH  10  12
+ENDBRANCH   1  10
+TORSDOF 5
+ENDMDL
+MODEL 3
+REMARK VINA RESULT:    -8.185      2.408      3.882
+REMARK INTER + INTRA:         -10.592
+REMARK INTER:                  -9.677
+REMARK INTRA:                  -0.915
+REMARK CONF_INDEPENDENT:        1.492
+REMARK UNBOUND:                -0.915
+REMARK  Name = /tmp/hvs_chain_c.pdb
+REMARK  6 active torsions:
+REMARK  status: ('A' for Active; 'I' for Inactive)
+REMARK    1  A    between atoms: C10_1  and  C12_2
+REMARK    2  A    between atoms: C10_1  and  C09_9
+REMARK    3  A    between atoms: C01_4  and  C02_5
+REMARK    4  A    between atoms: C02_5  and  C09_9
+REMARK    5  A    between atoms: C03_6  and  C04_7
+REMARK    6  A    between atoms: C04_7  and  C06_8
+REMARK                            x       y       z     vdW  Elec       q    Type
+REMARK                         _______ _______ _______ _____ _____    ______ ____
+ROOT
+ATOM      1  C09 HVS C 401       4.251  -4.919  -3.724  0.00  0.00    +0.100 C 
+ENDROOT
+BRANCH   1   3
+ATOM      2  C01 HVS C 401       2.737  -4.674  -1.701  0.00  0.00    +0.040 C 
+ATOM      3  C02 HVS C 401       2.982  -4.452  -3.152  0.00  0.00    -0.057 C 
+ATOM      4  C03 HVS C 401       2.028  -3.836  -3.887  0.00  0.00    +0.058 C 
+BRANCH   4   5
+ATOM      5  C04 HVS C 401       0.710  -3.317  -3.429  0.00  0.00    +0.266 C 
+ATOM      6  O05 HVS C 401      -0.171  -4.074  -3.058  0.00  0.00    -0.280 OA
+BRANCH   5   7
+ATOM      7  C06 HVS C 401       0.399  -1.810  -3.411  0.00  0.00    +0.425 C 
+ATOM      8  O07 HVS C 401       0.929  -1.106  -2.494  0.00  0.00    -0.237 OA
+ATOM      9  O08 HVS C 401      -0.374  -1.320  -4.282  0.00  0.00    -0.237 OA
+ENDBRANCH   5   7
+ENDBRANCH   4   5
+ENDBRANCH   1   3
+BRANCH   1  10
+ATOM     10  C10 HVS C 401       5.368  -4.108  -3.828  0.00  0.00    +0.171 C 
+ATOM     11  O11 HVS C 401       6.342  -4.256  -4.567  0.00  0.00    -0.291 OA
+BRANCH  10  12
+ATOM     12  C12 HVS C 401       5.490  -2.850  -2.943  0.00  0.00    +0.018 A 
+ATOM     13  C13 HVS C 401       6.302  -2.791  -1.808  0.00  0.00    +0.011 A 
+ATOM     14  C14 HVS C 401       6.399  -1.653  -1.030  0.00  0.00    +0.001 A 
+ATOM     15  C15 HVS C 401       5.694  -0.496  -1.327  0.00  0.00    +0.000 A 
+ATOM     16  C16 HVS C 401       4.877  -0.534  -2.456  0.00  0.00    +0.001 A 
+ATOM     17  C17 HVS C 401       4.774  -1.677  -3.246  0.00  0.00    +0.011 A 
+ENDBRANCH  10  12
+ENDBRANCH   1  10
+TORSDOF 5
+ENDMDL
+MODEL 4
+REMARK VINA RESULT:    -8.164      2.097      3.356
+REMARK INTER + INTRA:         -10.243
+REMARK INTER:                  -9.655
+REMARK INTRA:                  -0.588
+REMARK CONF_INDEPENDENT:        1.492
+REMARK UNBOUND:                -0.588
+REMARK  Name = /tmp/hvs_chain_c.pdb
+REMARK  6 active torsions:
+REMARK  status: ('A' for Active; 'I' for Inactive)
+REMARK    1  A    between atoms: C10_1  and  C12_2
+REMARK    2  A    between atoms: C10_1  and  C09_9
+REMARK    3  A    between atoms: C01_4  and  C02_5
+REMARK    4  A    between atoms: C02_5  and  C09_9
+REMARK    5  A    between atoms: C03_6  and  C04_7
+REMARK    6  A    between atoms: C04_7  and  C06_8
+REMARK                            x       y       z     vdW  Elec       q    Type
+REMARK                         _______ _______ _______ _____ _____    ______ ____
+ROOT
+ATOM      1  C09 HVS C 401       4.820  -1.176  -2.192  0.00  0.00    +0.100 C 
+ENDROOT
+BRANCH   1   3
+ATOM      2  C01 HVS C 401       2.861   0.307  -2.831  0.00  0.00    +0.040 C 
+ATOM      3  C02 HVS C 401       3.397  -1.048  -2.531  0.00  0.00    -0.057 C 
+ATOM      4  C03 HVS C 401       2.555  -2.106  -2.576  0.00  0.00    +0.058 C 
+BRANCH   4   5
+ATOM      5  C04 HVS C 401       1.104  -2.110  -2.907  0.00  0.00    +0.266 C 
+ATOM      6  O05 HVS C 401       0.424  -1.107  -2.772  0.00  0.00    -0.280 OA
+BRANCH   5   7
+ATOM      7  C06 HVS C 401       0.398  -3.377  -3.424  0.00  0.00    +0.425 C 
+ATOM      8  O07 HVS C 401       0.897  -4.504  -3.110  0.00  0.00    -0.237 OA
+ATOM      9  O08 HVS C 401      -0.631  -3.268  -4.148  0.00  0.00    -0.237 OA
+ENDBRANCH   5   7
+ENDBRANCH   4   5
+ENDBRANCH   1   3
+BRANCH   1  10
+ATOM     10  C10 HVS C 401       5.452  -2.401  -2.064  0.00  0.00    +0.171 C 
+ATOM     11  O11 HVS C 401       6.092  -2.823  -1.101  0.00  0.00    -0.291 OA
+BRANCH  10  12
+ATOM     12  C12 HVS C 401       5.400  -3.417  -3.224  0.00  0.00    +0.018 A 
+ATOM     13  C13 HVS C 401       6.398  -3.517  -4.196  0.00  0.00    +0.011 A 
+ATOM     14  C14 HVS C 401       6.335  -4.437  -5.227  0.00  0.00    +0.001 A 
+ATOM     15  C15 HVS C 401       5.272  -5.318  -5.360  0.00  0.00    +0.000 A 
+ATOM     16  C16 HVS C 401       4.265  -5.235  -4.401  0.00  0.00    +0.001 A 
+ATOM     17  C17 HVS C 401       4.322  -4.311  -3.359  0.00  0.00    +0.011 A 
+ENDBRANCH  10  12
+ENDBRANCH   1  10
+TORSDOF 5
+ENDMDL
+MODEL 5
+REMARK VINA RESULT:    -7.786      2.900      4.619
+REMARK INTER + INTRA:          -9.753
+REMARK INTER:                  -9.277
+REMARK INTRA:                  -0.476
+REMARK CONF_INDEPENDENT:        1.492
+REMARK UNBOUND:                -0.476
+REMARK  Name = /tmp/hvs_chain_c.pdb
+REMARK  6 active torsions:
+REMARK  status: ('A' for Active; 'I' for Inactive)
+REMARK    1  A    between atoms: C10_1  and  C12_2
+REMARK    2  A    between atoms: C10_1  and  C09_9
+REMARK    3  A    between atoms: C01_4  and  C02_5
+REMARK    4  A    between atoms: C02_5  and  C09_9
+REMARK    5  A    between atoms: C03_6  and  C04_7
+REMARK    6  A    between atoms: C04_7  and  C06_8
+REMARK                            x       y       z     vdW  Elec       q    Type
+REMARK                         _______ _______ _______ _____ _____    ______ ____
+ROOT
+ATOM      1  C09 HVS C 401       3.511  -1.284  -2.829  0.00  0.00    +0.100 C 
+ENDROOT
+BRANCH   1   3
+ATOM      2  C01 HVS C 401       0.998  -1.647  -2.826  0.00  0.00    +0.040 C 
+ATOM      3  C02 HVS C 401       2.370  -2.183  -2.615  0.00  0.00    -0.057 C 
+ATOM      4  C03 HVS C 401       2.513  -3.472  -2.230  0.00  0.00    +0.058 C 
+BRANCH   4   5
+ATOM      5  C04 HVS C 401       1.445  -4.480  -1.984  0.00  0.00    +0.266 C 
+ATOM      6  O05 HVS C 401       0.412  -4.474  -2.631  0.00  0.00    -0.280 OA
+BRANCH   5   7
+ATOM      7  C06 HVS C 401       1.595  -5.566  -0.903  0.00  0.00    +0.425 C 
+ATOM      8  O07 HVS C 401       1.693  -6.775  -1.286  0.00  0.00    -0.237 OA
+ATOM      9  O08 HVS C 401       1.599  -5.237   0.317  0.00  0.00    -0.237 OA
+ENDBRANCH   5   7
+ENDBRANCH   4   5
+ENDBRANCH   1   3
+BRANCH   1  10
+ATOM     10  C10 HVS C 401       4.816  -1.738  -2.908  0.00  0.00    +0.171 C 
+ATOM     11  O11 HVS C 401       5.816  -1.259  -2.370  0.00  0.00    -0.291 OA
+BRANCH  10  12
+ATOM     12  C12 HVS C 401       5.147  -2.985  -3.753  0.00  0.00    +0.018 A 
+ATOM     13  C13 HVS C 401       4.247  -3.556  -4.657  0.00  0.00    +0.011 A 
+ATOM     14  C14 HVS C 401       4.564  -4.672  -5.407  0.00  0.00    +0.001 A 
+ATOM     15  C15 HVS C 401       5.797  -5.298  -5.310  0.00  0.00    +0.000 A 
+ATOM     16  C16 HVS C 401       6.711  -4.745  -4.413  0.00  0.00    +0.001 A 
+ATOM     17  C17 HVS C 401       6.399  -3.619  -3.653  0.00  0.00    +0.011 A 
+ENDBRANCH  10  12
+ENDBRANCH   1  10
+TORSDOF 5
+ENDMDL
+MODEL 6
+REMARK VINA RESULT:    -7.763      1.465      2.073
+REMARK INTER + INTRA:          -9.886
+REMARK INTER:                  -9.254
+REMARK INTRA:                  -0.632
+REMARK CONF_INDEPENDENT:        1.492
+REMARK UNBOUND:                -0.632
+REMARK  Name = /tmp/hvs_chain_c.pdb
+REMARK  6 active torsions:
+REMARK  status: ('A' for Active; 'I' for Inactive)
+REMARK    1  A    between atoms: C10_1  and  C12_2
+REMARK    2  A    between atoms: C10_1  and  C09_9
+REMARK    3  A    between atoms: C01_4  and  C02_5
+REMARK    4  A    between atoms: C02_5  and  C09_9
+REMARK    5  A    between atoms: C03_6  and  C04_7
+REMARK    6  A    between atoms: C04_7  and  C06_8
+REMARK                            x       y       z     vdW  Elec       q    Type
+REMARK                         _______ _______ _______ _____ _____    ______ ____
+ROOT
+ATOM      1  C09 HVS C 401       1.881  -2.596  -2.635  0.00  0.00    +0.100 C 
+ENDROOT
+BRANCH   1   3
+ATOM      2  C01 HVS C 401      -0.200  -2.967  -4.041  0.00  0.00    +0.040 C 
+ATOM      3  C02 HVS C 401       0.733  -2.032  -3.357  0.00  0.00    -0.057 C 
+ATOM      4  C03 HVS C 401       0.493  -0.703  -3.430  0.00  0.00    +0.058 C 
+BRANCH   4   5
+ATOM      5  C04 HVS C 401      -0.628  -0.010  -4.122  0.00  0.00    +0.266 C 
+ATOM      6  O05 HVS C 401      -1.452   0.636  -3.497  0.00  0.00    -0.280 OA
+BRANCH   5   7
+ATOM      7  C06 HVS C 401      -0.801  -0.084  -5.650  0.00  0.00    +0.425 C 
+ATOM      8  O07 HVS C 401      -0.341   0.877  -6.346  0.00  0.00    -0.237 OA
+ATOM      9  O08 HVS C 401      -1.400  -1.069  -6.165  0.00  0.00    -0.237 OA
+ENDBRANCH   5   7
+ENDBRANCH   4   5
+ENDBRANCH   1   3
+BRANCH   1  10
+ATOM     10  C10 HVS C 401       3.185  -2.198  -2.876  0.00  0.00    +0.171 C 
+ATOM     11  O11 HVS C 401       3.720  -1.134  -2.563  0.00  0.00    -0.291 OA
+BRANCH  10  12
+ATOM     12  C12 HVS C 401       4.148  -3.141  -3.626  0.00  0.00    +0.018 A 
+ATOM     13  C13 HVS C 401       5.481  -2.817  -3.890  0.00  0.00    +0.011 A 
+ATOM     14  C14 HVS C 401       6.330  -3.677  -4.561  0.00  0.00    +0.001 A 
+ATOM     15  C15 HVS C 401       5.910  -4.918  -5.017  0.00  0.00    +0.000 A 
+ATOM     16  C16 HVS C 401       4.582  -5.261  -4.764  0.00  0.00    +0.001 A 
+ATOM     17  C17 HVS C 401       3.721  -4.399  -4.087  0.00  0.00    +0.011 A 
+ENDBRANCH  10  12
+ENDBRANCH   1  10
+TORSDOF 5
+ENDMDL
+MODEL 7
+REMARK VINA RESULT:    -7.737      3.055      5.643
+REMARK INTER + INTRA:         -10.106
+REMARK INTER:                  -9.228
+REMARK INTRA:                  -0.878
+REMARK CONF_INDEPENDENT:        1.492
+REMARK UNBOUND:                -0.878
+REMARK  Name = /tmp/hvs_chain_c.pdb
+REMARK  6 active torsions:
+REMARK  status: ('A' for Active; 'I' for Inactive)
+REMARK    1  A    between atoms: C10_1  and  C12_2
+REMARK    2  A    between atoms: C10_1  and  C09_9
+REMARK    3  A    between atoms: C01_4  and  C02_5
+REMARK    4  A    between atoms: C02_5  and  C09_9
+REMARK    5  A    between atoms: C03_6  and  C04_7
+REMARK    6  A    between atoms: C04_7  and  C06_8
+REMARK                            x       y       z     vdW  Elec       q    Type
+REMARK                         _______ _______ _______ _____ _____    ______ ____
+ROOT
+ATOM      1  C09 HVS C 401       1.906  -3.056  -3.430  0.00  0.00    +0.100 C 
+ENDROOT
+BRANCH   1   3
+ATOM      2  C01 HVS C 401       2.736  -5.456  -3.464  0.00  0.00    +0.040 C 
+ATOM      3  C02 HVS C 401       2.918  -4.032  -3.855  0.00  0.00    -0.057 C 
+ATOM      4  C03 HVS C 401       4.008  -3.690  -4.580  0.00  0.00    +0.058 C 
+BRANCH   4   5
+ATOM      5  C04 HVS C 401       5.098  -4.577  -5.073  0.00  0.00    +0.266 C 
+ATOM      6  O05 HVS C 401       4.853  -5.549  -5.766  0.00  0.00    -0.280 OA
+BRANCH   5   7
+ATOM      7  C06 HVS C 401       6.573  -4.311  -4.725  0.00  0.00    +0.425 C 
+ATOM      8  O07 HVS C 401       6.923  -3.108  -4.506  0.00  0.00    -0.237 OA
+ATOM      9  O08 HVS C 401       7.389  -5.274  -4.683  0.00  0.00    -0.237 OA
+ENDBRANCH   5   7
+ENDBRANCH   4   5
+ENDBRANCH   1   3
+BRANCH   1  10
+ATOM     10  C10 HVS C 401       2.215  -1.940  -2.673  0.00  0.00    +0.171 C 
+ATOM     11  O11 HVS C 401       1.442  -1.084  -2.240  0.00  0.00    -0.291 OA
+BRANCH  10  12
+ATOM     12  C12 HVS C 401       3.681  -1.656  -2.284  0.00  0.00    +0.018 A 
+ATOM     13  C13 HVS C 401       4.494  -2.589  -1.637  0.00  0.00    +0.011 A 
+ATOM     14  C14 HVS C 401       5.806  -2.316  -1.300  0.00  0.00    +0.001 A 
+ATOM     15  C15 HVS C 401       6.399  -1.095  -1.584  0.00  0.00    +0.000 A 
+ATOM     16  C16 HVS C 401       5.605  -0.148  -2.230  0.00  0.00    +0.001 A 
+ATOM     17  C17 HVS C 401       4.281  -0.416  -2.573  0.00  0.00    +0.011 A 
+ENDBRANCH  10  12
+ENDBRANCH   1  10
+TORSDOF 5
+ENDMDL
+MODEL 8
+REMARK VINA RESULT:    -7.646      2.482      3.930
+REMARK INTER + INTRA:          -9.716
+REMARK INTER:                  -9.138
+REMARK INTRA:                  -0.578
+REMARK CONF_INDEPENDENT:        1.492
+REMARK UNBOUND:                -0.578
+REMARK  Name = /tmp/hvs_chain_c.pdb
+REMARK  6 active torsions:
+REMARK  status: ('A' for Active; 'I' for Inactive)
+REMARK    1  A    between atoms: C10_1  and  C12_2
+REMARK    2  A    between atoms: C10_1  and  C09_9
+REMARK    3  A    between atoms: C01_4  and  C02_5
+REMARK    4  A    between atoms: C02_5  and  C09_9
+REMARK    5  A    between atoms: C03_6  and  C04_7
+REMARK    6  A    between atoms: C04_7  and  C06_8
+REMARK                            x       y       z     vdW  Elec       q    Type
+REMARK                         _______ _______ _______ _____ _____    ______ ____
+ROOT
+ATOM      1  C09 HVS C 401       1.472  -3.652  -3.016  0.00  0.00    +0.100 C 
+ENDROOT
+BRANCH   1   3
+ATOM      2  C01 HVS C 401       0.972  -1.171  -2.828  0.00  0.00    +0.040 C 
+ATOM      3  C02 HVS C 401       1.965  -2.278  -2.860  0.00  0.00    -0.057 C 
+ATOM      4  C03 HVS C 401       3.279  -1.977  -2.750  0.00  0.00    +0.058 C 
+BRANCH   4   5
+ATOM      5  C04 HVS C 401       3.903  -0.635  -2.586  0.00  0.00    +0.266 C 
+ATOM      6  O05 HVS C 401       3.279   0.383  -2.830  0.00  0.00    -0.280 OA
+BRANCH   5   7
+ATOM      7  C06 HVS C 401       5.358  -0.475  -2.109  0.00  0.00    +0.425 C 
+ATOM      8  O07 HVS C 401       5.926  -1.487  -1.589  0.00  0.00    -0.237 OA
+ATOM      9  O08 HVS C 401       5.935   0.642  -2.228  0.00  0.00    -0.237 OA
+ENDBRANCH   5   7
+ENDBRANCH   4   5
+ENDBRANCH   1   3
+BRANCH   1  10
+ATOM     10  C10 HVS C 401       2.315  -4.750  -3.044  0.00  0.00    +0.171 C 
+ATOM     11  O11 HVS C 401       2.136  -5.852  -2.523  0.00  0.00    -0.291 OA
+BRANCH  10  12
+ATOM     12  C12 HVS C 401       3.662  -4.666  -3.790  0.00  0.00    +0.018 A 
+ATOM     13  C13 HVS C 401       4.893  -4.582  -3.136  0.00  0.00    +0.011 A 
+ATOM     14  C14 HVS C 401       6.090  -4.510  -3.824  0.00  0.00    +0.001 A 
+ATOM     15  C15 HVS C 401       6.143  -4.517  -5.210  0.00  0.00    +0.000 A 
+ATOM     16  C16 HVS C 401       4.925  -4.601  -5.883  0.00  0.00    +0.001 A 
+ATOM     17  C17 HVS C 401       3.714  -4.674  -5.196  0.00  0.00    +0.011 A 
+ENDBRANCH  10  12
+ENDBRANCH   1  10
+TORSDOF 5
+ENDMDL
+MODEL 9
+REMARK VINA RESULT:    -7.322      3.539      5.497
+REMARK INTER + INTRA:          -9.622
+REMARK INTER:                  -8.813
+REMARK INTRA:                  -0.808
+REMARK CONF_INDEPENDENT:        1.492
+REMARK UNBOUND:                -0.808
+REMARK  Name = /tmp/hvs_chain_c.pdb
+REMARK  6 active torsions:
+REMARK  status: ('A' for Active; 'I' for Inactive)
+REMARK    1  A    between atoms: C10_1  and  C12_2
+REMARK    2  A    between atoms: C10_1  and  C09_9
+REMARK    3  A    between atoms: C01_4  and  C02_5
+REMARK    4  A    between atoms: C02_5  and  C09_9
+REMARK    5  A    between atoms: C03_6  and  C04_7
+REMARK    6  A    between atoms: C04_7  and  C06_8
+REMARK                            x       y       z     vdW  Elec       q    Type
+REMARK                         _______ _______ _______ _____ _____    ______ ____
+ROOT
+ATOM      1  C09 HVS C 401       5.253  -4.874  -4.052  0.00  0.00    +0.100 C 
+ENDROOT
+BRANCH   1   3
+ATOM      2  C01 HVS C 401       2.799  -5.248  -4.583  0.00  0.00    +0.040 C 
+ATOM      3  C02 HVS C 401       3.853  -4.846  -3.613  0.00  0.00    -0.057 C 
+ATOM      4  C03 HVS C 401       3.481  -4.467  -2.368  0.00  0.00    +0.058 C 
+BRANCH   4   5
+ATOM      5  C04 HVS C 401       2.106  -4.398  -1.802  0.00  0.00    +0.266 C 
+ATOM      6  O05 HVS C 401       1.338  -3.507  -2.120  0.00  0.00    -0.280 OA
+BRANCH   5   7
+ATOM      7  C06 HVS C 401       1.599  -5.441  -0.789  0.00  0.00    +0.425 C 
+ATOM      8  O07 HVS C 401       1.062  -5.014   0.283  0.00  0.00    -0.237 OA
+ATOM      9  O08 HVS C 401       1.740  -6.671  -1.035  0.00  0.00    -0.237 OA
+ENDBRANCH   5   7
+ENDBRANCH   4   5
+ENDBRANCH   1   3
+BRANCH   1  10
+ATOM     10  C10 HVS C 401       6.051  -3.743  -4.083  0.00  0.00    +0.171 C 
+ATOM     11  O11 HVS C 401       6.986  -3.498  -4.846  0.00  0.00    -0.291 OA
+BRANCH  10  12
+ATOM     12  C12 HVS C 401       5.809  -2.605  -3.069  0.00  0.00    +0.018 A 
+ATOM     13  C13 HVS C 401       6.399  -2.573  -1.803  0.00  0.00    +0.011 A 
+ATOM     14  C14 HVS C 401       6.172  -1.542  -0.910  0.00  0.00    +0.001 A 
+ATOM     15  C15 HVS C 401       5.342  -0.474  -1.216  0.00  0.00    +0.000 A 
+ATOM     16  C16 HVS C 401       4.743  -0.487  -2.475  0.00  0.00    +0.001 A 
+ATOM     17  C17 HVS C 401       4.967  -1.522  -3.381  0.00  0.00    +0.011 A 
+ENDBRANCH  10  12
+ENDBRANCH   1  10
+TORSDOF 5
+ENDMDL

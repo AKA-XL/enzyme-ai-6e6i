@@ -1,0 +1,3306 @@
+log started: Sun Nov 22 23:59:11 2026
+
+Log file: ./leap.log
+>> #
+>> # ----- leaprc for loading the ff14SB force field
+>> # ----- NOTE: this is designed for PDB format 3!
+>> #
+>> #	load atom type hybridizations
+>> #
+>> addAtomTypes {
+>> 	{ "H"   "H" "sp3" }
+>> 	{ "HO"  "H" "sp3" }
+>> 	{ "HS"  "H" "sp3" }
+>> 	{ "H1"  "H" "sp3" }
+>> 	{ "H2"  "H" "sp3" }
+>> 	{ "H3"  "H" "sp3" }
+>> 	{ "H4"  "H" "sp3" }
+>> 	{ "H5"  "H" "sp3" }
+>> 	{ "HW"  "H" "sp3" }
+>> 	{ "HC"  "H" "sp3" }
+>> 	{ "HA"  "H" "sp3" }
+>> 	{ "HP"  "H" "sp3" }
+>> 	{ "HZ"  "H" "sp3" }
+>> 	{ "OH"  "O" "sp3" }
+>> 	{ "OS"  "O" "sp3" }
+>> 	{ "O"   "O" "sp2" }
+>> 	{ "O2"  "O" "sp2" }
+>> 	{ "OP"  "O" "sp2" }
+>> 	{ "OW"  "O" "sp3" }
+>> 	{ "CT"  "C" "sp3" }
+>> 	{ "CX"  "C" "sp3" }
+>> 	{ "C8"  "C" "sp3" }
+>> 	{ "2C"  "C" "sp3" }
+>> 	{ "3C"  "C" "sp3" }
+>> 	{ "CH"  "C" "sp3" }
+>> 	{ "CS"  "C" "sp2" }
+>> 	{ "C"   "C" "sp2" }
+>> 	{ "CO"   "C" "sp2" }
+>> 	{ "C*"  "C" "sp2" }
+>> 	{ "CA"  "C" "sp2" }
+>> 	{ "CB"  "C" "sp2" }
+>> 	{ "CC"  "C" "sp2" }
+>> 	{ "CN"  "C" "sp2" }
+>> 	{ "CM"  "C" "sp2" }
+>> 	{ "CK"  "C" "sp2" }
+>> 	{ "CQ"  "C" "sp2" }
+>> 	{ "CD"  "C" "sp2" }
+>> 	{ "C5"  "C" "sp2" }
+>> 	{ "C4"  "C" "sp2" }
+>> 	{ "CP"  "C" "sp2" }
+>> 	{ "CI"  "C" "sp3" }
+>> 	{ "CJ"  "C" "sp2" }
+>> 	{ "CW"  "C" "sp2" }
+>> 	{ "CV"  "C" "sp2" }
+>> 	{ "CR"  "C" "sp2" }
+>> 	{ "CA"  "C" "sp2" }
+>> 	{ "CY"  "C" "sp2" }
+>> 	{ "C0"  "Ca" "sp3" }
+>> 	{ "MG"  "Mg" "sp3" }
+>> 	{ "N"   "N" "sp2" }
+>> 	{ "NA"  "N" "sp2" }
+>> 	{ "N2"  "N" "sp2" }
+>> 	{ "N*"  "N" "sp2" }
+>> 	{ "NP"  "N" "sp2" }
+>> 	{ "NQ"  "N" "sp2" }
+>> 	{ "NB"  "N" "sp2" }
+>> 	{ "NC"  "N" "sp2" }
+>> 	{ "NT"  "N" "sp3" }
+>> 	{ "NY"  "N" "sp2" }
+>> 	{ "N3"  "N" "sp3" }
+>> 	{ "S"   "S" "sp3" }
+>> 	{ "SH"  "S" "sp3" }
+>> 	{ "P"   "P" "sp3" }
+>> 	{ "LP"  ""  "sp3" }
+>> 	{ "EP"  ""  "sp3" }
+>> 	{ "F"   "F" "sp3" }
+>> 	{ "Cl"  "Cl" "sp3" }
+>> 	{ "Br"  "Br" "sp3" }
+>> 	{ "I"   "I"  "sp3" }
+>> }
+>> #
+>> #	Load the main parameter set.
+>> #
+>> parm10 = loadamberparams parm10.dat
+Loading parameters: /cvmfs/soft.computecanada.ca/easybuild/software/2023/x86-64-v3/MPI/gcc12/openmpi4/ambertools/25.0/dat/leap/parm/parm10.dat
+Reading title:
+PARM99 + frcmod.ff99SB + frcmod.parmbsc0 + OL3 for RNA
+>> frcmod14SB = loadamberparams frcmod.ff14SB
+Loading parameters: /cvmfs/soft.computecanada.ca/easybuild/software/2023/x86-64-v3/MPI/gcc12/openmpi4/ambertools/25.0/dat/leap/parm/frcmod.ff14SB
+Reading force field modification type file (frcmod)
+Reading title:
+ff14SB protein backbone and sidechain parameters
+>> #
+>> #	Load main chain and terminating amino acid libraries
+>> #
+>> loadOff amino12.lib
+Loading library: /cvmfs/soft.computecanada.ca/easybuild/software/2023/x86-64-v3/MPI/gcc12/openmpi4/ambertools/25.0/dat/leap/lib/amino12.lib
+Loading: ALA
+Loading: ARG
+Loading: ASH
+Loading: ASN
+Loading: ASP
+Loading: CYM
+Loading: CYS
+Loading: CYX
+Loading: GLH
+Loading: GLN
+Loading: GLU
+Loading: GLY
+Loading: HID
+Loading: HIE
+Loading: HIP
+Loading: HYP
+Loading: ILE
+Loading: LEU
+Loading: LYN
+Loading: LYS
+Loading: MET
+Loading: PHE
+Loading: PRO
+Loading: SER
+Loading: THR
+Loading: TRP
+Loading: TYR
+Loading: VAL
+>> loadOff aminoct12.lib
+Loading library: /cvmfs/soft.computecanada.ca/easybuild/software/2023/x86-64-v3/MPI/gcc12/openmpi4/ambertools/25.0/dat/leap/lib/aminoct12.lib
+Loading: CALA
+Loading: CARG
+Loading: CASN
+Loading: CASP
+Loading: CCYS
+Loading: CCYX
+Loading: CGLN
+Loading: CGLU
+Loading: CGLY
+Loading: CHID
+Loading: CHIE
+Loading: CHIP
+Loading: CHYP
+Loading: CILE
+Loading: CLEU
+Loading: CLYS
+Loading: CMET
+Loading: CPHE
+Loading: CPRO
+Loading: CSER
+Loading: CTHR
+Loading: CTRP
+Loading: CTYR
+Loading: CVAL
+Loading: NHE
+Loading: NME
+>> loadOff aminont12.lib
+Loading library: /cvmfs/soft.computecanada.ca/easybuild/software/2023/x86-64-v3/MPI/gcc12/openmpi4/ambertools/25.0/dat/leap/lib/aminont12.lib
+Loading: ACE
+Loading: NALA
+Loading: NARG
+Loading: NASN
+Loading: NASP
+Loading: NCYS
+Loading: NCYX
+Loading: NGLN
+Loading: NGLU
+Loading: NGLY
+Loading: NHID
+Loading: NHIE
+Loading: NHIP
+Loading: NILE
+Loading: NLEU
+Loading: NLYS
+Loading: NMET
+Loading: NPHE
+Loading: NPRO
+Loading: NSER
+Loading: NTHR
+Loading: NTRP
+Loading: NTYR
+Loading: NVAL
+>> 
+>> #
+>> #	Define the PDB name map for the amino acids
+>> #
+>> addPdbResMap {
+>>   { 0 "HYP" "HYP" } { 1 "HYP" "CHYP" }
+>>   { 0 "ALA" "NALA" } { 1 "ALA" "CALA" }
+>>   { 0 "ARG" "NARG" } { 1 "ARG" "CARG" }
+>>   { 0 "ASN" "NASN" } { 1 "ASN" "CASN" }
+>>   { 0 "ASP" "NASP" } { 1 "ASP" "CASP" }
+>>   { 0 "CYS" "NCYS" } { 1 "CYS" "CCYS" }
+>>   { 0 "CYX" "NCYX" } { 1 "CYX" "CCYX" }
+>>   { 0 "GLN" "NGLN" } { 1 "GLN" "CGLN" }
+>>   { 0 "GLU" "NGLU" } { 1 "GLU" "CGLU" }
+>>   { 0 "GLY" "NGLY" } { 1 "GLY" "CGLY" }
+>>   { 0 "HID" "NHID" } { 1 "HID" "CHID" }
+>>   { 0 "HIE" "NHIE" } { 1 "HIE" "CHIE" }
+>>   { 0 "HIP" "NHIP" } { 1 "HIP" "CHIP" }
+>>   { 0 "ILE" "NILE" } { 1 "ILE" "CILE" }
+>>   { 0 "LEU" "NLEU" } { 1 "LEU" "CLEU" }
+>>   { 0 "LYS" "NLYS" } { 1 "LYS" "CLYS" }
+>>   { 0 "MET" "NMET" } { 1 "MET" "CMET" }
+>>   { 0 "PHE" "NPHE" } { 1 "PHE" "CPHE" }
+>>   { 0 "PRO" "NPRO" } { 1 "PRO" "CPRO" }
+>>   { 0 "SER" "NSER" } { 1 "SER" "CSER" }
+>>   { 0 "THR" "NTHR" } { 1 "THR" "CTHR" }
+>>   { 0 "TRP" "NTRP" } { 1 "TRP" "CTRP" }
+>>   { 0 "TYR" "NTYR" } { 1 "TYR" "CTYR" }
+>>   { 0 "VAL" "NVAL" } { 1 "VAL" "CVAL" }
+>>   { 0 "HIS" "NHIS" } { 1 "HIS" "CHIS" }
+>> }
+>> 
+>> #
+>> # assume that most often proteins use HIE
+>> #
+>> NHIS = NHIE
+>> HIS = HIE
+>> CHIS = CHIE
+> 
+> source leaprc.gaff2
+----- Source: /cvmfs/soft.computecanada.ca/easybuild/software/2023/x86-64-v3/MPI/gcc12/openmpi4/ambertools/25.0/dat/leap/cmd/leaprc.gaff2
+----- Source of /cvmfs/soft.computecanada.ca/easybuild/software/2023/x86-64-v3/MPI/gcc12/openmpi4/ambertools/25.0/dat/leap/cmd/leaprc.gaff2 done
+>> logFile leap.log
+log started: Sun Nov 22 23:59:11 2026
+
+Log file: ./leap.log
+>> #
+>> # ----- leaprc for loading the general Amber Force field.
+>> #       This file is mostly for use with Antechamber
+>> #
+>> #	load atom type hybridizations
+>> #
+>> addAtomTypes {
+>> 	{ "h1"  "H" "sp3" }
+>> 	{ "h2"  "H" "sp3" }
+>> 	{ "h3"  "H" "sp3" }
+>> 	{ "h4"  "H" "sp3" }
+>> 	{ "h5"  "H" "sp3" }
+>> 	{ "ha"  "H" "sp3" }
+>> 	{ "hc"  "H" "sp3" }
+>> 	{ "hn"  "H" "sp3" }
+>> 	{ "ho"  "H" "sp3" }
+>> 	{ "hp"  "H" "sp3" }
+>> 	{ "hs"  "H" "sp3" }
+>> 	{ "hw"  "H" "sp3" }
+>> 	{ "hx"  "H" "sp3" }
+>> 	{ "o"  "O" "sp2" }
+>> 	{ "o2"  "O" "sp2" }
+>> 	{ "oh"  "O" "sp3" }
+>> 	{ "op"  "O" "sp3" }
+>> 	{ "oq"  "O" "sp3" }
+>> 	{ "os"  "O" "sp3" }
+>> 	{ "ow"  "O" "sp3" }
+>> 	{ "c"  "C" "sp2" }
+>> 	{ "c1"  "C" "sp2" }
+>> 	{ "c2"  "C" "sp2" }
+>> 	{ "c3"  "C" "sp3" }
+>> 	{ "c5"  "C" "sp3" }
+>> 	{ "c6"  "C" "sp3" }
+>> 	{ "ca"  "C" "sp2" }
+>> 	{ "cc"  "C" "sp2" }
+>> 	{ "cd"  "C" "sp2" }
+>> 	{ "ce"  "C" "sp2" }
+>> 	{ "cf"  "C" "sp2" }
+>> 	{ "cg"  "C" "sp2" }
+>> 	{ "ch"  "C" "sp2" }
+>> 	{ "cp"  "C" "sp2" }
+>> 	{ "cs"  "C" "sp2" }
+>> 	{ "cq"  "C" "sp2" }
+>> 	{ "cu"  "C" "sp2" }
+>> 	{ "cv"  "C" "sp2" }
+>> 	{ "cx"  "C" "sp2" }
+>> 	{ "cy"  "C" "sp2" }
+>> 	{ "cz"  "C" "sp2" }
+>> 	{ "n"   "N" "sp2" }
+>> 	{ "n1"  "N" "sp2" }
+>> 	{ "n2"  "N" "sp2" }
+>> 	{ "n3"  "N" "sp3" }
+>> 	{ "n4"  "N" "sp3" }
+>> 	{ "n5"  "N" "sp3" }
+>> 	{ "n6"  "N" "sp3" }
+>> 	{ "n7"  "N" "sp3" }
+>> 	{ "n8"  "N" "sp3" }
+>> 	{ "n9"  "N" "sp3" }
+>> 	{ "na"  "N" "sp2" }
+>> 	{ "nb"  "N" "sp2" }
+>> 	{ "nc"  "N" "sp2" }
+>> 	{ "nd"  "N" "sp2" }
+>> 	{ "ne"  "N" "sp2" }
+>> 	{ "nf"  "N" "sp2" }
+>> 	{ "nh"  "N" "sp2" }
+>> 	{ "ni"  "N" "sp2" }
+>> 	{ "nj"  "N" "sp2" }
+>> 	{ "nk"  "N" "sp3" }
+>> 	{ "nl"  "N" "sp3" }
+>> 	{ "nm"  "N" "sp2" }
+>> 	{ "nn"  "N" "sp2" }
+>> 	{ "no"  "N" "sp2" }
+>> 	{ "np"  "N" "sp3" }
+>> 	{ "nq"  "N" "sp3" }
+>> 	{ "ns"  "N" "sp2" }
+>> 	{ "nt"  "N" "sp2" }
+>> 	{ "nu"  "N" "sp2" }
+>> 	{ "nv"  "N" "sp2" }
+>> 	{ "nx"  "N" "sp3" }
+>> 	{ "ny"  "N" "sp3" }
+>> 	{ "nz"  "N" "sp3" }
+>> 	{ "n+"  "N" "sp3" }
+>> 	{ "s"   "S" "sp2" }
+>> 	{ "s2"   "S" "sp2" }
+>> 	{ "s3"   "S" "sp3" }
+>> 	{ "s4"   "S" "sp3" }
+>> 	{ "s6"   "S" "sp3" }
+>> 	{ "sh"   "S" "sp3" }
+>> 	{ "sp"   "S" "sp3" }
+>> 	{ "sq"   "S" "sp3" }
+>> 	{ "ss"   "S" "sp3" }
+>> 	{ "sx"   "S" "sp3" }
+>> 	{ "sy"   "S" "sp3" }
+>> 	{ "p2"   "P" "sp2" }
+>> 	{ "p3"   "P" "sp3" }
+>> 	{ "p4"   "P" "sp3" }
+>> 	{ "p5"   "P" "sp3" }
+>> 	{ "pb"   "P" "sp3" }
+>> 	{ "pc"   "P" "sp3" }
+>> 	{ "pd"   "P" "sp3" }
+>> 	{ "pe"   "P" "sp3" }
+>> 	{ "pf"   "P" "sp3" }
+>> 	{ "px"   "P" "sp3" }
+>> 	{ "py"   "P" "sp3" }
+>> 	{ "f"   "F" "sp3" }
+>> 	{ "cl"  "Cl" "sp3" }
+>> 	{ "br"  "Br" "sp3" }
+>> 	{ "i"   "I"  "sp3" }
+>> }
+>> #
+>> #	Load the general force field parameter set.
+>> #
+>> gaff = loadamberparams gaff2.dat
+Loading parameters: /cvmfs/soft.computecanada.ca/easybuild/software/2023/x86-64-v3/MPI/gcc12/openmpi4/ambertools/25.0/dat/leap/parm/gaff2.dat
+Reading title:
+AMBER General Force Field for organic molecules (Version 2.2.20, March 2021)
+> 
+> source leaprc.water.tip3p
+----- Source: /cvmfs/soft.computecanada.ca/easybuild/software/2023/x86-64-v3/MPI/gcc12/openmpi4/ambertools/25.0/dat/leap/cmd/leaprc.water.tip3p
+----- Source of /cvmfs/soft.computecanada.ca/easybuild/software/2023/x86-64-v3/MPI/gcc12/openmpi4/ambertools/25.0/dat/leap/cmd/leaprc.water.tip3p done
+>> #
+>> #       Load water and ions for TIP3P + Li/Merz monovalent ions 
+>> #       + Joung-Chetham monovalent ions
+>> #       + Li/Merz highly charged ions (+2 to +4, 12-6 normal usage set)
+>> #
+>> #       Note: the Li/Merz monovalent set is loaded only to get Tl+,
+>> #          Cu+, Ag+ NH4+, H3O+.  Since we load Joung-Cheatham second,
+>> #          the alkali halide parameters come from the Joung-Cheatham set
+>> #
+>> addAtomTypes {
+>> 	{ "HW"  "H" "sp3" }
+>> 	{ "OW"  "O" "sp3" }
+>> 	{ "F-"   "F" "sp3" }
+>> 	{ "Cl-"  "Cl" "sp3" }
+>> 	{ "Br-"  "Br" "sp3" }
+>> 	{ "I-"   "I"  "sp3" }
+>> 	{ "Li+"  "Li"  "sp3" }
+>> 	{ "Na+"  "Na"  "sp3" }
+>> 	{ "K+"  "K"  "sp3" }
+>> 	{ "Rb+"  "Rb"  "sp3" }
+>> 	{ "Cs+"  "Cs"  "sp3" }
+>> 	{ "Mg+"  "Mg"  "sp3" }
+>>     { "Tl+"  "Tl"  "sp3" }
+>>     { "Cu+"  "Cu"  "sp3" }
+>>     { "Ag+"  "Ag"  "sp3" }
+>>     { "NH4+"  "N"  "sp3" }
+>>     { "H3O+"  "O"  "sp3" }
+>>     { "Be2+" "Be"  "sp3" }
+>>     { "Cu2+" "Cu"  "sp3" }
+>>     { "Ni2+" "Ni"  "sp3" }
+>>     { "Pt2+" "Pt"  "sp3" }
+>>     { "Zn2+" "Zn"  "sp3" }
+>>     { "Co2+" "Co"  "sp3" }
+>>     { "Pd2+" "Pd"  "sp3" }
+>>     { "Ag2+" "Ag"  "sp3" }
+>>     { "Cr2+" "Cr"  "sp3" }
+>>     { "Fe2+" "Fe"  "sp3" }
+>>     { "Mg2+" "Mg"  "sp3" }
+>>     { "V2+"  "V"   "sp3" }
+>>     { "Mn2+" "Mn"  "sp3" }
+>>     { "Hg2+" "Hg"  "sp3" }
+>>     { "Cd2+" "Cd"  "sp3" }
+>>     { "Yb2+" "Yb"  "sp3" }
+>>     { "Ca2+" "Ca"  "sp3" }
+>>     { "Sn2+" "Sn"  "sp3" }
+>>     { "Pb2+" "Pb"  "sp3" }
+>>     { "Eu2+" "Eu"  "sp3" }
+>>     { "Sr2+" "Sr"  "sp3" }
+>>     { "Sm2+" "Sm"  "sp3" }
+>>     { "Ba2+" "Ba"  "sp3" }
+>>     { "Ra2+" "Ra"  "sp3" }
+>>     { "Al3+" "Al"  "sp3" }
+>>     { "Fe3+" "Fe"  "sp3" }
+>>     { "Cr3+" "Cr"  "sp3" }
+>>     { "In3+" "In"  "sp3" }
+>>     { "Tl3+" "Tl"  "sp3" }
+>>     { "Y3+"  "Y"   "sp3" }
+>>     { "La3+" "La"  "sp3" }
+>>     { "Ce3+" "Ce"  "sp3" }
+>>     { "Pr3+" "Pr"  "sp3" }
+>>     { "Nd3+" "Nd"  "sp3" }
+>>     { "Sm3+" "Sm"  "sp3" }
+>>     { "Eu3+" "Eu"  "sp3" }
+>>     { "Gd3+" "Gd"  "sp3" }
+>>     { "Tb3+" "Tb"  "sp3" }
+>>     { "Dy3+" "Dy"  "sp3" }
+>>     { "Er3+" "Er"  "sp3" }
+>>     { "Tm3+" "Tm"  "sp3" }
+>>     { "Lu3+" "Lu"  "sp3" }
+>>     { "Hf4+" "Hf"  "sp3" }
+>>     { "Zr4+" "Zr"  "sp3" }
+>>     { "Ce4+" "Ce"  "sp3" }
+>>     { "U4+"  "U"   "sp3" }
+>>     { "Pu4+" "Pu"  "sp3" }
+>>     { "Th4+" "Th"  "sp3" }
+>> }
+>> loadOff atomic_ions.lib
+Loading library: /cvmfs/soft.computecanada.ca/easybuild/software/2023/x86-64-v3/MPI/gcc12/openmpi4/ambertools/25.0/dat/leap/lib/atomic_ions.lib
+Loading: AG
+Loading: AL
+Loading: Ag
+Loading: BA
+Loading: BR
+Loading: Be
+Loading: CA
+Loading: CD
+Loading: CE
+Loading: CL
+Loading: CO
+Loading: CR
+Loading: CS
+Loading: CU
+Loading: CU1
+Loading: Ce
+Loading: Cl-
+Loading: Cr
+Loading: Dy
+Loading: EU
+Loading: EU3
+Loading: Er
+Loading: F
+Loading: FE
+Loading: FE2
+Loading: GD3
+Loading: H3O+
+Loading: HE+
+Loading: HG
+Loading: HZ+
+Loading: Hf
+Loading: IN
+Loading: IOD
+Loading: K
+Loading: K+
+Loading: LA
+Loading: LI
+Loading: LU
+Loading: MG
+Loading: MN
+Loading: NA
+Loading: NH4
+Loading: NI
+Loading: Na+
+Loading: Nd
+Loading: PB
+Loading: PD
+Loading: PR
+Loading: PT
+Loading: Pu
+Loading: RB
+Loading: Ra
+Loading: SM
+Loading: SR
+Loading: Sm
+Loading: Sn
+Loading: TB
+Loading: TL
+Loading: Th
+Loading: Tl
+Loading: Tm
+Loading: U4+
+Loading: V2+
+Loading: Y
+Loading: YB2
+Loading: ZN
+Loading: Zr
+>> loadOff solvents.lib
+Loading library: /cvmfs/soft.computecanada.ca/easybuild/software/2023/x86-64-v3/MPI/gcc12/openmpi4/ambertools/25.0/dat/leap/lib/solvents.lib
+Loading: CHCL3BOX
+Loading: DC4
+Loading: FB3
+Loading: FB3BOX
+Loading: FB4
+Loading: FB4BOX
+Loading: MEOHBOX
+Loading: NMABOX
+Loading: O3P
+Loading: OP3
+Loading: OPC
+Loading: OPC3BOX
+Loading: OPC3POLBOX
+Loading: OPCBOX
+Loading: PL3
+Loading: POL3BOX
+Loading: QSPCFWBOX
+Loading: SPC
+Loading: SPCBOX
+Loading: SPCFWBOX
+Loading: SPF
+Loading: SPG
+Loading: T4E
+Loading: TIP3PBOX
+Loading: TIP3PFBOX
+Loading: TIP4PBOX
+Loading: TIP4PEWBOX
+Loading: TIP5PBOX
+Loading: TP3
+Loading: TP4
+Loading: TP5
+Loading: TPF
+>> HOH = TP3
+>> WAT = TP3
+>> loadAmberParams frcmod.tip3p
+Loading parameters: /cvmfs/soft.computecanada.ca/easybuild/software/2023/x86-64-v3/MPI/gcc12/openmpi4/ambertools/25.0/dat/leap/parm/frcmod.tip3p
+Reading force field modification type file (frcmod)
+Reading title:
+This is the additional/replacement parameter set for TIP3P water
+>> loadAmberParams frcmod.ions1lm_126_tip3p
+Loading parameters: /cvmfs/soft.computecanada.ca/easybuild/software/2023/x86-64-v3/MPI/gcc12/openmpi4/ambertools/25.0/dat/leap/parm/frcmod.ions1lm_126_tip3p
+Reading force field modification type file (frcmod)
+Reading title:
+Li/Merz ion parameters of monovalent ions for TIP3P water model (12-6 normal usage set)
+>> loadAmberParams frcmod.ionsjc_tip3p
+Loading parameters: /cvmfs/soft.computecanada.ca/easybuild/software/2023/x86-64-v3/MPI/gcc12/openmpi4/ambertools/25.0/dat/leap/parm/frcmod.ionsjc_tip3p
+Reading force field modification type file (frcmod)
+Reading title:
+Monovalent ion parameters for Ewald and TIP3P water from Joung & Cheatham JPCB (2008)
+>> loadAmberParams frcmod.ions234lm_126_tip3p
+Loading parameters: /cvmfs/soft.computecanada.ca/easybuild/software/2023/x86-64-v3/MPI/gcc12/openmpi4/ambertools/25.0/dat/leap/parm/frcmod.ions234lm_126_tip3p
+Reading force field modification type file (frcmod)
+Reading title:
+Li/Merz ion parameters of divalent to tetravalent ions for TIP3P water model (12-6 normal usage set)
+>> 
+> 
+> 
+> loadamberparams /global/home/hpc4763/RFdiffusion2/namd_md/toppar/tsa_keto/tsa_keto_gaff2.frcmod
+Loading parameters: /global/home/hpc4763/RFdiffusion2/namd_md/toppar/tsa_keto/tsa_keto_gaff2.frcmod
+Reading force field modification type file (frcmod)
+Reading title:
+Remark line goes here
+> TSA = loadmol2   /global/home/hpc4763/RFdiffusion2/namd_md/toppar/tsa_keto/tsa_keto_site.mol2
+Loading Mol2 file: /global/home/hpc4763/RFdiffusion2/namd_md/toppar/tsa_keto/tsa_keto_site.mol2
+Reading MOLECULE named TSA
+> 
+> prot = loadpdb /global/home/hpc4763/RFdiffusion2/namd_md/systems/6E6I_T100_d0_s3_gaff2/chain_A_amber.pdb
+Loading PDB file: /global/home/hpc4763/RFdiffusion2/namd_md/systems/6E6I_T100_d0_s3_gaff2/chain_A_amber.pdb
+Matching PDB residue names to LEaP variables.
+Mapped residue MET, term: Terminal/beginning, seq. number: 0 to: NMET.
+Mapped residue LEU, term: Terminal/last, seq. number: 241 to: CLEU.
+  Added missing heavy atom: .R<CLEU 242>.A<OXT 20>
+  total atoms in file: 1698
+  Leap added 1756 missing atoms according to residue templates:
+       1 Heavy
+       1755 H / lone pairs
+> zn   = loadpdb /global/home/hpc4763/RFdiffusion2/namd_md/systems/6E6I_T100_d0_s3_keto_h10/chain_A_zn_h10.pdb
+Loading PDB file: /global/home/hpc4763/RFdiffusion2/namd_md/systems/6E6I_T100_d0_s3_keto_h10/chain_A_zn_h10.pdb
+Matching PDB residue names to LEaP variables.
+  total atoms in file: 1
+> 
+> system = combine { prot TSA zn }
+  Sequence: default_name
+  Sequence: TSA
+  Sequence: default_name
+> 
+> charge system
+Total unperturbed charge:   0.001000
+Total perturbed charge:     0.001000
+> 
+> solvatebox system TIP3PBOX 12.0
+  Solute vdw bounding box:              36.725 59.310 46.791
+  Total bounding box for atom centers:  60.725 83.310 70.791
+  Solvent unit box:                     18.774 18.774 18.774
+The number of boxes:  x= 4  y= 5  z= 4
+  Total vdw box size:                   63.450 86.657 73.748 angstroms.
+  Volume: 405492.921 A^3 
+  Total mass 199367.078 amu,  Density 0.816 g/cc
+  Added 9710 residues.
+> 
+> addIons system Na+ 0
+
+/cvmfs/soft.computecanada.ca/easybuild/software/2023/x86-64-v3/MPI/gcc12/openmpi4/ambertools/25.0/bin/teLeap: Warning!
+addIons: 1st Ion & target unit have charges of the same sign:
+     unit charge = 0.001; ion1 charge = 1;
+     can't neutralize.
+> addIons system Cl- 0
+ 0.001000 0 1 0
+0 Cl- ion required to neutralize.
+Adding 0 counter ions to "system" using 1A grid
+> addIonsRand system Na+ 14 Cl- 14
+Adding 28 counter ions to "system". 9682 solvent molecules will remain.
+0: Placed Na+ in system at (1.73, 34.80, -2.87).
+Placed Cl- in system at (-12.48, -1.30, -24.03).
+0: Placed Na+ in system at (12.99, 38.15, -16.33).
+Placed Cl- in system at (-8.47, 19.84, -27.98).
+0: Placed Na+ in system at (-18.05, 2.39, -26.53).
+Placed Cl- in system at (4.32, 1.38, 29.22).
+0: Placed Na+ in system at (-26.37, -3.67, -30.59).
+Placed Cl- in system at (2.18, 19.12, -25.55).
+0: Placed Na+ in system at (-18.70, 33.61, 32.08).
+Placed Cl- in system at (-17.91, -38.01, 1.29).
+0: Placed Na+ in system at (-6.63, -26.24, -2.62).
+Placed Cl- in system at (22.33, -38.80, 1.85).
+0: Placed Na+ in system at (-16.54, -8.47, 29.03).
+Placed Cl- in system at (-17.69, 19.34, -1.69).
+0: Placed Na+ in system at (-23.22, -32.07, 27.12).
+Placed Cl- in system at (26.80, 19.70, 24.19).
+0: Placed Na+ in system at (27.50, -14.86, -31.75).
+Placed Cl- in system at (-28.14, -10.50, -26.71).
+0: Placed Na+ in system at (6.67, 26.16, 10.02).
+Placed Cl- in system at (8.51, -37.89, 29.98).
+0: Placed Na+ in system at (13.95, -30.10, 29.26).
+Placed Cl- in system at (22.38, -33.76, 19.68).
+0: Placed Na+ in system at (0.41, -21.91, 19.16).
+Placed Cl- in system at (2.90, 33.77, 20.08).
+0: Placed Na+ in system at (24.33, 37.54, -20.00).
+Placed Cl- in system at (21.33, 15.62, 29.29).
+0: Placed Na+ in system at (0.36, -40.38, 22.17).
+Placed Cl- in system at (-17.99, 3.43, -23.99).
+> 
+> saveamberparm system system.prmtop system.inpcrd
+Checking Unit.
+Building topology.
+Building atom parameters.
+Building bond parameters.
+Building angle parameters.
+Building proper torsion parameters.
+Building improper torsion parameters.
+ total 664 improper torsions applied
+Building H-Bond parameters.
+Incorporating Non-Bonded adjustments.
+Not Marking per-residue atom chain types.
+Marking per-residue atom chain types.
+  (Residues lacking connect0/connect1 - 
+   these don't have chain types marked:
+
+	res	total affected
+
+	CLEU	1
+	NMET	1
+	TSA	1
+	WAT	9682
+  )
+ (no restraints)
+> savepdb       system system.pdb
+Writing pdb file: system.pdb
+   printing CRYST1 record to PDB file with box info
+
+/cvmfs/soft.computecanada.ca/easybuild/software/2023/x86-64-v3/MPI/gcc12/openmpi4/ambertools/25.0/bin/teLeap: Warning!
+ Converting N-terminal residue name to PDB format: NMET -> MET
+
+/cvmfs/soft.computecanada.ca/easybuild/software/2023/x86-64-v3/MPI/gcc12/openmpi4/ambertools/25.0/bin/teLeap: Warning!
+ Converting C-terminal residue name to PDB format: CLEU -> LEU
+> 
+> check system
+Checking 'system'....
+
+/cvmfs/soft.computecanada.ca/easybuild/software/2023/x86-64-v3/MPI/gcc12/openmpi4/ambertools/25.0/bin/teLeap: Warning!
+Close contact of 0.457 angstroms between nonbonded atoms CA and HB2
+-------  .R<CLEU 242>.A<CA 3> and .R<CLEU 242>.A<HB2 6>
+
+/cvmfs/soft.computecanada.ca/easybuild/software/2023/x86-64-v3/MPI/gcc12/openmpi4/ambertools/25.0/bin/teLeap: Warning!
+Close contact of 1.288 angstroms between nonbonded atoms HA and HB2
+-------  .R<CLEU 242>.A<HA 4> and .R<CLEU 242>.A<HB2 6>
+
+/cvmfs/soft.computecanada.ca/easybuild/software/2023/x86-64-v3/MPI/gcc12/openmpi4/ambertools/25.0/bin/teLeap: Warning!
+Close contact of 0.442 angstroms between nonbonded atoms HG and CD2
+-------  .R<CLEU 242>.A<HG 9> and .R<CLEU 242>.A<CD2 14>
+
+/cvmfs/soft.computecanada.ca/easybuild/software/2023/x86-64-v3/MPI/gcc12/openmpi4/ambertools/25.0/bin/teLeap: Warning!
+Close contact of 1.268 angstroms between nonbonded atoms HG and HD21
+-------  .R<CLEU 242>.A<HG 9> and .R<CLEU 242>.A<HD21 15>
+
+/cvmfs/soft.computecanada.ca/easybuild/software/2023/x86-64-v3/MPI/gcc12/openmpi4/ambertools/25.0/bin/teLeap: Warning!
+Close contact of 1.326 angstroms between nonbonded atoms HG and HD22
+-------  .R<CLEU 242>.A<HG 9> and .R<CLEU 242>.A<HD22 16>
+
+/cvmfs/soft.computecanada.ca/easybuild/software/2023/x86-64-v3/MPI/gcc12/openmpi4/ambertools/25.0/bin/teLeap: Warning!
+Close contact of 1.321 angstroms between nonbonded atoms HG and HD23
+-------  .R<CLEU 242>.A<HG 9> and .R<CLEU 242>.A<HD23 17>
+
+/cvmfs/soft.computecanada.ca/easybuild/software/2023/x86-64-v3/MPI/gcc12/openmpi4/ambertools/25.0/bin/teLeap: Warning!
+Close contact of 1.292 angstroms between nonbonded atoms HB3 and HG12
+-------  .R<ALA 237>.A<HB3 8> and .R<VAL 207>.A<HG12 9>
+
+/cvmfs/soft.computecanada.ca/easybuild/software/2023/x86-64-v3/MPI/gcc12/openmpi4/ambertools/25.0/bin/teLeap: Warning!
+Close contact of 0.459 angstroms between nonbonded atoms CA and HB2
+-------  .R<LEU 235>.A<CA 3> and .R<LEU 235>.A<HB2 6>
+
+/cvmfs/soft.computecanada.ca/easybuild/software/2023/x86-64-v3/MPI/gcc12/openmpi4/ambertools/25.0/bin/teLeap: Warning!
+Close contact of 1.288 angstroms between nonbonded atoms HA and HB2
+-------  .R<LEU 235>.A<HA 4> and .R<LEU 235>.A<HB2 6>
+
+/cvmfs/soft.computecanada.ca/easybuild/software/2023/x86-64-v3/MPI/gcc12/openmpi4/ambertools/25.0/bin/teLeap: Warning!
+Close contact of 0.437 angstroms between nonbonded atoms HG and CD2
+-------  .R<LEU 235>.A<HG 9> and .R<LEU 235>.A<CD2 14>
+
+/cvmfs/soft.computecanada.ca/easybuild/software/2023/x86-64-v3/MPI/gcc12/openmpi4/ambertools/25.0/bin/teLeap: Warning!
+Close contact of 1.257 angstroms between nonbonded atoms HG and HD21
+-------  .R<LEU 235>.A<HG 9> and .R<LEU 235>.A<HD21 15>
+
+/cvmfs/soft.computecanada.ca/easybuild/software/2023/x86-64-v3/MPI/gcc12/openmpi4/ambertools/25.0/bin/teLeap: Warning!
+Close contact of 1.324 angstroms between nonbonded atoms HG and HD22
+-------  .R<LEU 235>.A<HG 9> and .R<LEU 235>.A<HD22 16>
+
+/cvmfs/soft.computecanada.ca/easybuild/software/2023/x86-64-v3/MPI/gcc12/openmpi4/ambertools/25.0/bin/teLeap: Warning!
+Close contact of 1.321 angstroms between nonbonded atoms HG and HD23
+-------  .R<LEU 235>.A<HG 9> and .R<LEU 235>.A<HD23 17>
+
+/cvmfs/soft.computecanada.ca/easybuild/software/2023/x86-64-v3/MPI/gcc12/openmpi4/ambertools/25.0/bin/teLeap: Warning!
+Close contact of 1.434 angstroms between nonbonded atoms OD2 and HD2
+-------  .R<ASP 229>.A<OD2 10> and .R<PRO 210>.A<HD2 3>
+
+/cvmfs/soft.computecanada.ca/easybuild/software/2023/x86-64-v3/MPI/gcc12/openmpi4/ambertools/25.0/bin/teLeap: Warning!
+Close contact of 1.488 angstroms between nonbonded atoms OD2 and HB2
+-------  .R<ASP 229>.A<OD2 10> and .R<HID 209>.A<HB2 6>
+
+/cvmfs/soft.computecanada.ca/easybuild/software/2023/x86-64-v3/MPI/gcc12/openmpi4/ambertools/25.0/bin/teLeap: Warning!
+Close contact of 0.435 angstroms between nonbonded atoms HA and C
+-------  .R<VAL 225>.A<HA 4> and .R<VAL 225>.A<C 15>
+
+/cvmfs/soft.computecanada.ca/easybuild/software/2023/x86-64-v3/MPI/gcc12/openmpi4/ambertools/25.0/bin/teLeap: Warning!
+Close contact of 0.441 angstroms between nonbonded atoms HB and CG2
+-------  .R<VAL 225>.A<HB 6> and .R<VAL 225>.A<CG2 11>
+
+/cvmfs/soft.computecanada.ca/easybuild/software/2023/x86-64-v3/MPI/gcc12/openmpi4/ambertools/25.0/bin/teLeap: Warning!
+Close contact of 1.254 angstroms between nonbonded atoms HB and HG21
+-------  .R<VAL 225>.A<HB 6> and .R<VAL 225>.A<HG21 12>
+
+/cvmfs/soft.computecanada.ca/easybuild/software/2023/x86-64-v3/MPI/gcc12/openmpi4/ambertools/25.0/bin/teLeap: Warning!
+Close contact of 1.336 angstroms between nonbonded atoms HB and HG22
+-------  .R<VAL 225>.A<HB 6> and .R<VAL 225>.A<HG22 13>
+
+/cvmfs/soft.computecanada.ca/easybuild/software/2023/x86-64-v3/MPI/gcc12/openmpi4/ambertools/25.0/bin/teLeap: Warning!
+Close contact of 1.320 angstroms between nonbonded atoms HB and HG23
+-------  .R<VAL 225>.A<HB 6> and .R<VAL 225>.A<HG23 14>
+
+/cvmfs/soft.computecanada.ca/easybuild/software/2023/x86-64-v3/MPI/gcc12/openmpi4/ambertools/25.0/bin/teLeap: Warning!
+Close contact of 0.447 angstroms between nonbonded atoms HA and C
+-------  .R<VAL 221>.A<HA 4> and .R<VAL 221>.A<C 15>
+
+/cvmfs/soft.computecanada.ca/easybuild/software/2023/x86-64-v3/MPI/gcc12/openmpi4/ambertools/25.0/bin/teLeap: Warning!
+Close contact of 0.450 angstroms between nonbonded atoms HB and CG2
+-------  .R<VAL 221>.A<HB 6> and .R<VAL 221>.A<CG2 11>
+
+/cvmfs/soft.computecanada.ca/easybuild/software/2023/x86-64-v3/MPI/gcc12/openmpi4/ambertools/25.0/bin/teLeap: Warning!
+Close contact of 1.245 angstroms between nonbonded atoms HB and HG21
+-------  .R<VAL 221>.A<HB 6> and .R<VAL 221>.A<HG21 12>
+
+/cvmfs/soft.computecanada.ca/easybuild/software/2023/x86-64-v3/MPI/gcc12/openmpi4/ambertools/25.0/bin/teLeap: Warning!
+Close contact of 1.341 angstroms between nonbonded atoms HB and HG22
+-------  .R<VAL 221>.A<HB 6> and .R<VAL 221>.A<HG22 13>
+
+/cvmfs/soft.computecanada.ca/easybuild/software/2023/x86-64-v3/MPI/gcc12/openmpi4/ambertools/25.0/bin/teLeap: Warning!
+Close contact of 1.338 angstroms between nonbonded atoms HB and HG23
+-------  .R<VAL 221>.A<HB 6> and .R<VAL 221>.A<HG23 14>
+
+/cvmfs/soft.computecanada.ca/easybuild/software/2023/x86-64-v3/MPI/gcc12/openmpi4/ambertools/25.0/bin/teLeap: Warning!
+Close contact of 1.458 angstroms between nonbonded atoms H and HZ3
+-------  .R<VAL 215>.A<H 2> and .R<LYS 165>.A<HZ3 20>
+
+/cvmfs/soft.computecanada.ca/easybuild/software/2023/x86-64-v3/MPI/gcc12/openmpi4/ambertools/25.0/bin/teLeap: Warning!
+Close contact of 0.430 angstroms between nonbonded atoms HA and C
+-------  .R<VAL 213>.A<HA 4> and .R<VAL 213>.A<C 15>
+
+/cvmfs/soft.computecanada.ca/easybuild/software/2023/x86-64-v3/MPI/gcc12/openmpi4/ambertools/25.0/bin/teLeap: Warning!
+Close contact of 0.441 angstroms between nonbonded atoms HB and CG2
+-------  .R<VAL 213>.A<HB 6> and .R<VAL 213>.A<CG2 11>
+
+/cvmfs/soft.computecanada.ca/easybuild/software/2023/x86-64-v3/MPI/gcc12/openmpi4/ambertools/25.0/bin/teLeap: Warning!
+Close contact of 1.251 angstroms between nonbonded atoms HB and HG21
+-------  .R<VAL 213>.A<HB 6> and .R<VAL 213>.A<HG21 12>
+
+/cvmfs/soft.computecanada.ca/easybuild/software/2023/x86-64-v3/MPI/gcc12/openmpi4/ambertools/25.0/bin/teLeap: Warning!
+Close contact of 1.323 angstroms between nonbonded atoms HB and HG22
+-------  .R<VAL 213>.A<HB 6> and .R<VAL 213>.A<HG22 13>
+
+/cvmfs/soft.computecanada.ca/easybuild/software/2023/x86-64-v3/MPI/gcc12/openmpi4/ambertools/25.0/bin/teLeap: Warning!
+Close contact of 1.336 angstroms between nonbonded atoms HB and HG23
+-------  .R<VAL 213>.A<HB 6> and .R<VAL 213>.A<HG23 14>
+
+/cvmfs/soft.computecanada.ca/easybuild/software/2023/x86-64-v3/MPI/gcc12/openmpi4/ambertools/25.0/bin/teLeap: Warning!
+Close contact of 1.044 angstroms between nonbonded atoms HA3 and HD2
+-------  .R<GLY 212>.A<HA3 5> and .R<LYS 165>.A<HD2 12>
+
+/cvmfs/soft.computecanada.ca/easybuild/software/2023/x86-64-v3/MPI/gcc12/openmpi4/ambertools/25.0/bin/teLeap: Warning!
+Close contact of 1.498 angstroms between nonbonded atoms N and HA
+-------  .R<THR 208>.A<N 1> and .R<VAL 207>.A<HA 4>
+
+/cvmfs/soft.computecanada.ca/easybuild/software/2023/x86-64-v3/MPI/gcc12/openmpi4/ambertools/25.0/bin/teLeap: Warning!
+Close contact of 0.440 angstroms between nonbonded atoms HA and C
+-------  .R<VAL 207>.A<HA 4> and .R<VAL 207>.A<C 15>
+
+/cvmfs/soft.computecanada.ca/easybuild/software/2023/x86-64-v3/MPI/gcc12/openmpi4/ambertools/25.0/bin/teLeap: Warning!
+Close contact of 0.443 angstroms between nonbonded atoms HB and CG2
+-------  .R<VAL 207>.A<HB 6> and .R<VAL 207>.A<CG2 11>
+
+/cvmfs/soft.computecanada.ca/easybuild/software/2023/x86-64-v3/MPI/gcc12/openmpi4/ambertools/25.0/bin/teLeap: Warning!
+Close contact of 1.244 angstroms between nonbonded atoms HB and HG21
+-------  .R<VAL 207>.A<HB 6> and .R<VAL 207>.A<HG21 12>
+
+/cvmfs/soft.computecanada.ca/easybuild/software/2023/x86-64-v3/MPI/gcc12/openmpi4/ambertools/25.0/bin/teLeap: Warning!
+Close contact of 1.333 angstroms between nonbonded atoms HB and HG22
+-------  .R<VAL 207>.A<HB 6> and .R<VAL 207>.A<HG22 13>
+
+/cvmfs/soft.computecanada.ca/easybuild/software/2023/x86-64-v3/MPI/gcc12/openmpi4/ambertools/25.0/bin/teLeap: Warning!
+Close contact of 1.335 angstroms between nonbonded atoms HB and HG23
+-------  .R<VAL 207>.A<HB 6> and .R<VAL 207>.A<HG23 14>
+
+/cvmfs/soft.computecanada.ca/easybuild/software/2023/x86-64-v3/MPI/gcc12/openmpi4/ambertools/25.0/bin/teLeap: Warning!
+Close contact of 0.420 angstroms between nonbonded atoms HA and C
+-------  .R<VAL 206>.A<HA 4> and .R<VAL 206>.A<C 15>
+
+/cvmfs/soft.computecanada.ca/easybuild/software/2023/x86-64-v3/MPI/gcc12/openmpi4/ambertools/25.0/bin/teLeap: Warning!
+Close contact of 1.494 angstroms between nonbonded atoms HA and O
+-------  .R<VAL 206>.A<HA 4> and .R<VAL 206>.A<O 16>
+
+/cvmfs/soft.computecanada.ca/easybuild/software/2023/x86-64-v3/MPI/gcc12/openmpi4/ambertools/25.0/bin/teLeap: Warning!
+Close contact of 0.440 angstroms between nonbonded atoms HB and CG2
+-------  .R<VAL 206>.A<HB 6> and .R<VAL 206>.A<CG2 11>
+
+/cvmfs/soft.computecanada.ca/easybuild/software/2023/x86-64-v3/MPI/gcc12/openmpi4/ambertools/25.0/bin/teLeap: Warning!
+Close contact of 1.269 angstroms between nonbonded atoms HB and HG21
+-------  .R<VAL 206>.A<HB 6> and .R<VAL 206>.A<HG21 12>
+
+/cvmfs/soft.computecanada.ca/easybuild/software/2023/x86-64-v3/MPI/gcc12/openmpi4/ambertools/25.0/bin/teLeap: Warning!
+Close contact of 1.317 angstroms between nonbonded atoms HB and HG22
+-------  .R<VAL 206>.A<HB 6> and .R<VAL 206>.A<HG22 13>
+
+/cvmfs/soft.computecanada.ca/easybuild/software/2023/x86-64-v3/MPI/gcc12/openmpi4/ambertools/25.0/bin/teLeap: Warning!
+Close contact of 1.326 angstroms between nonbonded atoms HB and HG23
+-------  .R<VAL 206>.A<HB 6> and .R<VAL 206>.A<HG23 14>
+
+/cvmfs/soft.computecanada.ca/easybuild/software/2023/x86-64-v3/MPI/gcc12/openmpi4/ambertools/25.0/bin/teLeap: Warning!
+Close contact of 0.465 angstroms between nonbonded atoms CA and HB2
+-------  .R<LEU 202>.A<CA 3> and .R<LEU 202>.A<HB2 6>
+
+/cvmfs/soft.computecanada.ca/easybuild/software/2023/x86-64-v3/MPI/gcc12/openmpi4/ambertools/25.0/bin/teLeap: Warning!
+Close contact of 1.308 angstroms between nonbonded atoms HA and HB2
+-------  .R<LEU 202>.A<HA 4> and .R<LEU 202>.A<HB2 6>
+
+/cvmfs/soft.computecanada.ca/easybuild/software/2023/x86-64-v3/MPI/gcc12/openmpi4/ambertools/25.0/bin/teLeap: Warning!
+Close contact of 0.434 angstroms between nonbonded atoms HG and CD2
+-------  .R<LEU 202>.A<HG 9> and .R<LEU 202>.A<CD2 14>
+
+/cvmfs/soft.computecanada.ca/easybuild/software/2023/x86-64-v3/MPI/gcc12/openmpi4/ambertools/25.0/bin/teLeap: Warning!
+Close contact of 1.238 angstroms between nonbonded atoms HG and HD21
+-------  .R<LEU 202>.A<HG 9> and .R<LEU 202>.A<HD21 15>
+
+/cvmfs/soft.computecanada.ca/easybuild/software/2023/x86-64-v3/MPI/gcc12/openmpi4/ambertools/25.0/bin/teLeap: Warning!
+Close contact of 1.326 angstroms between nonbonded atoms HG and HD22
+-------  .R<LEU 202>.A<HG 9> and .R<LEU 202>.A<HD22 16>
+
+/cvmfs/soft.computecanada.ca/easybuild/software/2023/x86-64-v3/MPI/gcc12/openmpi4/ambertools/25.0/bin/teLeap: Warning!
+Close contact of 1.331 angstroms between nonbonded atoms HG and HD23
+-------  .R<LEU 202>.A<HG 9> and .R<LEU 202>.A<HD23 17>
+
+/cvmfs/soft.computecanada.ca/easybuild/software/2023/x86-64-v3/MPI/gcc12/openmpi4/ambertools/25.0/bin/teLeap: Warning!
+Close contact of 1.440 angstroms between nonbonded atoms OD1 and HH22
+-------  .R<ASP 190>.A<OD1 9> and .R<ARG 168>.A<HH22 22>
+
+/cvmfs/soft.computecanada.ca/easybuild/software/2023/x86-64-v3/MPI/gcc12/openmpi4/ambertools/25.0/bin/teLeap: Warning!
+Close contact of 1.452 angstroms between nonbonded atoms HE2 and HG2
+-------  .R<MET 184>.A<HE2 14> and .R<PRO 60>.A<HG2 6>
+
+/cvmfs/soft.computecanada.ca/easybuild/software/2023/x86-64-v3/MPI/gcc12/openmpi4/ambertools/25.0/bin/teLeap: Warning!
+Close contact of 0.460 angstroms between nonbonded atoms CA and HB2
+-------  .R<LEU 180>.A<CA 3> and .R<LEU 180>.A<HB2 6>
+
+/cvmfs/soft.computecanada.ca/easybuild/software/2023/x86-64-v3/MPI/gcc12/openmpi4/ambertools/25.0/bin/teLeap: Warning!
+Close contact of 1.298 angstroms between nonbonded atoms HA and HB2
+-------  .R<LEU 180>.A<HA 4> and .R<LEU 180>.A<HB2 6>
+
+/cvmfs/soft.computecanada.ca/easybuild/software/2023/x86-64-v3/MPI/gcc12/openmpi4/ambertools/25.0/bin/teLeap: Warning!
+Close contact of 0.429 angstroms between nonbonded atoms HG and CD2
+-------  .R<LEU 180>.A<HG 9> and .R<LEU 180>.A<CD2 14>
+
+/cvmfs/soft.computecanada.ca/easybuild/software/2023/x86-64-v3/MPI/gcc12/openmpi4/ambertools/25.0/bin/teLeap: Warning!
+Close contact of 1.249 angstroms between nonbonded atoms HG and HD21
+-------  .R<LEU 180>.A<HG 9> and .R<LEU 180>.A<HD21 15>
+
+/cvmfs/soft.computecanada.ca/easybuild/software/2023/x86-64-v3/MPI/gcc12/openmpi4/ambertools/25.0/bin/teLeap: Warning!
+Close contact of 1.326 angstroms between nonbonded atoms HG and HD22
+-------  .R<LEU 180>.A<HG 9> and .R<LEU 180>.A<HD22 16>
+
+/cvmfs/soft.computecanada.ca/easybuild/software/2023/x86-64-v3/MPI/gcc12/openmpi4/ambertools/25.0/bin/teLeap: Warning!
+Close contact of 1.314 angstroms between nonbonded atoms HG and HD23
+-------  .R<LEU 180>.A<HG 9> and .R<LEU 180>.A<HD23 17>
+
+/cvmfs/soft.computecanada.ca/easybuild/software/2023/x86-64-v3/MPI/gcc12/openmpi4/ambertools/25.0/bin/teLeap: Warning!
+Close contact of 1.474 angstroms between nonbonded atoms HD12 and HD1
+-------  .R<LEU 180>.A<HD12 12> and .R<PHE 61>.A<HD1 10>
+
+/cvmfs/soft.computecanada.ca/easybuild/software/2023/x86-64-v3/MPI/gcc12/openmpi4/ambertools/25.0/bin/teLeap: Warning!
+Close contact of 0.440 angstroms between nonbonded atoms HA and C
+-------  .R<VAL 172>.A<HA 4> and .R<VAL 172>.A<C 15>
+
+/cvmfs/soft.computecanada.ca/easybuild/software/2023/x86-64-v3/MPI/gcc12/openmpi4/ambertools/25.0/bin/teLeap: Warning!
+Close contact of 0.435 angstroms between nonbonded atoms HB and CG2
+-------  .R<VAL 172>.A<HB 6> and .R<VAL 172>.A<CG2 11>
+
+/cvmfs/soft.computecanada.ca/easybuild/software/2023/x86-64-v3/MPI/gcc12/openmpi4/ambertools/25.0/bin/teLeap: Warning!
+Close contact of 1.262 angstroms between nonbonded atoms HB and HG21
+-------  .R<VAL 172>.A<HB 6> and .R<VAL 172>.A<HG21 12>
+
+/cvmfs/soft.computecanada.ca/easybuild/software/2023/x86-64-v3/MPI/gcc12/openmpi4/ambertools/25.0/bin/teLeap: Warning!
+Close contact of 1.321 angstroms between nonbonded atoms HB and HG22
+-------  .R<VAL 172>.A<HB 6> and .R<VAL 172>.A<HG22 13>
+
+/cvmfs/soft.computecanada.ca/easybuild/software/2023/x86-64-v3/MPI/gcc12/openmpi4/ambertools/25.0/bin/teLeap: Warning!
+Close contact of 1.320 angstroms between nonbonded atoms HB and HG23
+-------  .R<VAL 172>.A<HB 6> and .R<VAL 172>.A<HG23 14>
+
+/cvmfs/soft.computecanada.ca/easybuild/software/2023/x86-64-v3/MPI/gcc12/openmpi4/ambertools/25.0/bin/teLeap: Warning!
+Close contact of 0.451 angstroms between nonbonded atoms CA and HB2
+-------  .R<LEU 171>.A<CA 3> and .R<LEU 171>.A<HB2 6>
+
+/cvmfs/soft.computecanada.ca/easybuild/software/2023/x86-64-v3/MPI/gcc12/openmpi4/ambertools/25.0/bin/teLeap: Warning!
+Close contact of 1.292 angstroms between nonbonded atoms HA and HB2
+-------  .R<LEU 171>.A<HA 4> and .R<LEU 171>.A<HB2 6>
+
+/cvmfs/soft.computecanada.ca/easybuild/software/2023/x86-64-v3/MPI/gcc12/openmpi4/ambertools/25.0/bin/teLeap: Warning!
+Close contact of 0.429 angstroms between nonbonded atoms HG and CD2
+-------  .R<LEU 171>.A<HG 9> and .R<LEU 171>.A<CD2 14>
+
+/cvmfs/soft.computecanada.ca/easybuild/software/2023/x86-64-v3/MPI/gcc12/openmpi4/ambertools/25.0/bin/teLeap: Warning!
+Close contact of 1.242 angstroms between nonbonded atoms HG and HD21
+-------  .R<LEU 171>.A<HG 9> and .R<LEU 171>.A<HD21 15>
+
+/cvmfs/soft.computecanada.ca/easybuild/software/2023/x86-64-v3/MPI/gcc12/openmpi4/ambertools/25.0/bin/teLeap: Warning!
+Close contact of 1.323 angstroms between nonbonded atoms HG and HD22
+-------  .R<LEU 171>.A<HG 9> and .R<LEU 171>.A<HD22 16>
+
+/cvmfs/soft.computecanada.ca/easybuild/software/2023/x86-64-v3/MPI/gcc12/openmpi4/ambertools/25.0/bin/teLeap: Warning!
+Close contact of 1.322 angstroms between nonbonded atoms HG and HD23
+-------  .R<LEU 171>.A<HG 9> and .R<LEU 171>.A<HD23 17>
+
+/cvmfs/soft.computecanada.ca/easybuild/software/2023/x86-64-v3/MPI/gcc12/openmpi4/ambertools/25.0/bin/teLeap: Warning!
+Close contact of 0.658 angstroms between nonbonded atoms HG2 and HE1
+-------  .R<LYS 165>.A<HG2 9> and .R<HID 10>.A<HE1 12>
+
+/cvmfs/soft.computecanada.ca/easybuild/software/2023/x86-64-v3/MPI/gcc12/openmpi4/ambertools/25.0/bin/teLeap: Warning!
+Close contact of 0.459 angstroms between nonbonded atoms CA and HB2
+-------  .R<LEU 164>.A<CA 3> and .R<LEU 164>.A<HB2 6>
+
+/cvmfs/soft.computecanada.ca/easybuild/software/2023/x86-64-v3/MPI/gcc12/openmpi4/ambertools/25.0/bin/teLeap: Warning!
+Close contact of 1.320 angstroms between nonbonded atoms HA and HB2
+-------  .R<LEU 164>.A<HA 4> and .R<LEU 164>.A<HB2 6>
+
+/cvmfs/soft.computecanada.ca/easybuild/software/2023/x86-64-v3/MPI/gcc12/openmpi4/ambertools/25.0/bin/teLeap: Warning!
+Close contact of 0.434 angstroms between nonbonded atoms HG and CD2
+-------  .R<LEU 164>.A<HG 9> and .R<LEU 164>.A<CD2 14>
+
+/cvmfs/soft.computecanada.ca/easybuild/software/2023/x86-64-v3/MPI/gcc12/openmpi4/ambertools/25.0/bin/teLeap: Warning!
+Close contact of 1.249 angstroms between nonbonded atoms HG and HD21
+-------  .R<LEU 164>.A<HG 9> and .R<LEU 164>.A<HD21 15>
+
+/cvmfs/soft.computecanada.ca/easybuild/software/2023/x86-64-v3/MPI/gcc12/openmpi4/ambertools/25.0/bin/teLeap: Warning!
+Close contact of 1.315 angstroms between nonbonded atoms HG and HD22
+-------  .R<LEU 164>.A<HG 9> and .R<LEU 164>.A<HD22 16>
+
+/cvmfs/soft.computecanada.ca/easybuild/software/2023/x86-64-v3/MPI/gcc12/openmpi4/ambertools/25.0/bin/teLeap: Warning!
+Close contact of 1.333 angstroms between nonbonded atoms HG and HD23
+-------  .R<LEU 164>.A<HG 9> and .R<LEU 164>.A<HD23 17>
+
+/cvmfs/soft.computecanada.ca/easybuild/software/2023/x86-64-v3/MPI/gcc12/openmpi4/ambertools/25.0/bin/teLeap: Warning!
+Close contact of 0.445 angstroms between nonbonded atoms HA and C
+-------  .R<VAL 154>.A<HA 4> and .R<VAL 154>.A<C 15>
+
+/cvmfs/soft.computecanada.ca/easybuild/software/2023/x86-64-v3/MPI/gcc12/openmpi4/ambertools/25.0/bin/teLeap: Warning!
+Close contact of 0.436 angstroms between nonbonded atoms HB and CG2
+-------  .R<VAL 154>.A<HB 6> and .R<VAL 154>.A<CG2 11>
+
+/cvmfs/soft.computecanada.ca/easybuild/software/2023/x86-64-v3/MPI/gcc12/openmpi4/ambertools/25.0/bin/teLeap: Warning!
+Close contact of 1.257 angstroms between nonbonded atoms HB and HG21
+-------  .R<VAL 154>.A<HB 6> and .R<VAL 154>.A<HG21 12>
+
+/cvmfs/soft.computecanada.ca/easybuild/software/2023/x86-64-v3/MPI/gcc12/openmpi4/ambertools/25.0/bin/teLeap: Warning!
+Close contact of 1.326 angstroms between nonbonded atoms HB and HG22
+-------  .R<VAL 154>.A<HB 6> and .R<VAL 154>.A<HG22 13>
+
+/cvmfs/soft.computecanada.ca/easybuild/software/2023/x86-64-v3/MPI/gcc12/openmpi4/ambertools/25.0/bin/teLeap: Warning!
+Close contact of 1.319 angstroms between nonbonded atoms HB and HG23
+-------  .R<VAL 154>.A<HB 6> and .R<VAL 154>.A<HG23 14>
+
+/cvmfs/soft.computecanada.ca/easybuild/software/2023/x86-64-v3/MPI/gcc12/openmpi4/ambertools/25.0/bin/teLeap: Warning!
+Close contact of 0.473 angstroms between nonbonded atoms CA and HB2
+-------  .R<LEU 153>.A<CA 3> and .R<LEU 153>.A<HB2 6>
+
+/cvmfs/soft.computecanada.ca/easybuild/software/2023/x86-64-v3/MPI/gcc12/openmpi4/ambertools/25.0/bin/teLeap: Warning!
+Close contact of 1.284 angstroms between nonbonded atoms HA and HB2
+-------  .R<LEU 153>.A<HA 4> and .R<LEU 153>.A<HB2 6>
+
+/cvmfs/soft.computecanada.ca/easybuild/software/2023/x86-64-v3/MPI/gcc12/openmpi4/ambertools/25.0/bin/teLeap: Warning!
+Close contact of 0.435 angstroms between nonbonded atoms HG and CD2
+-------  .R<LEU 153>.A<HG 9> and .R<LEU 153>.A<CD2 14>
+
+/cvmfs/soft.computecanada.ca/easybuild/software/2023/x86-64-v3/MPI/gcc12/openmpi4/ambertools/25.0/bin/teLeap: Warning!
+Close contact of 1.270 angstroms between nonbonded atoms HG and HD21
+-------  .R<LEU 153>.A<HG 9> and .R<LEU 153>.A<HD21 15>
+
+/cvmfs/soft.computecanada.ca/easybuild/software/2023/x86-64-v3/MPI/gcc12/openmpi4/ambertools/25.0/bin/teLeap: Warning!
+Close contact of 1.317 angstroms between nonbonded atoms HG and HD22
+-------  .R<LEU 153>.A<HG 9> and .R<LEU 153>.A<HD22 16>
+
+/cvmfs/soft.computecanada.ca/easybuild/software/2023/x86-64-v3/MPI/gcc12/openmpi4/ambertools/25.0/bin/teLeap: Warning!
+Close contact of 1.315 angstroms between nonbonded atoms HG and HD23
+-------  .R<LEU 153>.A<HG 9> and .R<LEU 153>.A<HD23 17>
+
+/cvmfs/soft.computecanada.ca/easybuild/software/2023/x86-64-v3/MPI/gcc12/openmpi4/ambertools/25.0/bin/teLeap: Warning!
+Close contact of 0.472 angstroms between nonbonded atoms CA and HB2
+-------  .R<LEU 149>.A<CA 3> and .R<LEU 149>.A<HB2 6>
+
+/cvmfs/soft.computecanada.ca/easybuild/software/2023/x86-64-v3/MPI/gcc12/openmpi4/ambertools/25.0/bin/teLeap: Warning!
+Close contact of 1.282 angstroms between nonbonded atoms HA and HB2
+-------  .R<LEU 149>.A<HA 4> and .R<LEU 149>.A<HB2 6>
+
+/cvmfs/soft.computecanada.ca/easybuild/software/2023/x86-64-v3/MPI/gcc12/openmpi4/ambertools/25.0/bin/teLeap: Warning!
+Close contact of 0.442 angstroms between nonbonded atoms HG and CD2
+-------  .R<LEU 149>.A<HG 9> and .R<LEU 149>.A<CD2 14>
+
+/cvmfs/soft.computecanada.ca/easybuild/software/2023/x86-64-v3/MPI/gcc12/openmpi4/ambertools/25.0/bin/teLeap: Warning!
+Close contact of 1.266 angstroms between nonbonded atoms HG and HD21
+-------  .R<LEU 149>.A<HG 9> and .R<LEU 149>.A<HD21 15>
+
+/cvmfs/soft.computecanada.ca/easybuild/software/2023/x86-64-v3/MPI/gcc12/openmpi4/ambertools/25.0/bin/teLeap: Warning!
+Close contact of 1.323 angstroms between nonbonded atoms HG and HD22
+-------  .R<LEU 149>.A<HG 9> and .R<LEU 149>.A<HD22 16>
+
+/cvmfs/soft.computecanada.ca/easybuild/software/2023/x86-64-v3/MPI/gcc12/openmpi4/ambertools/25.0/bin/teLeap: Warning!
+Close contact of 1.325 angstroms between nonbonded atoms HG and HD23
+-------  .R<LEU 149>.A<HG 9> and .R<LEU 149>.A<HD23 17>
+
+/cvmfs/soft.computecanada.ca/easybuild/software/2023/x86-64-v3/MPI/gcc12/openmpi4/ambertools/25.0/bin/teLeap: Warning!
+Close contact of 1.211 angstroms between nonbonded atoms OG1 and HD2
+-------  .R<THR 142>.A<OG1 11> and .R<HID 10>.A<HD2 15>
+
+/cvmfs/soft.computecanada.ca/easybuild/software/2023/x86-64-v3/MPI/gcc12/openmpi4/ambertools/25.0/bin/teLeap: Warning!
+Close contact of 1.337 angstroms between nonbonded atoms HG1 and CD2
+-------  .R<THR 142>.A<HG1 12> and .R<HID 10>.A<CD2 14>
+
+/cvmfs/soft.computecanada.ca/easybuild/software/2023/x86-64-v3/MPI/gcc12/openmpi4/ambertools/25.0/bin/teLeap: Warning!
+Close contact of 0.498 angstroms between nonbonded atoms HG1 and HD2
+-------  .R<THR 142>.A<HG1 12> and .R<HID 10>.A<HD2 15>
+
+/cvmfs/soft.computecanada.ca/easybuild/software/2023/x86-64-v3/MPI/gcc12/openmpi4/ambertools/25.0/bin/teLeap: Warning!
+Close contact of 1.041 angstroms between nonbonded atoms HD2 and HB2
+-------  .R<HID 141>.A<HD2 15> and .R<HID 36>.A<HB2 6>
+
+/cvmfs/soft.computecanada.ca/easybuild/software/2023/x86-64-v3/MPI/gcc12/openmpi4/ambertools/25.0/bin/teLeap: Warning!
+Close contact of 1.404 angstroms between nonbonded atoms HA and HG2
+-------  .R<THR 140>.A<HA 4> and .R<GLU 93>.A<HG2 9>
+
+/cvmfs/soft.computecanada.ca/easybuild/software/2023/x86-64-v3/MPI/gcc12/openmpi4/ambertools/25.0/bin/teLeap: Warning!
+Close contact of 0.434 angstroms between nonbonded atoms HA and C
+-------  .R<VAL 135>.A<HA 4> and .R<VAL 135>.A<C 15>
+
+/cvmfs/soft.computecanada.ca/easybuild/software/2023/x86-64-v3/MPI/gcc12/openmpi4/ambertools/25.0/bin/teLeap: Warning!
+Close contact of 0.440 angstroms between nonbonded atoms HB and CG2
+-------  .R<VAL 135>.A<HB 6> and .R<VAL 135>.A<CG2 11>
+
+/cvmfs/soft.computecanada.ca/easybuild/software/2023/x86-64-v3/MPI/gcc12/openmpi4/ambertools/25.0/bin/teLeap: Warning!
+Close contact of 1.274 angstroms between nonbonded atoms HB and HG21
+-------  .R<VAL 135>.A<HB 6> and .R<VAL 135>.A<HG21 12>
+
+/cvmfs/soft.computecanada.ca/easybuild/software/2023/x86-64-v3/MPI/gcc12/openmpi4/ambertools/25.0/bin/teLeap: Warning!
+Close contact of 1.319 angstroms between nonbonded atoms HB and HG22
+-------  .R<VAL 135>.A<HB 6> and .R<VAL 135>.A<HG22 13>
+
+/cvmfs/soft.computecanada.ca/easybuild/software/2023/x86-64-v3/MPI/gcc12/openmpi4/ambertools/25.0/bin/teLeap: Warning!
+Close contact of 1.320 angstroms between nonbonded atoms HB and HG23
+-------  .R<VAL 135>.A<HB 6> and .R<VAL 135>.A<HG23 14>
+
+/cvmfs/soft.computecanada.ca/easybuild/software/2023/x86-64-v3/MPI/gcc12/openmpi4/ambertools/25.0/bin/teLeap: Warning!
+Close contact of 1.176 angstroms between nonbonded atoms HG21 and HD21
+-------  .R<ILE 133>.A<HG21 8> and .R<LEU 90>.A<HD21 15>
+
+/cvmfs/soft.computecanada.ca/easybuild/software/2023/x86-64-v3/MPI/gcc12/openmpi4/ambertools/25.0/bin/teLeap: Warning!
+Close contact of 0.432 angstroms between nonbonded atoms HA and C
+-------  .R<VAL 131>.A<HA 4> and .R<VAL 131>.A<C 15>
+
+/cvmfs/soft.computecanada.ca/easybuild/software/2023/x86-64-v3/MPI/gcc12/openmpi4/ambertools/25.0/bin/teLeap: Warning!
+Close contact of 1.494 angstroms between nonbonded atoms HA and O
+-------  .R<VAL 131>.A<HA 4> and .R<VAL 131>.A<O 16>
+
+/cvmfs/soft.computecanada.ca/easybuild/software/2023/x86-64-v3/MPI/gcc12/openmpi4/ambertools/25.0/bin/teLeap: Warning!
+Close contact of 0.441 angstroms between nonbonded atoms HB and CG2
+-------  .R<VAL 131>.A<HB 6> and .R<VAL 131>.A<CG2 11>
+
+/cvmfs/soft.computecanada.ca/easybuild/software/2023/x86-64-v3/MPI/gcc12/openmpi4/ambertools/25.0/bin/teLeap: Warning!
+Close contact of 1.256 angstroms between nonbonded atoms HB and HG21
+-------  .R<VAL 131>.A<HB 6> and .R<VAL 131>.A<HG21 12>
+
+/cvmfs/soft.computecanada.ca/easybuild/software/2023/x86-64-v3/MPI/gcc12/openmpi4/ambertools/25.0/bin/teLeap: Warning!
+Close contact of 1.329 angstroms between nonbonded atoms HB and HG22
+-------  .R<VAL 131>.A<HB 6> and .R<VAL 131>.A<HG22 13>
+
+/cvmfs/soft.computecanada.ca/easybuild/software/2023/x86-64-v3/MPI/gcc12/openmpi4/ambertools/25.0/bin/teLeap: Warning!
+Close contact of 1.326 angstroms between nonbonded atoms HB and HG23
+-------  .R<VAL 131>.A<HB 6> and .R<VAL 131>.A<HG23 14>
+
+/cvmfs/soft.computecanada.ca/easybuild/software/2023/x86-64-v3/MPI/gcc12/openmpi4/ambertools/25.0/bin/teLeap: Warning!
+Close contact of 0.469 angstroms between nonbonded atoms CA and HB2
+-------  .R<LEU 129>.A<CA 3> and .R<LEU 129>.A<HB2 6>
+
+/cvmfs/soft.computecanada.ca/easybuild/software/2023/x86-64-v3/MPI/gcc12/openmpi4/ambertools/25.0/bin/teLeap: Warning!
+Close contact of 1.290 angstroms between nonbonded atoms HA and HB2
+-------  .R<LEU 129>.A<HA 4> and .R<LEU 129>.A<HB2 6>
+
+/cvmfs/soft.computecanada.ca/easybuild/software/2023/x86-64-v3/MPI/gcc12/openmpi4/ambertools/25.0/bin/teLeap: Warning!
+Close contact of 0.439 angstroms between nonbonded atoms HG and CD2
+-------  .R<LEU 129>.A<HG 9> and .R<LEU 129>.A<CD2 14>
+
+/cvmfs/soft.computecanada.ca/easybuild/software/2023/x86-64-v3/MPI/gcc12/openmpi4/ambertools/25.0/bin/teLeap: Warning!
+Close contact of 1.250 angstroms between nonbonded atoms HG and HD21
+-------  .R<LEU 129>.A<HG 9> and .R<LEU 129>.A<HD21 15>
+
+/cvmfs/soft.computecanada.ca/easybuild/software/2023/x86-64-v3/MPI/gcc12/openmpi4/ambertools/25.0/bin/teLeap: Warning!
+Close contact of 1.327 angstroms between nonbonded atoms HG and HD22
+-------  .R<LEU 129>.A<HG 9> and .R<LEU 129>.A<HD22 16>
+
+/cvmfs/soft.computecanada.ca/easybuild/software/2023/x86-64-v3/MPI/gcc12/openmpi4/ambertools/25.0/bin/teLeap: Warning!
+Close contact of 1.329 angstroms between nonbonded atoms HG and HD23
+-------  .R<LEU 129>.A<HG 9> and .R<LEU 129>.A<HD23 17>
+
+/cvmfs/soft.computecanada.ca/easybuild/software/2023/x86-64-v3/MPI/gcc12/openmpi4/ambertools/25.0/bin/teLeap: Warning!
+Close contact of 0.455 angstroms between nonbonded atoms CA and HB2
+-------  .R<LEU 126>.A<CA 3> and .R<LEU 126>.A<HB2 6>
+
+/cvmfs/soft.computecanada.ca/easybuild/software/2023/x86-64-v3/MPI/gcc12/openmpi4/ambertools/25.0/bin/teLeap: Warning!
+Close contact of 1.269 angstroms between nonbonded atoms HA and HB2
+-------  .R<LEU 126>.A<HA 4> and .R<LEU 126>.A<HB2 6>
+
+/cvmfs/soft.computecanada.ca/easybuild/software/2023/x86-64-v3/MPI/gcc12/openmpi4/ambertools/25.0/bin/teLeap: Warning!
+Close contact of 0.431 angstroms between nonbonded atoms HG and CD2
+-------  .R<LEU 126>.A<HG 9> and .R<LEU 126>.A<CD2 14>
+
+/cvmfs/soft.computecanada.ca/easybuild/software/2023/x86-64-v3/MPI/gcc12/openmpi4/ambertools/25.0/bin/teLeap: Warning!
+Close contact of 1.263 angstroms between nonbonded atoms HG and HD21
+-------  .R<LEU 126>.A<HG 9> and .R<LEU 126>.A<HD21 15>
+
+/cvmfs/soft.computecanada.ca/easybuild/software/2023/x86-64-v3/MPI/gcc12/openmpi4/ambertools/25.0/bin/teLeap: Warning!
+Close contact of 1.313 angstroms between nonbonded atoms HG and HD22
+-------  .R<LEU 126>.A<HG 9> and .R<LEU 126>.A<HD22 16>
+
+/cvmfs/soft.computecanada.ca/easybuild/software/2023/x86-64-v3/MPI/gcc12/openmpi4/ambertools/25.0/bin/teLeap: Warning!
+Close contact of 1.318 angstroms between nonbonded atoms HG and HD23
+-------  .R<LEU 126>.A<HG 9> and .R<LEU 126>.A<HD23 17>
+
+/cvmfs/soft.computecanada.ca/easybuild/software/2023/x86-64-v3/MPI/gcc12/openmpi4/ambertools/25.0/bin/teLeap: Warning!
+Close contact of 0.438 angstroms between nonbonded atoms HA and C
+-------  .R<VAL 123>.A<HA 4> and .R<VAL 123>.A<C 15>
+
+/cvmfs/soft.computecanada.ca/easybuild/software/2023/x86-64-v3/MPI/gcc12/openmpi4/ambertools/25.0/bin/teLeap: Warning!
+Close contact of 0.433 angstroms between nonbonded atoms HB and CG2
+-------  .R<VAL 123>.A<HB 6> and .R<VAL 123>.A<CG2 11>
+
+/cvmfs/soft.computecanada.ca/easybuild/software/2023/x86-64-v3/MPI/gcc12/openmpi4/ambertools/25.0/bin/teLeap: Warning!
+Close contact of 1.247 angstroms between nonbonded atoms HB and HG21
+-------  .R<VAL 123>.A<HB 6> and .R<VAL 123>.A<HG21 12>
+
+/cvmfs/soft.computecanada.ca/easybuild/software/2023/x86-64-v3/MPI/gcc12/openmpi4/ambertools/25.0/bin/teLeap: Warning!
+Close contact of 1.326 angstroms between nonbonded atoms HB and HG22
+-------  .R<VAL 123>.A<HB 6> and .R<VAL 123>.A<HG22 13>
+
+/cvmfs/soft.computecanada.ca/easybuild/software/2023/x86-64-v3/MPI/gcc12/openmpi4/ambertools/25.0/bin/teLeap: Warning!
+Close contact of 1.323 angstroms between nonbonded atoms HB and HG23
+-------  .R<VAL 123>.A<HB 6> and .R<VAL 123>.A<HG23 14>
+
+/cvmfs/soft.computecanada.ca/easybuild/software/2023/x86-64-v3/MPI/gcc12/openmpi4/ambertools/25.0/bin/teLeap: Warning!
+Close contact of 1.366 angstroms between nonbonded atoms OE1 and HB2
+-------  .R<GLN 122>.A<OE1 12> and .R<ALA 56>.A<HB2 7>
+
+/cvmfs/soft.computecanada.ca/easybuild/software/2023/x86-64-v3/MPI/gcc12/openmpi4/ambertools/25.0/bin/teLeap: Warning!
+Close contact of 1.178 angstroms between nonbonded atoms HE22 and HA
+-------  .R<GLN 122>.A<HE22 15> and .R<LEU 67>.A<HA 4>
+
+/cvmfs/soft.computecanada.ca/easybuild/software/2023/x86-64-v3/MPI/gcc12/openmpi4/ambertools/25.0/bin/teLeap: Warning!
+Close contact of 1.189 angstroms between nonbonded atoms HB2 and HB3
+-------  .R<MET 119>.A<HB2 6> and .R<ALA 58>.A<HB3 8>
+
+/cvmfs/soft.computecanada.ca/easybuild/software/2023/x86-64-v3/MPI/gcc12/openmpi4/ambertools/25.0/bin/teLeap: Warning!
+Close contact of 0.437 angstroms between nonbonded atoms HA and C
+-------  .R<VAL 113>.A<HA 4> and .R<VAL 113>.A<C 15>
+
+/cvmfs/soft.computecanada.ca/easybuild/software/2023/x86-64-v3/MPI/gcc12/openmpi4/ambertools/25.0/bin/teLeap: Warning!
+Close contact of 0.439 angstroms between nonbonded atoms HB and CG2
+-------  .R<VAL 113>.A<HB 6> and .R<VAL 113>.A<CG2 11>
+
+/cvmfs/soft.computecanada.ca/easybuild/software/2023/x86-64-v3/MPI/gcc12/openmpi4/ambertools/25.0/bin/teLeap: Warning!
+Close contact of 1.250 angstroms between nonbonded atoms HB and HG21
+-------  .R<VAL 113>.A<HB 6> and .R<VAL 113>.A<HG21 12>
+
+/cvmfs/soft.computecanada.ca/easybuild/software/2023/x86-64-v3/MPI/gcc12/openmpi4/ambertools/25.0/bin/teLeap: Warning!
+Close contact of 1.328 angstroms between nonbonded atoms HB and HG22
+-------  .R<VAL 113>.A<HB 6> and .R<VAL 113>.A<HG22 13>
+
+/cvmfs/soft.computecanada.ca/easybuild/software/2023/x86-64-v3/MPI/gcc12/openmpi4/ambertools/25.0/bin/teLeap: Warning!
+Close contact of 1.328 angstroms between nonbonded atoms HB and HG23
+-------  .R<VAL 113>.A<HB 6> and .R<VAL 113>.A<HG23 14>
+
+/cvmfs/soft.computecanada.ca/easybuild/software/2023/x86-64-v3/MPI/gcc12/openmpi4/ambertools/25.0/bin/teLeap: Warning!
+Close contact of 0.440 angstroms between nonbonded atoms HA and C
+-------  .R<VAL 108>.A<HA 4> and .R<VAL 108>.A<C 15>
+
+/cvmfs/soft.computecanada.ca/easybuild/software/2023/x86-64-v3/MPI/gcc12/openmpi4/ambertools/25.0/bin/teLeap: Warning!
+Close contact of 0.433 angstroms between nonbonded atoms HB and CG2
+-------  .R<VAL 108>.A<HB 6> and .R<VAL 108>.A<CG2 11>
+
+/cvmfs/soft.computecanada.ca/easybuild/software/2023/x86-64-v3/MPI/gcc12/openmpi4/ambertools/25.0/bin/teLeap: Warning!
+Close contact of 1.245 angstroms between nonbonded atoms HB and HG21
+-------  .R<VAL 108>.A<HB 6> and .R<VAL 108>.A<HG21 12>
+
+/cvmfs/soft.computecanada.ca/easybuild/software/2023/x86-64-v3/MPI/gcc12/openmpi4/ambertools/25.0/bin/teLeap: Warning!
+Close contact of 1.327 angstroms between nonbonded atoms HB and HG22
+-------  .R<VAL 108>.A<HB 6> and .R<VAL 108>.A<HG22 13>
+
+/cvmfs/soft.computecanada.ca/easybuild/software/2023/x86-64-v3/MPI/gcc12/openmpi4/ambertools/25.0/bin/teLeap: Warning!
+Close contact of 1.323 angstroms between nonbonded atoms HB and HG23
+-------  .R<VAL 108>.A<HB 6> and .R<VAL 108>.A<HG23 14>
+
+/cvmfs/soft.computecanada.ca/easybuild/software/2023/x86-64-v3/MPI/gcc12/openmpi4/ambertools/25.0/bin/teLeap: Warning!
+Close contact of 1.251 angstroms between nonbonded atoms H and O
+-------  .R<LEU 89>.A<H 2> and .R<VAL 54>.A<O 16>
+
+/cvmfs/soft.computecanada.ca/easybuild/software/2023/x86-64-v3/MPI/gcc12/openmpi4/ambertools/25.0/bin/teLeap: Warning!
+Close contact of 1.298 angstroms between nonbonded atoms HD13 and H
+-------  .R<ILE 82>.A<HD13 17> and .R<VAL 49>.A<H 2>
+
+/cvmfs/soft.computecanada.ca/easybuild/software/2023/x86-64-v3/MPI/gcc12/openmpi4/ambertools/25.0/bin/teLeap: Warning!
+Close contact of 0.440 angstroms between nonbonded atoms HA and C
+-------  .R<VAL 77>.A<HA 4> and .R<VAL 77>.A<C 15>
+
+/cvmfs/soft.computecanada.ca/easybuild/software/2023/x86-64-v3/MPI/gcc12/openmpi4/ambertools/25.0/bin/teLeap: Warning!
+Close contact of 0.431 angstroms between nonbonded atoms HB and CG2
+-------  .R<VAL 77>.A<HB 6> and .R<VAL 77>.A<CG2 11>
+
+/cvmfs/soft.computecanada.ca/easybuild/software/2023/x86-64-v3/MPI/gcc12/openmpi4/ambertools/25.0/bin/teLeap: Warning!
+Close contact of 1.254 angstroms between nonbonded atoms HB and HG21
+-------  .R<VAL 77>.A<HB 6> and .R<VAL 77>.A<HG21 12>
+
+/cvmfs/soft.computecanada.ca/easybuild/software/2023/x86-64-v3/MPI/gcc12/openmpi4/ambertools/25.0/bin/teLeap: Warning!
+Close contact of 1.324 angstroms between nonbonded atoms HB and HG22
+-------  .R<VAL 77>.A<HB 6> and .R<VAL 77>.A<HG22 13>
+
+/cvmfs/soft.computecanada.ca/easybuild/software/2023/x86-64-v3/MPI/gcc12/openmpi4/ambertools/25.0/bin/teLeap: Warning!
+Close contact of 1.316 angstroms between nonbonded atoms HB and HG23
+-------  .R<VAL 77>.A<HB 6> and .R<VAL 77>.A<HG23 14>
+
+/cvmfs/soft.computecanada.ca/easybuild/software/2023/x86-64-v3/MPI/gcc12/openmpi4/ambertools/25.0/bin/teLeap: Warning!
+Close contact of 0.433 angstroms between nonbonded atoms HA and C
+-------  .R<VAL 74>.A<HA 4> and .R<VAL 74>.A<C 15>
+
+/cvmfs/soft.computecanada.ca/easybuild/software/2023/x86-64-v3/MPI/gcc12/openmpi4/ambertools/25.0/bin/teLeap: Warning!
+Close contact of 0.438 angstroms between nonbonded atoms HB and CG2
+-------  .R<VAL 74>.A<HB 6> and .R<VAL 74>.A<CG2 11>
+
+/cvmfs/soft.computecanada.ca/easybuild/software/2023/x86-64-v3/MPI/gcc12/openmpi4/ambertools/25.0/bin/teLeap: Warning!
+Close contact of 1.249 angstroms between nonbonded atoms HB and HG21
+-------  .R<VAL 74>.A<HB 6> and .R<VAL 74>.A<HG21 12>
+
+/cvmfs/soft.computecanada.ca/easybuild/software/2023/x86-64-v3/MPI/gcc12/openmpi4/ambertools/25.0/bin/teLeap: Warning!
+Close contact of 1.327 angstroms between nonbonded atoms HB and HG22
+-------  .R<VAL 74>.A<HB 6> and .R<VAL 74>.A<HG22 13>
+
+/cvmfs/soft.computecanada.ca/easybuild/software/2023/x86-64-v3/MPI/gcc12/openmpi4/ambertools/25.0/bin/teLeap: Warning!
+Close contact of 1.329 angstroms between nonbonded atoms HB and HG23
+-------  .R<VAL 74>.A<HB 6> and .R<VAL 74>.A<HG23 14>
+
+/cvmfs/soft.computecanada.ca/easybuild/software/2023/x86-64-v3/MPI/gcc12/openmpi4/ambertools/25.0/bin/teLeap: Warning!
+Close contact of 0.471 angstroms between nonbonded atoms CA and HB2
+-------  .R<LEU 71>.A<CA 3> and .R<LEU 71>.A<HB2 6>
+
+/cvmfs/soft.computecanada.ca/easybuild/software/2023/x86-64-v3/MPI/gcc12/openmpi4/ambertools/25.0/bin/teLeap: Warning!
+Close contact of 1.297 angstroms between nonbonded atoms HA and HB2
+-------  .R<LEU 71>.A<HA 4> and .R<LEU 71>.A<HB2 6>
+
+/cvmfs/soft.computecanada.ca/easybuild/software/2023/x86-64-v3/MPI/gcc12/openmpi4/ambertools/25.0/bin/teLeap: Warning!
+Close contact of 0.432 angstroms between nonbonded atoms HG and CD2
+-------  .R<LEU 71>.A<HG 9> and .R<LEU 71>.A<CD2 14>
+
+/cvmfs/soft.computecanada.ca/easybuild/software/2023/x86-64-v3/MPI/gcc12/openmpi4/ambertools/25.0/bin/teLeap: Warning!
+Close contact of 1.256 angstroms between nonbonded atoms HG and HD21
+-------  .R<LEU 71>.A<HG 9> and .R<LEU 71>.A<HD21 15>
+
+/cvmfs/soft.computecanada.ca/easybuild/software/2023/x86-64-v3/MPI/gcc12/openmpi4/ambertools/25.0/bin/teLeap: Warning!
+Close contact of 1.315 angstroms between nonbonded atoms HG and HD22
+-------  .R<LEU 71>.A<HG 9> and .R<LEU 71>.A<HD22 16>
+
+/cvmfs/soft.computecanada.ca/easybuild/software/2023/x86-64-v3/MPI/gcc12/openmpi4/ambertools/25.0/bin/teLeap: Warning!
+Close contact of 1.324 angstroms between nonbonded atoms HG and HD23
+-------  .R<LEU 71>.A<HG 9> and .R<LEU 71>.A<HD23 17>
+
+/cvmfs/soft.computecanada.ca/easybuild/software/2023/x86-64-v3/MPI/gcc12/openmpi4/ambertools/25.0/bin/teLeap: Warning!
+Close contact of 0.423 angstroms between nonbonded atoms HA and C
+-------  .R<VAL 55>.A<HA 4> and .R<VAL 55>.A<C 15>
+
+/cvmfs/soft.computecanada.ca/easybuild/software/2023/x86-64-v3/MPI/gcc12/openmpi4/ambertools/25.0/bin/teLeap: Warning!
+Close contact of 0.441 angstroms between nonbonded atoms HB and CG2
+-------  .R<VAL 55>.A<HB 6> and .R<VAL 55>.A<CG2 11>
+
+/cvmfs/soft.computecanada.ca/easybuild/software/2023/x86-64-v3/MPI/gcc12/openmpi4/ambertools/25.0/bin/teLeap: Warning!
+Close contact of 1.266 angstroms between nonbonded atoms HB and HG21
+-------  .R<VAL 55>.A<HB 6> and .R<VAL 55>.A<HG21 12>
+
+/cvmfs/soft.computecanada.ca/easybuild/software/2023/x86-64-v3/MPI/gcc12/openmpi4/ambertools/25.0/bin/teLeap: Warning!
+Close contact of 1.318 angstroms between nonbonded atoms HB and HG22
+-------  .R<VAL 55>.A<HB 6> and .R<VAL 55>.A<HG22 13>
+
+/cvmfs/soft.computecanada.ca/easybuild/software/2023/x86-64-v3/MPI/gcc12/openmpi4/ambertools/25.0/bin/teLeap: Warning!
+Close contact of 1.329 angstroms between nonbonded atoms HB and HG23
+-------  .R<VAL 55>.A<HB 6> and .R<VAL 55>.A<HG23 14>
+
+/cvmfs/soft.computecanada.ca/easybuild/software/2023/x86-64-v3/MPI/gcc12/openmpi4/ambertools/25.0/bin/teLeap: Warning!
+Close contact of 0.436 angstroms between nonbonded atoms HA and C
+-------  .R<VAL 54>.A<HA 4> and .R<VAL 54>.A<C 15>
+
+/cvmfs/soft.computecanada.ca/easybuild/software/2023/x86-64-v3/MPI/gcc12/openmpi4/ambertools/25.0/bin/teLeap: Warning!
+Close contact of 0.444 angstroms between nonbonded atoms HB and CG2
+-------  .R<VAL 54>.A<HB 6> and .R<VAL 54>.A<CG2 11>
+
+/cvmfs/soft.computecanada.ca/easybuild/software/2023/x86-64-v3/MPI/gcc12/openmpi4/ambertools/25.0/bin/teLeap: Warning!
+Close contact of 1.264 angstroms between nonbonded atoms HB and HG21
+-------  .R<VAL 54>.A<HB 6> and .R<VAL 54>.A<HG21 12>
+
+/cvmfs/soft.computecanada.ca/easybuild/software/2023/x86-64-v3/MPI/gcc12/openmpi4/ambertools/25.0/bin/teLeap: Warning!
+Close contact of 1.327 angstroms between nonbonded atoms HB and HG22
+-------  .R<VAL 54>.A<HB 6> and .R<VAL 54>.A<HG22 13>
+
+/cvmfs/soft.computecanada.ca/easybuild/software/2023/x86-64-v3/MPI/gcc12/openmpi4/ambertools/25.0/bin/teLeap: Warning!
+Close contact of 1.327 angstroms between nonbonded atoms HB and HG23
+-------  .R<VAL 54>.A<HB 6> and .R<VAL 54>.A<HG23 14>
+
+/cvmfs/soft.computecanada.ca/easybuild/software/2023/x86-64-v3/MPI/gcc12/openmpi4/ambertools/25.0/bin/teLeap: Warning!
+Close contact of 0.425 angstroms between nonbonded atoms HA and C
+-------  .R<VAL 53>.A<HA 4> and .R<VAL 53>.A<C 15>
+
+/cvmfs/soft.computecanada.ca/easybuild/software/2023/x86-64-v3/MPI/gcc12/openmpi4/ambertools/25.0/bin/teLeap: Warning!
+Close contact of 0.439 angstroms between nonbonded atoms HB and CG2
+-------  .R<VAL 53>.A<HB 6> and .R<VAL 53>.A<CG2 11>
+
+/cvmfs/soft.computecanada.ca/easybuild/software/2023/x86-64-v3/MPI/gcc12/openmpi4/ambertools/25.0/bin/teLeap: Warning!
+Close contact of 1.269 angstroms between nonbonded atoms HB and HG21
+-------  .R<VAL 53>.A<HB 6> and .R<VAL 53>.A<HG21 12>
+
+/cvmfs/soft.computecanada.ca/easybuild/software/2023/x86-64-v3/MPI/gcc12/openmpi4/ambertools/25.0/bin/teLeap: Warning!
+Close contact of 1.316 angstroms between nonbonded atoms HB and HG22
+-------  .R<VAL 53>.A<HB 6> and .R<VAL 53>.A<HG22 13>
+
+/cvmfs/soft.computecanada.ca/easybuild/software/2023/x86-64-v3/MPI/gcc12/openmpi4/ambertools/25.0/bin/teLeap: Warning!
+Close contact of 1.325 angstroms between nonbonded atoms HB and HG23
+-------  .R<VAL 53>.A<HB 6> and .R<VAL 53>.A<HG23 14>
+
+/cvmfs/soft.computecanada.ca/easybuild/software/2023/x86-64-v3/MPI/gcc12/openmpi4/ambertools/25.0/bin/teLeap: Warning!
+Close contact of 0.431 angstroms between nonbonded atoms HA and C
+-------  .R<VAL 49>.A<HA 4> and .R<VAL 49>.A<C 15>
+
+/cvmfs/soft.computecanada.ca/easybuild/software/2023/x86-64-v3/MPI/gcc12/openmpi4/ambertools/25.0/bin/teLeap: Warning!
+Close contact of 0.437 angstroms between nonbonded atoms HB and CG2
+-------  .R<VAL 49>.A<HB 6> and .R<VAL 49>.A<CG2 11>
+
+/cvmfs/soft.computecanada.ca/easybuild/software/2023/x86-64-v3/MPI/gcc12/openmpi4/ambertools/25.0/bin/teLeap: Warning!
+Close contact of 1.244 angstroms between nonbonded atoms HB and HG21
+-------  .R<VAL 49>.A<HB 6> and .R<VAL 49>.A<HG21 12>
+
+/cvmfs/soft.computecanada.ca/easybuild/software/2023/x86-64-v3/MPI/gcc12/openmpi4/ambertools/25.0/bin/teLeap: Warning!
+Close contact of 1.329 angstroms between nonbonded atoms HB and HG22
+-------  .R<VAL 49>.A<HB 6> and .R<VAL 49>.A<HG22 13>
+
+/cvmfs/soft.computecanada.ca/easybuild/software/2023/x86-64-v3/MPI/gcc12/openmpi4/ambertools/25.0/bin/teLeap: Warning!
+Close contact of 1.329 angstroms between nonbonded atoms HB and HG23
+-------  .R<VAL 49>.A<HB 6> and .R<VAL 49>.A<HG23 14>
+
+/cvmfs/soft.computecanada.ca/easybuild/software/2023/x86-64-v3/MPI/gcc12/openmpi4/ambertools/25.0/bin/teLeap: Warning!
+Close contact of 0.430 angstroms between nonbonded atoms HA and C
+-------  .R<VAL 47>.A<HA 4> and .R<VAL 47>.A<C 15>
+
+/cvmfs/soft.computecanada.ca/easybuild/software/2023/x86-64-v3/MPI/gcc12/openmpi4/ambertools/25.0/bin/teLeap: Warning!
+Close contact of 0.438 angstroms between nonbonded atoms HB and CG2
+-------  .R<VAL 47>.A<HB 6> and .R<VAL 47>.A<CG2 11>
+
+/cvmfs/soft.computecanada.ca/easybuild/software/2023/x86-64-v3/MPI/gcc12/openmpi4/ambertools/25.0/bin/teLeap: Warning!
+Close contact of 1.249 angstroms between nonbonded atoms HB and HG21
+-------  .R<VAL 47>.A<HB 6> and .R<VAL 47>.A<HG21 12>
+
+/cvmfs/soft.computecanada.ca/easybuild/software/2023/x86-64-v3/MPI/gcc12/openmpi4/ambertools/25.0/bin/teLeap: Warning!
+Close contact of 1.335 angstroms between nonbonded atoms HB and HG22
+-------  .R<VAL 47>.A<HB 6> and .R<VAL 47>.A<HG22 13>
+
+/cvmfs/soft.computecanada.ca/easybuild/software/2023/x86-64-v3/MPI/gcc12/openmpi4/ambertools/25.0/bin/teLeap: Warning!
+Close contact of 1.320 angstroms between nonbonded atoms HB and HG23
+-------  .R<VAL 47>.A<HB 6> and .R<VAL 47>.A<HG23 14>
+
+/cvmfs/soft.computecanada.ca/easybuild/software/2023/x86-64-v3/MPI/gcc12/openmpi4/ambertools/25.0/bin/teLeap: Warning!
+Close contact of 0.446 angstroms between nonbonded atoms CA and HB2
+-------  .R<LEU 45>.A<CA 3> and .R<LEU 45>.A<HB2 6>
+
+/cvmfs/soft.computecanada.ca/easybuild/software/2023/x86-64-v3/MPI/gcc12/openmpi4/ambertools/25.0/bin/teLeap: Warning!
+Close contact of 1.286 angstroms between nonbonded atoms HA and HB2
+-------  .R<LEU 45>.A<HA 4> and .R<LEU 45>.A<HB2 6>
+
+/cvmfs/soft.computecanada.ca/easybuild/software/2023/x86-64-v3/MPI/gcc12/openmpi4/ambertools/25.0/bin/teLeap: Warning!
+Close contact of 0.437 angstroms between nonbonded atoms HG and CD2
+-------  .R<LEU 45>.A<HG 9> and .R<LEU 45>.A<CD2 14>
+
+/cvmfs/soft.computecanada.ca/easybuild/software/2023/x86-64-v3/MPI/gcc12/openmpi4/ambertools/25.0/bin/teLeap: Warning!
+Close contact of 1.246 angstroms between nonbonded atoms HG and HD21
+-------  .R<LEU 45>.A<HG 9> and .R<LEU 45>.A<HD21 15>
+
+/cvmfs/soft.computecanada.ca/easybuild/software/2023/x86-64-v3/MPI/gcc12/openmpi4/ambertools/25.0/bin/teLeap: Warning!
+Close contact of 1.330 angstroms between nonbonded atoms HG and HD22
+-------  .R<LEU 45>.A<HG 9> and .R<LEU 45>.A<HD22 16>
+
+/cvmfs/soft.computecanada.ca/easybuild/software/2023/x86-64-v3/MPI/gcc12/openmpi4/ambertools/25.0/bin/teLeap: Warning!
+Close contact of 1.325 angstroms between nonbonded atoms HG and HD23
+-------  .R<LEU 45>.A<HG 9> and .R<LEU 45>.A<HD23 17>
+
+/cvmfs/soft.computecanada.ca/easybuild/software/2023/x86-64-v3/MPI/gcc12/openmpi4/ambertools/25.0/bin/teLeap: Warning!
+Close contact of 0.438 angstroms between nonbonded atoms HA and C
+-------  .R<VAL 43>.A<HA 4> and .R<VAL 43>.A<C 15>
+
+/cvmfs/soft.computecanada.ca/easybuild/software/2023/x86-64-v3/MPI/gcc12/openmpi4/ambertools/25.0/bin/teLeap: Warning!
+Close contact of 0.447 angstroms between nonbonded atoms HB and CG2
+-------  .R<VAL 43>.A<HB 6> and .R<VAL 43>.A<CG2 11>
+
+/cvmfs/soft.computecanada.ca/easybuild/software/2023/x86-64-v3/MPI/gcc12/openmpi4/ambertools/25.0/bin/teLeap: Warning!
+Close contact of 1.260 angstroms between nonbonded atoms HB and HG21
+-------  .R<VAL 43>.A<HB 6> and .R<VAL 43>.A<HG21 12>
+
+/cvmfs/soft.computecanada.ca/easybuild/software/2023/x86-64-v3/MPI/gcc12/openmpi4/ambertools/25.0/bin/teLeap: Warning!
+Close contact of 1.334 angstroms between nonbonded atoms HB and HG22
+-------  .R<VAL 43>.A<HB 6> and .R<VAL 43>.A<HG22 13>
+
+/cvmfs/soft.computecanada.ca/easybuild/software/2023/x86-64-v3/MPI/gcc12/openmpi4/ambertools/25.0/bin/teLeap: Warning!
+Close contact of 1.327 angstroms between nonbonded atoms HB and HG23
+-------  .R<VAL 43>.A<HB 6> and .R<VAL 43>.A<HG23 14>
+
+/cvmfs/soft.computecanada.ca/easybuild/software/2023/x86-64-v3/MPI/gcc12/openmpi4/ambertools/25.0/bin/teLeap: Warning!
+Close contact of 0.433 angstroms between nonbonded atoms HA and C
+-------  .R<VAL 39>.A<HA 4> and .R<VAL 39>.A<C 15>
+
+/cvmfs/soft.computecanada.ca/easybuild/software/2023/x86-64-v3/MPI/gcc12/openmpi4/ambertools/25.0/bin/teLeap: Warning!
+Close contact of 0.443 angstroms between nonbonded atoms HB and CG2
+-------  .R<VAL 39>.A<HB 6> and .R<VAL 39>.A<CG2 11>
+
+/cvmfs/soft.computecanada.ca/easybuild/software/2023/x86-64-v3/MPI/gcc12/openmpi4/ambertools/25.0/bin/teLeap: Warning!
+Close contact of 1.252 angstroms between nonbonded atoms HB and HG21
+-------  .R<VAL 39>.A<HB 6> and .R<VAL 39>.A<HG21 12>
+
+/cvmfs/soft.computecanada.ca/easybuild/software/2023/x86-64-v3/MPI/gcc12/openmpi4/ambertools/25.0/bin/teLeap: Warning!
+Close contact of 1.328 angstroms between nonbonded atoms HB and HG22
+-------  .R<VAL 39>.A<HB 6> and .R<VAL 39>.A<HG22 13>
+
+/cvmfs/soft.computecanada.ca/easybuild/software/2023/x86-64-v3/MPI/gcc12/openmpi4/ambertools/25.0/bin/teLeap: Warning!
+Close contact of 1.334 angstroms between nonbonded atoms HB and HG23
+-------  .R<VAL 39>.A<HB 6> and .R<VAL 39>.A<HG23 14>
+
+/cvmfs/soft.computecanada.ca/easybuild/software/2023/x86-64-v3/MPI/gcc12/openmpi4/ambertools/25.0/bin/teLeap: Warning!
+Close contact of 0.422 angstroms between nonbonded atoms HA and C
+-------  .R<VAL 31>.A<HA 4> and .R<VAL 31>.A<C 15>
+
+/cvmfs/soft.computecanada.ca/easybuild/software/2023/x86-64-v3/MPI/gcc12/openmpi4/ambertools/25.0/bin/teLeap: Warning!
+Close contact of 1.493 angstroms between nonbonded atoms HA and O
+-------  .R<VAL 31>.A<HA 4> and .R<VAL 31>.A<O 16>
+
+/cvmfs/soft.computecanada.ca/easybuild/software/2023/x86-64-v3/MPI/gcc12/openmpi4/ambertools/25.0/bin/teLeap: Warning!
+Close contact of 0.441 angstroms between nonbonded atoms HB and CG2
+-------  .R<VAL 31>.A<HB 6> and .R<VAL 31>.A<CG2 11>
+
+/cvmfs/soft.computecanada.ca/easybuild/software/2023/x86-64-v3/MPI/gcc12/openmpi4/ambertools/25.0/bin/teLeap: Warning!
+Close contact of 1.268 angstroms between nonbonded atoms HB and HG21
+-------  .R<VAL 31>.A<HB 6> and .R<VAL 31>.A<HG21 12>
+
+/cvmfs/soft.computecanada.ca/easybuild/software/2023/x86-64-v3/MPI/gcc12/openmpi4/ambertools/25.0/bin/teLeap: Warning!
+Close contact of 1.321 angstroms between nonbonded atoms HB and HG22
+-------  .R<VAL 31>.A<HB 6> and .R<VAL 31>.A<HG22 13>
+
+/cvmfs/soft.computecanada.ca/easybuild/software/2023/x86-64-v3/MPI/gcc12/openmpi4/ambertools/25.0/bin/teLeap: Warning!
+Close contact of 1.324 angstroms between nonbonded atoms HB and HG23
+-------  .R<VAL 31>.A<HB 6> and .R<VAL 31>.A<HG23 14>
+
+/cvmfs/soft.computecanada.ca/easybuild/software/2023/x86-64-v3/MPI/gcc12/openmpi4/ambertools/25.0/bin/teLeap: Warning!
+Close contact of 1.105 angstroms between nonbonded atoms HD1 and H
+-------  .R<HID 29>.A<HD1 10> and .R<LYS 3>.A<H 2>
+
+/cvmfs/soft.computecanada.ca/easybuild/software/2023/x86-64-v3/MPI/gcc12/openmpi4/ambertools/25.0/bin/teLeap: Warning!
+Close contact of 0.456 angstroms between nonbonded atoms CA and HB2
+-------  .R<LEU 27>.A<CA 3> and .R<LEU 27>.A<HB2 6>
+
+/cvmfs/soft.computecanada.ca/easybuild/software/2023/x86-64-v3/MPI/gcc12/openmpi4/ambertools/25.0/bin/teLeap: Warning!
+Close contact of 1.293 angstroms between nonbonded atoms HA and HB2
+-------  .R<LEU 27>.A<HA 4> and .R<LEU 27>.A<HB2 6>
+
+/cvmfs/soft.computecanada.ca/easybuild/software/2023/x86-64-v3/MPI/gcc12/openmpi4/ambertools/25.0/bin/teLeap: Warning!
+Close contact of 0.440 angstroms between nonbonded atoms HG and CD2
+-------  .R<LEU 27>.A<HG 9> and .R<LEU 27>.A<CD2 14>
+
+/cvmfs/soft.computecanada.ca/easybuild/software/2023/x86-64-v3/MPI/gcc12/openmpi4/ambertools/25.0/bin/teLeap: Warning!
+Close contact of 1.255 angstroms between nonbonded atoms HG and HD21
+-------  .R<LEU 27>.A<HG 9> and .R<LEU 27>.A<HD21 15>
+
+/cvmfs/soft.computecanada.ca/easybuild/software/2023/x86-64-v3/MPI/gcc12/openmpi4/ambertools/25.0/bin/teLeap: Warning!
+Close contact of 1.318 angstroms between nonbonded atoms HG and HD22
+-------  .R<LEU 27>.A<HG 9> and .R<LEU 27>.A<HD22 16>
+
+/cvmfs/soft.computecanada.ca/easybuild/software/2023/x86-64-v3/MPI/gcc12/openmpi4/ambertools/25.0/bin/teLeap: Warning!
+Close contact of 1.336 angstroms between nonbonded atoms HG and HD23
+-------  .R<LEU 27>.A<HG 9> and .R<LEU 27>.A<HD23 17>
+
+/cvmfs/soft.computecanada.ca/easybuild/software/2023/x86-64-v3/MPI/gcc12/openmpi4/ambertools/25.0/bin/teLeap: Warning!
+Close contact of 0.458 angstroms between nonbonded atoms CA and HB2
+-------  .R<LEU 24>.A<CA 3> and .R<LEU 24>.A<HB2 6>
+
+/cvmfs/soft.computecanada.ca/easybuild/software/2023/x86-64-v3/MPI/gcc12/openmpi4/ambertools/25.0/bin/teLeap: Warning!
+Close contact of 1.273 angstroms between nonbonded atoms HA and HB2
+-------  .R<LEU 24>.A<HA 4> and .R<LEU 24>.A<HB2 6>
+
+/cvmfs/soft.computecanada.ca/easybuild/software/2023/x86-64-v3/MPI/gcc12/openmpi4/ambertools/25.0/bin/teLeap: Warning!
+Close contact of 0.438 angstroms between nonbonded atoms HG and CD2
+-------  .R<LEU 24>.A<HG 9> and .R<LEU 24>.A<CD2 14>
+
+/cvmfs/soft.computecanada.ca/easybuild/software/2023/x86-64-v3/MPI/gcc12/openmpi4/ambertools/25.0/bin/teLeap: Warning!
+Close contact of 1.262 angstroms between nonbonded atoms HG and HD21
+-------  .R<LEU 24>.A<HG 9> and .R<LEU 24>.A<HD21 15>
+
+/cvmfs/soft.computecanada.ca/easybuild/software/2023/x86-64-v3/MPI/gcc12/openmpi4/ambertools/25.0/bin/teLeap: Warning!
+Close contact of 1.321 angstroms between nonbonded atoms HG and HD22
+-------  .R<LEU 24>.A<HG 9> and .R<LEU 24>.A<HD22 16>
+
+/cvmfs/soft.computecanada.ca/easybuild/software/2023/x86-64-v3/MPI/gcc12/openmpi4/ambertools/25.0/bin/teLeap: Warning!
+Close contact of 1.325 angstroms between nonbonded atoms HG and HD23
+-------  .R<LEU 24>.A<HG 9> and .R<LEU 24>.A<HD23 17>
+
+/cvmfs/soft.computecanada.ca/easybuild/software/2023/x86-64-v3/MPI/gcc12/openmpi4/ambertools/25.0/bin/teLeap: Warning!
+Close contact of 0.461 angstroms between nonbonded atoms CA and HB2
+-------  .R<LEU 19>.A<CA 3> and .R<LEU 19>.A<HB2 6>
+
+/cvmfs/soft.computecanada.ca/easybuild/software/2023/x86-64-v3/MPI/gcc12/openmpi4/ambertools/25.0/bin/teLeap: Warning!
+Close contact of 1.274 angstroms between nonbonded atoms HA and HB2
+-------  .R<LEU 19>.A<HA 4> and .R<LEU 19>.A<HB2 6>
+
+/cvmfs/soft.computecanada.ca/easybuild/software/2023/x86-64-v3/MPI/gcc12/openmpi4/ambertools/25.0/bin/teLeap: Warning!
+Close contact of 0.439 angstroms between nonbonded atoms HG and CD2
+-------  .R<LEU 19>.A<HG 9> and .R<LEU 19>.A<CD2 14>
+
+/cvmfs/soft.computecanada.ca/easybuild/software/2023/x86-64-v3/MPI/gcc12/openmpi4/ambertools/25.0/bin/teLeap: Warning!
+Close contact of 1.270 angstroms between nonbonded atoms HG and HD21
+-------  .R<LEU 19>.A<HG 9> and .R<LEU 19>.A<HD21 15>
+
+/cvmfs/soft.computecanada.ca/easybuild/software/2023/x86-64-v3/MPI/gcc12/openmpi4/ambertools/25.0/bin/teLeap: Warning!
+Close contact of 1.320 angstroms between nonbonded atoms HG and HD22
+-------  .R<LEU 19>.A<HG 9> and .R<LEU 19>.A<HD22 16>
+
+/cvmfs/soft.computecanada.ca/easybuild/software/2023/x86-64-v3/MPI/gcc12/openmpi4/ambertools/25.0/bin/teLeap: Warning!
+Close contact of 1.320 angstroms between nonbonded atoms HG and HD23
+-------  .R<LEU 19>.A<HG 9> and .R<LEU 19>.A<HD23 17>
+
+/cvmfs/soft.computecanada.ca/easybuild/software/2023/x86-64-v3/MPI/gcc12/openmpi4/ambertools/25.0/bin/teLeap: Warning!
+Close contact of 0.480 angstroms between nonbonded atoms CA and HB2
+-------  .R<LEU 7>.A<CA 3> and .R<LEU 7>.A<HB2 6>
+
+/cvmfs/soft.computecanada.ca/easybuild/software/2023/x86-64-v3/MPI/gcc12/openmpi4/ambertools/25.0/bin/teLeap: Warning!
+Close contact of 1.289 angstroms between nonbonded atoms HA and HB2
+-------  .R<LEU 7>.A<HA 4> and .R<LEU 7>.A<HB2 6>
+
+/cvmfs/soft.computecanada.ca/easybuild/software/2023/x86-64-v3/MPI/gcc12/openmpi4/ambertools/25.0/bin/teLeap: Warning!
+Close contact of 0.441 angstroms between nonbonded atoms HG and CD2
+-------  .R<LEU 7>.A<HG 9> and .R<LEU 7>.A<CD2 14>
+
+/cvmfs/soft.computecanada.ca/easybuild/software/2023/x86-64-v3/MPI/gcc12/openmpi4/ambertools/25.0/bin/teLeap: Warning!
+Close contact of 1.281 angstroms between nonbonded atoms HG and HD21
+-------  .R<LEU 7>.A<HG 9> and .R<LEU 7>.A<HD21 15>
+
+/cvmfs/soft.computecanada.ca/easybuild/software/2023/x86-64-v3/MPI/gcc12/openmpi4/ambertools/25.0/bin/teLeap: Warning!
+Close contact of 1.315 angstroms between nonbonded atoms HG and HD22
+-------  .R<LEU 7>.A<HG 9> and .R<LEU 7>.A<HD22 16>
+
+/cvmfs/soft.computecanada.ca/easybuild/software/2023/x86-64-v3/MPI/gcc12/openmpi4/ambertools/25.0/bin/teLeap: Warning!
+Close contact of 1.318 angstroms between nonbonded atoms HG and HD23
+-------  .R<LEU 7>.A<HG 9> and .R<LEU 7>.A<HD23 17>
+
+/cvmfs/soft.computecanada.ca/easybuild/software/2023/x86-64-v3/MPI/gcc12/openmpi4/ambertools/25.0/bin/teLeap: Warning!
+Close contact of 0.470 angstroms between nonbonded atoms CA and HB2
+-------  .R<LEU 6>.A<CA 3> and .R<LEU 6>.A<HB2 6>
+
+/cvmfs/soft.computecanada.ca/easybuild/software/2023/x86-64-v3/MPI/gcc12/openmpi4/ambertools/25.0/bin/teLeap: Warning!
+Close contact of 1.290 angstroms between nonbonded atoms HA and HB2
+-------  .R<LEU 6>.A<HA 4> and .R<LEU 6>.A<HB2 6>
+
+/cvmfs/soft.computecanada.ca/easybuild/software/2023/x86-64-v3/MPI/gcc12/openmpi4/ambertools/25.0/bin/teLeap: Warning!
+Close contact of 0.441 angstroms between nonbonded atoms HG and CD2
+-------  .R<LEU 6>.A<HG 9> and .R<LEU 6>.A<CD2 14>
+
+/cvmfs/soft.computecanada.ca/easybuild/software/2023/x86-64-v3/MPI/gcc12/openmpi4/ambertools/25.0/bin/teLeap: Warning!
+Close contact of 1.270 angstroms between nonbonded atoms HG and HD21
+-------  .R<LEU 6>.A<HG 9> and .R<LEU 6>.A<HD21 15>
+
+/cvmfs/soft.computecanada.ca/easybuild/software/2023/x86-64-v3/MPI/gcc12/openmpi4/ambertools/25.0/bin/teLeap: Warning!
+Close contact of 1.319 angstroms between nonbonded atoms HG and HD22
+-------  .R<LEU 6>.A<HG 9> and .R<LEU 6>.A<HD22 16>
+
+/cvmfs/soft.computecanada.ca/easybuild/software/2023/x86-64-v3/MPI/gcc12/openmpi4/ambertools/25.0/bin/teLeap: Warning!
+Close contact of 1.324 angstroms between nonbonded atoms HG and HD23
+-------  .R<LEU 6>.A<HG 9> and .R<LEU 6>.A<HD23 17>
+
+/cvmfs/soft.computecanada.ca/easybuild/software/2023/x86-64-v3/MPI/gcc12/openmpi4/ambertools/25.0/bin/teLeap: Warning!
+Close contact of 0.418 angstroms between nonbonded atoms HA and C
+-------  .R<VAL 5>.A<HA 4> and .R<VAL 5>.A<C 15>
+
+/cvmfs/soft.computecanada.ca/easybuild/software/2023/x86-64-v3/MPI/gcc12/openmpi4/ambertools/25.0/bin/teLeap: Warning!
+Close contact of 0.446 angstroms between nonbonded atoms HB and CG2
+-------  .R<VAL 5>.A<HB 6> and .R<VAL 5>.A<CG2 11>
+
+/cvmfs/soft.computecanada.ca/easybuild/software/2023/x86-64-v3/MPI/gcc12/openmpi4/ambertools/25.0/bin/teLeap: Warning!
+Close contact of 1.258 angstroms between nonbonded atoms HB and HG21
+-------  .R<VAL 5>.A<HB 6> and .R<VAL 5>.A<HG21 12>
+
+/cvmfs/soft.computecanada.ca/easybuild/software/2023/x86-64-v3/MPI/gcc12/openmpi4/ambertools/25.0/bin/teLeap: Warning!
+Close contact of 1.332 angstroms between nonbonded atoms HB and HG22
+-------  .R<VAL 5>.A<HB 6> and .R<VAL 5>.A<HG22 13>
+
+/cvmfs/soft.computecanada.ca/easybuild/software/2023/x86-64-v3/MPI/gcc12/openmpi4/ambertools/25.0/bin/teLeap: Warning!
+Close contact of 1.330 angstroms between nonbonded atoms HB and HG23
+-------  .R<VAL 5>.A<HB 6> and .R<VAL 5>.A<HG23 14>
+
+/cvmfs/soft.computecanada.ca/easybuild/software/2023/x86-64-v3/MPI/gcc12/openmpi4/ambertools/25.0/bin/teLeap: Warning!
+Close contact of 1.451 angstroms between nonbonded atoms H and H1
+-------  .R<ALA 2>.A<H 2> and .R<NMET 1>.A<H1 2>
+
+/cvmfs/soft.computecanada.ca/easybuild/software/2023/x86-64-v3/MPI/gcc12/openmpi4/ambertools/25.0/bin/teLeap: Warning!
+Close contact of 1.270 angstroms between nonbonded atoms H4 and ZN
+-------  .R<TSA 243>.A<H4 22> and .R<ZN 244>.A<ZN 1>
+Checking parameters for unit 'system'.
+Checking for bond parameters.
+Checking for angle parameters.
+check:  Warnings: 244
+Unit is OK.
+> 
+> quit
+	Quit
+
+Exiting LEaP: Errors = 0; Warnings = 247; Notes = 0.
+log started: Mon Nov 23 00:00:07 2026
+
+Log file: ./leap.log
+>> #
+>> # ----- leaprc for loading the ff14SB force field
+>> # ----- NOTE: this is designed for PDB format 3!
+>> #
+>> #	load atom type hybridizations
+>> #
+>> addAtomTypes {
+>> 	{ "H"   "H" "sp3" }
+>> 	{ "HO"  "H" "sp3" }
+>> 	{ "HS"  "H" "sp3" }
+>> 	{ "H1"  "H" "sp3" }
+>> 	{ "H2"  "H" "sp3" }
+>> 	{ "H3"  "H" "sp3" }
+>> 	{ "H4"  "H" "sp3" }
+>> 	{ "H5"  "H" "sp3" }
+>> 	{ "HW"  "H" "sp3" }
+>> 	{ "HC"  "H" "sp3" }
+>> 	{ "HA"  "H" "sp3" }
+>> 	{ "HP"  "H" "sp3" }
+>> 	{ "HZ"  "H" "sp3" }
+>> 	{ "OH"  "O" "sp3" }
+>> 	{ "OS"  "O" "sp3" }
+>> 	{ "O"   "O" "sp2" }
+>> 	{ "O2"  "O" "sp2" }
+>> 	{ "OP"  "O" "sp2" }
+>> 	{ "OW"  "O" "sp3" }
+>> 	{ "CT"  "C" "sp3" }
+>> 	{ "CX"  "C" "sp3" }
+>> 	{ "C8"  "C" "sp3" }
+>> 	{ "2C"  "C" "sp3" }
+>> 	{ "3C"  "C" "sp3" }
+>> 	{ "CH"  "C" "sp3" }
+>> 	{ "CS"  "C" "sp2" }
+>> 	{ "C"   "C" "sp2" }
+>> 	{ "CO"   "C" "sp2" }
+>> 	{ "C*"  "C" "sp2" }
+>> 	{ "CA"  "C" "sp2" }
+>> 	{ "CB"  "C" "sp2" }
+>> 	{ "CC"  "C" "sp2" }
+>> 	{ "CN"  "C" "sp2" }
+>> 	{ "CM"  "C" "sp2" }
+>> 	{ "CK"  "C" "sp2" }
+>> 	{ "CQ"  "C" "sp2" }
+>> 	{ "CD"  "C" "sp2" }
+>> 	{ "C5"  "C" "sp2" }
+>> 	{ "C4"  "C" "sp2" }
+>> 	{ "CP"  "C" "sp2" }
+>> 	{ "CI"  "C" "sp3" }
+>> 	{ "CJ"  "C" "sp2" }
+>> 	{ "CW"  "C" "sp2" }
+>> 	{ "CV"  "C" "sp2" }
+>> 	{ "CR"  "C" "sp2" }
+>> 	{ "CA"  "C" "sp2" }
+>> 	{ "CY"  "C" "sp2" }
+>> 	{ "C0"  "Ca" "sp3" }
+>> 	{ "MG"  "Mg" "sp3" }
+>> 	{ "N"   "N" "sp2" }
+>> 	{ "NA"  "N" "sp2" }
+>> 	{ "N2"  "N" "sp2" }
+>> 	{ "N*"  "N" "sp2" }
+>> 	{ "NP"  "N" "sp2" }
+>> 	{ "NQ"  "N" "sp2" }
+>> 	{ "NB"  "N" "sp2" }
+>> 	{ "NC"  "N" "sp2" }
+>> 	{ "NT"  "N" "sp3" }
+>> 	{ "NY"  "N" "sp2" }
+>> 	{ "N3"  "N" "sp3" }
+>> 	{ "S"   "S" "sp3" }
+>> 	{ "SH"  "S" "sp3" }
+>> 	{ "P"   "P" "sp3" }
+>> 	{ "LP"  ""  "sp3" }
+>> 	{ "EP"  ""  "sp3" }
+>> 	{ "F"   "F" "sp3" }
+>> 	{ "Cl"  "Cl" "sp3" }
+>> 	{ "Br"  "Br" "sp3" }
+>> 	{ "I"   "I"  "sp3" }
+>> }
+>> #
+>> #	Load the main parameter set.
+>> #
+>> parm10 = loadamberparams parm10.dat
+Loading parameters: /cvmfs/soft.computecanada.ca/easybuild/software/2023/x86-64-v3/MPI/gcc12/openmpi4/ambertools/25.0/dat/leap/parm/parm10.dat
+Reading title:
+PARM99 + frcmod.ff99SB + frcmod.parmbsc0 + OL3 for RNA
+>> frcmod14SB = loadamberparams frcmod.ff14SB
+Loading parameters: /cvmfs/soft.computecanada.ca/easybuild/software/2023/x86-64-v3/MPI/gcc12/openmpi4/ambertools/25.0/dat/leap/parm/frcmod.ff14SB
+Reading force field modification type file (frcmod)
+Reading title:
+ff14SB protein backbone and sidechain parameters
+>> #
+>> #	Load main chain and terminating amino acid libraries
+>> #
+>> loadOff amino12.lib
+Loading library: /cvmfs/soft.computecanada.ca/easybuild/software/2023/x86-64-v3/MPI/gcc12/openmpi4/ambertools/25.0/dat/leap/lib/amino12.lib
+Loading: ALA
+Loading: ARG
+Loading: ASH
+Loading: ASN
+Loading: ASP
+Loading: CYM
+Loading: CYS
+Loading: CYX
+Loading: GLH
+Loading: GLN
+Loading: GLU
+Loading: GLY
+Loading: HID
+Loading: HIE
+Loading: HIP
+Loading: HYP
+Loading: ILE
+Loading: LEU
+Loading: LYN
+Loading: LYS
+Loading: MET
+Loading: PHE
+Loading: PRO
+Loading: SER
+Loading: THR
+Loading: TRP
+Loading: TYR
+Loading: VAL
+>> loadOff aminoct12.lib
+Loading library: /cvmfs/soft.computecanada.ca/easybuild/software/2023/x86-64-v3/MPI/gcc12/openmpi4/ambertools/25.0/dat/leap/lib/aminoct12.lib
+Loading: CALA
+Loading: CARG
+Loading: CASN
+Loading: CASP
+Loading: CCYS
+Loading: CCYX
+Loading: CGLN
+Loading: CGLU
+Loading: CGLY
+Loading: CHID
+Loading: CHIE
+Loading: CHIP
+Loading: CHYP
+Loading: CILE
+Loading: CLEU
+Loading: CLYS
+Loading: CMET
+Loading: CPHE
+Loading: CPRO
+Loading: CSER
+Loading: CTHR
+Loading: CTRP
+Loading: CTYR
+Loading: CVAL
+Loading: NHE
+Loading: NME
+>> loadOff aminont12.lib
+Loading library: /cvmfs/soft.computecanada.ca/easybuild/software/2023/x86-64-v3/MPI/gcc12/openmpi4/ambertools/25.0/dat/leap/lib/aminont12.lib
+Loading: ACE
+Loading: NALA
+Loading: NARG
+Loading: NASN
+Loading: NASP
+Loading: NCYS
+Loading: NCYX
+Loading: NGLN
+Loading: NGLU
+Loading: NGLY
+Loading: NHID
+Loading: NHIE
+Loading: NHIP
+Loading: NILE
+Loading: NLEU
+Loading: NLYS
+Loading: NMET
+Loading: NPHE
+Loading: NPRO
+Loading: NSER
+Loading: NTHR
+Loading: NTRP
+Loading: NTYR
+Loading: NVAL
+>> 
+>> #
+>> #	Define the PDB name map for the amino acids
+>> #
+>> addPdbResMap {
+>>   { 0 "HYP" "HYP" } { 1 "HYP" "CHYP" }
+>>   { 0 "ALA" "NALA" } { 1 "ALA" "CALA" }
+>>   { 0 "ARG" "NARG" } { 1 "ARG" "CARG" }
+>>   { 0 "ASN" "NASN" } { 1 "ASN" "CASN" }
+>>   { 0 "ASP" "NASP" } { 1 "ASP" "CASP" }
+>>   { 0 "CYS" "NCYS" } { 1 "CYS" "CCYS" }
+>>   { 0 "CYX" "NCYX" } { 1 "CYX" "CCYX" }
+>>   { 0 "GLN" "NGLN" } { 1 "GLN" "CGLN" }
+>>   { 0 "GLU" "NGLU" } { 1 "GLU" "CGLU" }
+>>   { 0 "GLY" "NGLY" } { 1 "GLY" "CGLY" }
+>>   { 0 "HID" "NHID" } { 1 "HID" "CHID" }
+>>   { 0 "HIE" "NHIE" } { 1 "HIE" "CHIE" }
+>>   { 0 "HIP" "NHIP" } { 1 "HIP" "CHIP" }
+>>   { 0 "ILE" "NILE" } { 1 "ILE" "CILE" }
+>>   { 0 "LEU" "NLEU" } { 1 "LEU" "CLEU" }
+>>   { 0 "LYS" "NLYS" } { 1 "LYS" "CLYS" }
+>>   { 0 "MET" "NMET" } { 1 "MET" "CMET" }
+>>   { 0 "PHE" "NPHE" } { 1 "PHE" "CPHE" }
+>>   { 0 "PRO" "NPRO" } { 1 "PRO" "CPRO" }
+>>   { 0 "SER" "NSER" } { 1 "SER" "CSER" }
+>>   { 0 "THR" "NTHR" } { 1 "THR" "CTHR" }
+>>   { 0 "TRP" "NTRP" } { 1 "TRP" "CTRP" }
+>>   { 0 "TYR" "NTYR" } { 1 "TYR" "CTYR" }
+>>   { 0 "VAL" "NVAL" } { 1 "VAL" "CVAL" }
+>>   { 0 "HIS" "NHIS" } { 1 "HIS" "CHIS" }
+>> }
+>> 
+>> #
+>> # assume that most often proteins use HIE
+>> #
+>> NHIS = NHIE
+>> HIS = HIE
+>> CHIS = CHIE
+> 
+> source leaprc.gaff2
+----- Source: /cvmfs/soft.computecanada.ca/easybuild/software/2023/x86-64-v3/MPI/gcc12/openmpi4/ambertools/25.0/dat/leap/cmd/leaprc.gaff2
+----- Source of /cvmfs/soft.computecanada.ca/easybuild/software/2023/x86-64-v3/MPI/gcc12/openmpi4/ambertools/25.0/dat/leap/cmd/leaprc.gaff2 done
+>> logFile leap.log
+log started: Mon Nov 23 00:00:07 2026
+
+Log file: ./leap.log
+>> #
+>> # ----- leaprc for loading the general Amber Force field.
+>> #       This file is mostly for use with Antechamber
+>> #
+>> #	load atom type hybridizations
+>> #
+>> addAtomTypes {
+>> 	{ "h1"  "H" "sp3" }
+>> 	{ "h2"  "H" "sp3" }
+>> 	{ "h3"  "H" "sp3" }
+>> 	{ "h4"  "H" "sp3" }
+>> 	{ "h5"  "H" "sp3" }
+>> 	{ "ha"  "H" "sp3" }
+>> 	{ "hc"  "H" "sp3" }
+>> 	{ "hn"  "H" "sp3" }
+>> 	{ "ho"  "H" "sp3" }
+>> 	{ "hp"  "H" "sp3" }
+>> 	{ "hs"  "H" "sp3" }
+>> 	{ "hw"  "H" "sp3" }
+>> 	{ "hx"  "H" "sp3" }
+>> 	{ "o"  "O" "sp2" }
+>> 	{ "o2"  "O" "sp2" }
+>> 	{ "oh"  "O" "sp3" }
+>> 	{ "op"  "O" "sp3" }
+>> 	{ "oq"  "O" "sp3" }
+>> 	{ "os"  "O" "sp3" }
+>> 	{ "ow"  "O" "sp3" }
+>> 	{ "c"  "C" "sp2" }
+>> 	{ "c1"  "C" "sp2" }
+>> 	{ "c2"  "C" "sp2" }
+>> 	{ "c3"  "C" "sp3" }
+>> 	{ "c5"  "C" "sp3" }
+>> 	{ "c6"  "C" "sp3" }
+>> 	{ "ca"  "C" "sp2" }
+>> 	{ "cc"  "C" "sp2" }
+>> 	{ "cd"  "C" "sp2" }
+>> 	{ "ce"  "C" "sp2" }
+>> 	{ "cf"  "C" "sp2" }
+>> 	{ "cg"  "C" "sp2" }
+>> 	{ "ch"  "C" "sp2" }
+>> 	{ "cp"  "C" "sp2" }
+>> 	{ "cs"  "C" "sp2" }
+>> 	{ "cq"  "C" "sp2" }
+>> 	{ "cu"  "C" "sp2" }
+>> 	{ "cv"  "C" "sp2" }
+>> 	{ "cx"  "C" "sp2" }
+>> 	{ "cy"  "C" "sp2" }
+>> 	{ "cz"  "C" "sp2" }
+>> 	{ "n"   "N" "sp2" }
+>> 	{ "n1"  "N" "sp2" }
+>> 	{ "n2"  "N" "sp2" }
+>> 	{ "n3"  "N" "sp3" }
+>> 	{ "n4"  "N" "sp3" }
+>> 	{ "n5"  "N" "sp3" }
+>> 	{ "n6"  "N" "sp3" }
+>> 	{ "n7"  "N" "sp3" }
+>> 	{ "n8"  "N" "sp3" }
+>> 	{ "n9"  "N" "sp3" }
+>> 	{ "na"  "N" "sp2" }
+>> 	{ "nb"  "N" "sp2" }
+>> 	{ "nc"  "N" "sp2" }
+>> 	{ "nd"  "N" "sp2" }
+>> 	{ "ne"  "N" "sp2" }
+>> 	{ "nf"  "N" "sp2" }
+>> 	{ "nh"  "N" "sp2" }
+>> 	{ "ni"  "N" "sp2" }
+>> 	{ "nj"  "N" "sp2" }
+>> 	{ "nk"  "N" "sp3" }
+>> 	{ "nl"  "N" "sp3" }
+>> 	{ "nm"  "N" "sp2" }
+>> 	{ "nn"  "N" "sp2" }
+>> 	{ "no"  "N" "sp2" }
+>> 	{ "np"  "N" "sp3" }
+>> 	{ "nq"  "N" "sp3" }
+>> 	{ "ns"  "N" "sp2" }
+>> 	{ "nt"  "N" "sp2" }
+>> 	{ "nu"  "N" "sp2" }
+>> 	{ "nv"  "N" "sp2" }
+>> 	{ "nx"  "N" "sp3" }
+>> 	{ "ny"  "N" "sp3" }
+>> 	{ "nz"  "N" "sp3" }
+>> 	{ "n+"  "N" "sp3" }
+>> 	{ "s"   "S" "sp2" }
+>> 	{ "s2"   "S" "sp2" }
+>> 	{ "s3"   "S" "sp3" }
+>> 	{ "s4"   "S" "sp3" }
+>> 	{ "s6"   "S" "sp3" }
+>> 	{ "sh"   "S" "sp3" }
+>> 	{ "sp"   "S" "sp3" }
+>> 	{ "sq"   "S" "sp3" }
+>> 	{ "ss"   "S" "sp3" }
+>> 	{ "sx"   "S" "sp3" }
+>> 	{ "sy"   "S" "sp3" }
+>> 	{ "p2"   "P" "sp2" }
+>> 	{ "p3"   "P" "sp3" }
+>> 	{ "p4"   "P" "sp3" }
+>> 	{ "p5"   "P" "sp3" }
+>> 	{ "pb"   "P" "sp3" }
+>> 	{ "pc"   "P" "sp3" }
+>> 	{ "pd"   "P" "sp3" }
+>> 	{ "pe"   "P" "sp3" }
+>> 	{ "pf"   "P" "sp3" }
+>> 	{ "px"   "P" "sp3" }
+>> 	{ "py"   "P" "sp3" }
+>> 	{ "f"   "F" "sp3" }
+>> 	{ "cl"  "Cl" "sp3" }
+>> 	{ "br"  "Br" "sp3" }
+>> 	{ "i"   "I"  "sp3" }
+>> }
+>> #
+>> #	Load the general force field parameter set.
+>> #
+>> gaff = loadamberparams gaff2.dat
+Loading parameters: /cvmfs/soft.computecanada.ca/easybuild/software/2023/x86-64-v3/MPI/gcc12/openmpi4/ambertools/25.0/dat/leap/parm/gaff2.dat
+Reading title:
+AMBER General Force Field for organic molecules (Version 2.2.20, March 2021)
+> 
+> source leaprc.water.tip3p
+----- Source: /cvmfs/soft.computecanada.ca/easybuild/software/2023/x86-64-v3/MPI/gcc12/openmpi4/ambertools/25.0/dat/leap/cmd/leaprc.water.tip3p
+----- Source of /cvmfs/soft.computecanada.ca/easybuild/software/2023/x86-64-v3/MPI/gcc12/openmpi4/ambertools/25.0/dat/leap/cmd/leaprc.water.tip3p done
+>> #
+>> #       Load water and ions for TIP3P + Li/Merz monovalent ions 
+>> #       + Joung-Chetham monovalent ions
+>> #       + Li/Merz highly charged ions (+2 to +4, 12-6 normal usage set)
+>> #
+>> #       Note: the Li/Merz monovalent set is loaded only to get Tl+,
+>> #          Cu+, Ag+ NH4+, H3O+.  Since we load Joung-Cheatham second,
+>> #          the alkali halide parameters come from the Joung-Cheatham set
+>> #
+>> addAtomTypes {
+>> 	{ "HW"  "H" "sp3" }
+>> 	{ "OW"  "O" "sp3" }
+>> 	{ "F-"   "F" "sp3" }
+>> 	{ "Cl-"  "Cl" "sp3" }
+>> 	{ "Br-"  "Br" "sp3" }
+>> 	{ "I-"   "I"  "sp3" }
+>> 	{ "Li+"  "Li"  "sp3" }
+>> 	{ "Na+"  "Na"  "sp3" }
+>> 	{ "K+"  "K"  "sp3" }
+>> 	{ "Rb+"  "Rb"  "sp3" }
+>> 	{ "Cs+"  "Cs"  "sp3" }
+>> 	{ "Mg+"  "Mg"  "sp3" }
+>>     { "Tl+"  "Tl"  "sp3" }
+>>     { "Cu+"  "Cu"  "sp3" }
+>>     { "Ag+"  "Ag"  "sp3" }
+>>     { "NH4+"  "N"  "sp3" }
+>>     { "H3O+"  "O"  "sp3" }
+>>     { "Be2+" "Be"  "sp3" }
+>>     { "Cu2+" "Cu"  "sp3" }
+>>     { "Ni2+" "Ni"  "sp3" }
+>>     { "Pt2+" "Pt"  "sp3" }
+>>     { "Zn2+" "Zn"  "sp3" }
+>>     { "Co2+" "Co"  "sp3" }
+>>     { "Pd2+" "Pd"  "sp3" }
+>>     { "Ag2+" "Ag"  "sp3" }
+>>     { "Cr2+" "Cr"  "sp3" }
+>>     { "Fe2+" "Fe"  "sp3" }
+>>     { "Mg2+" "Mg"  "sp3" }
+>>     { "V2+"  "V"   "sp3" }
+>>     { "Mn2+" "Mn"  "sp3" }
+>>     { "Hg2+" "Hg"  "sp3" }
+>>     { "Cd2+" "Cd"  "sp3" }
+>>     { "Yb2+" "Yb"  "sp3" }
+>>     { "Ca2+" "Ca"  "sp3" }
+>>     { "Sn2+" "Sn"  "sp3" }
+>>     { "Pb2+" "Pb"  "sp3" }
+>>     { "Eu2+" "Eu"  "sp3" }
+>>     { "Sr2+" "Sr"  "sp3" }
+>>     { "Sm2+" "Sm"  "sp3" }
+>>     { "Ba2+" "Ba"  "sp3" }
+>>     { "Ra2+" "Ra"  "sp3" }
+>>     { "Al3+" "Al"  "sp3" }
+>>     { "Fe3+" "Fe"  "sp3" }
+>>     { "Cr3+" "Cr"  "sp3" }
+>>     { "In3+" "In"  "sp3" }
+>>     { "Tl3+" "Tl"  "sp3" }
+>>     { "Y3+"  "Y"   "sp3" }
+>>     { "La3+" "La"  "sp3" }
+>>     { "Ce3+" "Ce"  "sp3" }
+>>     { "Pr3+" "Pr"  "sp3" }
+>>     { "Nd3+" "Nd"  "sp3" }
+>>     { "Sm3+" "Sm"  "sp3" }
+>>     { "Eu3+" "Eu"  "sp3" }
+>>     { "Gd3+" "Gd"  "sp3" }
+>>     { "Tb3+" "Tb"  "sp3" }
+>>     { "Dy3+" "Dy"  "sp3" }
+>>     { "Er3+" "Er"  "sp3" }
+>>     { "Tm3+" "Tm"  "sp3" }
+>>     { "Lu3+" "Lu"  "sp3" }
+>>     { "Hf4+" "Hf"  "sp3" }
+>>     { "Zr4+" "Zr"  "sp3" }
+>>     { "Ce4+" "Ce"  "sp3" }
+>>     { "U4+"  "U"   "sp3" }
+>>     { "Pu4+" "Pu"  "sp3" }
+>>     { "Th4+" "Th"  "sp3" }
+>> }
+>> loadOff atomic_ions.lib
+Loading library: /cvmfs/soft.computecanada.ca/easybuild/software/2023/x86-64-v3/MPI/gcc12/openmpi4/ambertools/25.0/dat/leap/lib/atomic_ions.lib
+Loading: AG
+Loading: AL
+Loading: Ag
+Loading: BA
+Loading: BR
+Loading: Be
+Loading: CA
+Loading: CD
+Loading: CE
+Loading: CL
+Loading: CO
+Loading: CR
+Loading: CS
+Loading: CU
+Loading: CU1
+Loading: Ce
+Loading: Cl-
+Loading: Cr
+Loading: Dy
+Loading: EU
+Loading: EU3
+Loading: Er
+Loading: F
+Loading: FE
+Loading: FE2
+Loading: GD3
+Loading: H3O+
+Loading: HE+
+Loading: HG
+Loading: HZ+
+Loading: Hf
+Loading: IN
+Loading: IOD
+Loading: K
+Loading: K+
+Loading: LA
+Loading: LI
+Loading: LU
+Loading: MG
+Loading: MN
+Loading: NA
+Loading: NH4
+Loading: NI
+Loading: Na+
+Loading: Nd
+Loading: PB
+Loading: PD
+Loading: PR
+Loading: PT
+Loading: Pu
+Loading: RB
+Loading: Ra
+Loading: SM
+Loading: SR
+Loading: Sm
+Loading: Sn
+Loading: TB
+Loading: TL
+Loading: Th
+Loading: Tl
+Loading: Tm
+Loading: U4+
+Loading: V2+
+Loading: Y
+Loading: YB2
+Loading: ZN
+Loading: Zr
+>> loadOff solvents.lib
+Loading library: /cvmfs/soft.computecanada.ca/easybuild/software/2023/x86-64-v3/MPI/gcc12/openmpi4/ambertools/25.0/dat/leap/lib/solvents.lib
+Loading: CHCL3BOX
+Loading: DC4
+Loading: FB3
+Loading: FB3BOX
+Loading: FB4
+Loading: FB4BOX
+Loading: MEOHBOX
+Loading: NMABOX
+Loading: O3P
+Loading: OP3
+Loading: OPC
+Loading: OPC3BOX
+Loading: OPC3POLBOX
+Loading: OPCBOX
+Loading: PL3
+Loading: POL3BOX
+Loading: QSPCFWBOX
+Loading: SPC
+Loading: SPCBOX
+Loading: SPCFWBOX
+Loading: SPF
+Loading: SPG
+Loading: T4E
+Loading: TIP3PBOX
+Loading: TIP3PFBOX
+Loading: TIP4PBOX
+Loading: TIP4PEWBOX
+Loading: TIP5PBOX
+Loading: TP3
+Loading: TP4
+Loading: TP5
+Loading: TPF
+>> HOH = TP3
+>> WAT = TP3
+>> loadAmberParams frcmod.tip3p
+Loading parameters: /cvmfs/soft.computecanada.ca/easybuild/software/2023/x86-64-v3/MPI/gcc12/openmpi4/ambertools/25.0/dat/leap/parm/frcmod.tip3p
+Reading force field modification type file (frcmod)
+Reading title:
+This is the additional/replacement parameter set for TIP3P water
+>> loadAmberParams frcmod.ions1lm_126_tip3p
+Loading parameters: /cvmfs/soft.computecanada.ca/easybuild/software/2023/x86-64-v3/MPI/gcc12/openmpi4/ambertools/25.0/dat/leap/parm/frcmod.ions1lm_126_tip3p
+Reading force field modification type file (frcmod)
+Reading title:
+Li/Merz ion parameters of monovalent ions for TIP3P water model (12-6 normal usage set)
+>> loadAmberParams frcmod.ionsjc_tip3p
+Loading parameters: /cvmfs/soft.computecanada.ca/easybuild/software/2023/x86-64-v3/MPI/gcc12/openmpi4/ambertools/25.0/dat/leap/parm/frcmod.ionsjc_tip3p
+Reading force field modification type file (frcmod)
+Reading title:
+Monovalent ion parameters for Ewald and TIP3P water from Joung & Cheatham JPCB (2008)
+>> loadAmberParams frcmod.ions234lm_126_tip3p
+Loading parameters: /cvmfs/soft.computecanada.ca/easybuild/software/2023/x86-64-v3/MPI/gcc12/openmpi4/ambertools/25.0/dat/leap/parm/frcmod.ions234lm_126_tip3p
+Reading force field modification type file (frcmod)
+Reading title:
+Li/Merz ion parameters of divalent to tetravalent ions for TIP3P water model (12-6 normal usage set)
+>> 
+> 
+> 
+> loadamberparams /global/home/hpc4763/RFdiffusion2/namd_md/toppar/tsa_keto/tsa_keto_gaff2.frcmod
+Loading parameters: /global/home/hpc4763/RFdiffusion2/namd_md/toppar/tsa_keto/tsa_keto_gaff2.frcmod
+Reading force field modification type file (frcmod)
+Reading title:
+Remark line goes here
+> TSA = loadmol2   /global/home/hpc4763/RFdiffusion2/namd_md/toppar/tsa_keto/tsa_keto_site.mol2
+Loading Mol2 file: /global/home/hpc4763/RFdiffusion2/namd_md/toppar/tsa_keto/tsa_keto_site.mol2
+Reading MOLECULE named TSA
+> 
+> prot = loadpdb /global/home/hpc4763/RFdiffusion2/namd_md/systems/6E6I_T100_d0_s3_gaff2/chain_A_amber.pdb
+Loading PDB file: /global/home/hpc4763/RFdiffusion2/namd_md/systems/6E6I_T100_d0_s3_gaff2/chain_A_amber.pdb
+Matching PDB residue names to LEaP variables.
+Mapped residue MET, term: Terminal/beginning, seq. number: 0 to: NMET.
+Mapped residue LEU, term: Terminal/last, seq. number: 241 to: CLEU.
+  Added missing heavy atom: .R<CLEU 242>.A<OXT 20>
+  total atoms in file: 1698
+  Leap added 1756 missing atoms according to residue templates:
+       1 Heavy
+       1755 H / lone pairs
+> zn   = loadpdb /global/home/hpc4763/RFdiffusion2/namd_md/systems/6E6I_T100_d0_s3_keto_h10/chain_A_zn_h10.pdb
+Loading PDB file: /global/home/hpc4763/RFdiffusion2/namd_md/systems/6E6I_T100_d0_s3_keto_h10/chain_A_zn_h10.pdb
+Matching PDB residue names to LEaP variables.
+  total atoms in file: 1
+> 
+> system = combine { prot TSA zn }
+  Sequence: default_name
+  Sequence: TSA
+  Sequence: default_name
+> 
+> charge system
+Total unperturbed charge:   0.001000
+Total perturbed charge:     0.001000
+> 
+> solvatebox system TIP3PBOX 12.0
+  Solute vdw bounding box:              36.725 59.310 46.791
+  Total bounding box for atom centers:  60.725 83.310 70.791
+  Solvent unit box:                     18.774 18.774 18.774
+The number of boxes:  x= 4  y= 5  z= 4
+  Total vdw box size:                   63.450 86.657 73.748 angstroms.
+  Volume: 405492.921 A^3 
+  Total mass 199367.078 amu,  Density 0.816 g/cc
+  Added 9710 residues.
+> 
+> addIons system Na+ 0
+
+/cvmfs/soft.computecanada.ca/easybuild/software/2023/x86-64-v3/MPI/gcc12/openmpi4/ambertools/25.0/bin/teLeap: Warning!
+addIons: 1st Ion & target unit have charges of the same sign:
+     unit charge = 0.001; ion1 charge = 1;
+     can't neutralize.
+> addIons system Cl- 0
+ 0.001000 0 1 0
+0 Cl- ion required to neutralize.
+Adding 0 counter ions to "system" using 1A grid
+> addIonsRand system Na+ 14 Cl- 14
+Adding 28 counter ions to "system". 9682 solvent molecules will remain.
+0: Placed Na+ in system at (-12.24, -7.42, -32.01).
+Placed Cl- in system at (-13.91, -34.98, -11.02).
+0: Placed Na+ in system at (6.86, 22.79, 28.65).
+Placed Cl- in system at (-15.18, 23.63, 17.16).
+0: Placed Na+ in system at (6.28, -16.60, 30.82).
+Placed Cl- in system at (28.52, 41.29, -9.20).
+0: Placed Na+ in system at (26.76, -15.49, 19.42).
+Placed Cl- in system at (-3.74, 40.19, -34.80).
+0: Placed Na+ in system at (21.44, 28.76, -21.28).
+Placed Cl- in system at (7.30, 25.18, 31.54).
+0: Placed Na+ in system at (15.58, 39.45, -8.86).
+Placed Cl- in system at (-26.45, -13.24, -12.36).
+0: Placed Na+ in system at (-10.99, -1.42, -20.56).
+Placed Cl- in system at (-22.52, -16.14, -16.03).
+0: Placed Na+ in system at (-18.80, -5.62, 21.79).
+Placed Cl- in system at (19.64, -38.01, 20.07).
+0: Placed Na+ in system at (19.85, 0.57, 17.09).
+Placed Cl- in system at (8.03, 38.47, 24.19).
+0: Placed Na+ in system at (23.63, 1.31, 1.17).
+Placed Cl- in system at (27.44, 10.96, 3.48).
+0: Placed Na+ in system at (-5.74, -29.89, 6.40).
+Placed Cl- in system at (6.86, -33.54, -27.67).
+0: Placed Na+ in system at (6.28, 39.72, 30.82).
+Placed Cl- in system at (13.02, 28.64, -10.60).
+0: Placed Na+ in system at (-13.22, -9.65, 21.53).
+Placed Cl- in system at (-24.91, -15.62, 27.17).
+0: Placed Na+ in system at (-10.75, 38.47, 24.19).
+Placed Cl- in system at (20.96, 37.89, 12.00).
+> 
+> saveamberparm system system.prmtop system.inpcrd
+Checking Unit.
+Building topology.
+Building atom parameters.
+Building bond parameters.
+Building angle parameters.
+Building proper torsion parameters.
+Building improper torsion parameters.
+ total 664 improper torsions applied
+Building H-Bond parameters.
+Incorporating Non-Bonded adjustments.
+Not Marking per-residue atom chain types.
+Marking per-residue atom chain types.
+  (Residues lacking connect0/connect1 - 
+   these don't have chain types marked:
+
+	res	total affected
+
+	CLEU	1
+	NMET	1
+	TSA	1
+	WAT	9682
+  )
+ (no restraints)
+> savepdb       system system.pdb
+Writing pdb file: system.pdb
+   printing CRYST1 record to PDB file with box info
+
+/cvmfs/soft.computecanada.ca/easybuild/software/2023/x86-64-v3/MPI/gcc12/openmpi4/ambertools/25.0/bin/teLeap: Warning!
+ Converting N-terminal residue name to PDB format: NMET -> MET
+
+/cvmfs/soft.computecanada.ca/easybuild/software/2023/x86-64-v3/MPI/gcc12/openmpi4/ambertools/25.0/bin/teLeap: Warning!
+ Converting C-terminal residue name to PDB format: CLEU -> LEU
+> 
+> check system
+Checking 'system'....
+
+/cvmfs/soft.computecanada.ca/easybuild/software/2023/x86-64-v3/MPI/gcc12/openmpi4/ambertools/25.0/bin/teLeap: Warning!
+Close contact of 0.457 angstroms between nonbonded atoms CA and HB2
+-------  .R<CLEU 242>.A<CA 3> and .R<CLEU 242>.A<HB2 6>
+
+/cvmfs/soft.computecanada.ca/easybuild/software/2023/x86-64-v3/MPI/gcc12/openmpi4/ambertools/25.0/bin/teLeap: Warning!
+Close contact of 1.288 angstroms between nonbonded atoms HA and HB2
+-------  .R<CLEU 242>.A<HA 4> and .R<CLEU 242>.A<HB2 6>
+
+/cvmfs/soft.computecanada.ca/easybuild/software/2023/x86-64-v3/MPI/gcc12/openmpi4/ambertools/25.0/bin/teLeap: Warning!
+Close contact of 0.442 angstroms between nonbonded atoms HG and CD2
+-------  .R<CLEU 242>.A<HG 9> and .R<CLEU 242>.A<CD2 14>
+
+/cvmfs/soft.computecanada.ca/easybuild/software/2023/x86-64-v3/MPI/gcc12/openmpi4/ambertools/25.0/bin/teLeap: Warning!
+Close contact of 1.268 angstroms between nonbonded atoms HG and HD21
+-------  .R<CLEU 242>.A<HG 9> and .R<CLEU 242>.A<HD21 15>
+
+/cvmfs/soft.computecanada.ca/easybuild/software/2023/x86-64-v3/MPI/gcc12/openmpi4/ambertools/25.0/bin/teLeap: Warning!
+Close contact of 1.326 angstroms between nonbonded atoms HG and HD22
+-------  .R<CLEU 242>.A<HG 9> and .R<CLEU 242>.A<HD22 16>
+
+/cvmfs/soft.computecanada.ca/easybuild/software/2023/x86-64-v3/MPI/gcc12/openmpi4/ambertools/25.0/bin/teLeap: Warning!
+Close contact of 1.321 angstroms between nonbonded atoms HG and HD23
+-------  .R<CLEU 242>.A<HG 9> and .R<CLEU 242>.A<HD23 17>
+
+/cvmfs/soft.computecanada.ca/easybuild/software/2023/x86-64-v3/MPI/gcc12/openmpi4/ambertools/25.0/bin/teLeap: Warning!
+Close contact of 1.292 angstroms between nonbonded atoms HB3 and HG12
+-------  .R<ALA 237>.A<HB3 8> and .R<VAL 207>.A<HG12 9>
+
+/cvmfs/soft.computecanada.ca/easybuild/software/2023/x86-64-v3/MPI/gcc12/openmpi4/ambertools/25.0/bin/teLeap: Warning!
+Close contact of 0.459 angstroms between nonbonded atoms CA and HB2
+-------  .R<LEU 235>.A<CA 3> and .R<LEU 235>.A<HB2 6>
+
+/cvmfs/soft.computecanada.ca/easybuild/software/2023/x86-64-v3/MPI/gcc12/openmpi4/ambertools/25.0/bin/teLeap: Warning!
+Close contact of 1.288 angstroms between nonbonded atoms HA and HB2
+-------  .R<LEU 235>.A<HA 4> and .R<LEU 235>.A<HB2 6>
+
+/cvmfs/soft.computecanada.ca/easybuild/software/2023/x86-64-v3/MPI/gcc12/openmpi4/ambertools/25.0/bin/teLeap: Warning!
+Close contact of 0.437 angstroms between nonbonded atoms HG and CD2
+-------  .R<LEU 235>.A<HG 9> and .R<LEU 235>.A<CD2 14>
+
+/cvmfs/soft.computecanada.ca/easybuild/software/2023/x86-64-v3/MPI/gcc12/openmpi4/ambertools/25.0/bin/teLeap: Warning!
+Close contact of 1.257 angstroms between nonbonded atoms HG and HD21
+-------  .R<LEU 235>.A<HG 9> and .R<LEU 235>.A<HD21 15>
+
+/cvmfs/soft.computecanada.ca/easybuild/software/2023/x86-64-v3/MPI/gcc12/openmpi4/ambertools/25.0/bin/teLeap: Warning!
+Close contact of 1.324 angstroms between nonbonded atoms HG and HD22
+-------  .R<LEU 235>.A<HG 9> and .R<LEU 235>.A<HD22 16>
+
+/cvmfs/soft.computecanada.ca/easybuild/software/2023/x86-64-v3/MPI/gcc12/openmpi4/ambertools/25.0/bin/teLeap: Warning!
+Close contact of 1.321 angstroms between nonbonded atoms HG and HD23
+-------  .R<LEU 235>.A<HG 9> and .R<LEU 235>.A<HD23 17>
+
+/cvmfs/soft.computecanada.ca/easybuild/software/2023/x86-64-v3/MPI/gcc12/openmpi4/ambertools/25.0/bin/teLeap: Warning!
+Close contact of 1.434 angstroms between nonbonded atoms OD2 and HD2
+-------  .R<ASP 229>.A<OD2 10> and .R<PRO 210>.A<HD2 3>
+
+/cvmfs/soft.computecanada.ca/easybuild/software/2023/x86-64-v3/MPI/gcc12/openmpi4/ambertools/25.0/bin/teLeap: Warning!
+Close contact of 1.488 angstroms between nonbonded atoms OD2 and HB2
+-------  .R<ASP 229>.A<OD2 10> and .R<HID 209>.A<HB2 6>
+
+/cvmfs/soft.computecanada.ca/easybuild/software/2023/x86-64-v3/MPI/gcc12/openmpi4/ambertools/25.0/bin/teLeap: Warning!
+Close contact of 0.435 angstroms between nonbonded atoms HA and C
+-------  .R<VAL 225>.A<HA 4> and .R<VAL 225>.A<C 15>
+
+/cvmfs/soft.computecanada.ca/easybuild/software/2023/x86-64-v3/MPI/gcc12/openmpi4/ambertools/25.0/bin/teLeap: Warning!
+Close contact of 0.441 angstroms between nonbonded atoms HB and CG2
+-------  .R<VAL 225>.A<HB 6> and .R<VAL 225>.A<CG2 11>
+
+/cvmfs/soft.computecanada.ca/easybuild/software/2023/x86-64-v3/MPI/gcc12/openmpi4/ambertools/25.0/bin/teLeap: Warning!
+Close contact of 1.254 angstroms between nonbonded atoms HB and HG21
+-------  .R<VAL 225>.A<HB 6> and .R<VAL 225>.A<HG21 12>
+
+/cvmfs/soft.computecanada.ca/easybuild/software/2023/x86-64-v3/MPI/gcc12/openmpi4/ambertools/25.0/bin/teLeap: Warning!
+Close contact of 1.336 angstroms between nonbonded atoms HB and HG22
+-------  .R<VAL 225>.A<HB 6> and .R<VAL 225>.A<HG22 13>
+
+/cvmfs/soft.computecanada.ca/easybuild/software/2023/x86-64-v3/MPI/gcc12/openmpi4/ambertools/25.0/bin/teLeap: Warning!
+Close contact of 1.320 angstroms between nonbonded atoms HB and HG23
+-------  .R<VAL 225>.A<HB 6> and .R<VAL 225>.A<HG23 14>
+
+/cvmfs/soft.computecanada.ca/easybuild/software/2023/x86-64-v3/MPI/gcc12/openmpi4/ambertools/25.0/bin/teLeap: Warning!
+Close contact of 0.447 angstroms between nonbonded atoms HA and C
+-------  .R<VAL 221>.A<HA 4> and .R<VAL 221>.A<C 15>
+
+/cvmfs/soft.computecanada.ca/easybuild/software/2023/x86-64-v3/MPI/gcc12/openmpi4/ambertools/25.0/bin/teLeap: Warning!
+Close contact of 0.450 angstroms between nonbonded atoms HB and CG2
+-------  .R<VAL 221>.A<HB 6> and .R<VAL 221>.A<CG2 11>
+
+/cvmfs/soft.computecanada.ca/easybuild/software/2023/x86-64-v3/MPI/gcc12/openmpi4/ambertools/25.0/bin/teLeap: Warning!
+Close contact of 1.245 angstroms between nonbonded atoms HB and HG21
+-------  .R<VAL 221>.A<HB 6> and .R<VAL 221>.A<HG21 12>
+
+/cvmfs/soft.computecanada.ca/easybuild/software/2023/x86-64-v3/MPI/gcc12/openmpi4/ambertools/25.0/bin/teLeap: Warning!
+Close contact of 1.341 angstroms between nonbonded atoms HB and HG22
+-------  .R<VAL 221>.A<HB 6> and .R<VAL 221>.A<HG22 13>
+
+/cvmfs/soft.computecanada.ca/easybuild/software/2023/x86-64-v3/MPI/gcc12/openmpi4/ambertools/25.0/bin/teLeap: Warning!
+Close contact of 1.338 angstroms between nonbonded atoms HB and HG23
+-------  .R<VAL 221>.A<HB 6> and .R<VAL 221>.A<HG23 14>
+
+/cvmfs/soft.computecanada.ca/easybuild/software/2023/x86-64-v3/MPI/gcc12/openmpi4/ambertools/25.0/bin/teLeap: Warning!
+Close contact of 1.458 angstroms between nonbonded atoms H and HZ3
+-------  .R<VAL 215>.A<H 2> and .R<LYS 165>.A<HZ3 20>
+
+/cvmfs/soft.computecanada.ca/easybuild/software/2023/x86-64-v3/MPI/gcc12/openmpi4/ambertools/25.0/bin/teLeap: Warning!
+Close contact of 0.430 angstroms between nonbonded atoms HA and C
+-------  .R<VAL 213>.A<HA 4> and .R<VAL 213>.A<C 15>
+
+/cvmfs/soft.computecanada.ca/easybuild/software/2023/x86-64-v3/MPI/gcc12/openmpi4/ambertools/25.0/bin/teLeap: Warning!
+Close contact of 0.441 angstroms between nonbonded atoms HB and CG2
+-------  .R<VAL 213>.A<HB 6> and .R<VAL 213>.A<CG2 11>
+
+/cvmfs/soft.computecanada.ca/easybuild/software/2023/x86-64-v3/MPI/gcc12/openmpi4/ambertools/25.0/bin/teLeap: Warning!
+Close contact of 1.251 angstroms between nonbonded atoms HB and HG21
+-------  .R<VAL 213>.A<HB 6> and .R<VAL 213>.A<HG21 12>
+
+/cvmfs/soft.computecanada.ca/easybuild/software/2023/x86-64-v3/MPI/gcc12/openmpi4/ambertools/25.0/bin/teLeap: Warning!
+Close contact of 1.323 angstroms between nonbonded atoms HB and HG22
+-------  .R<VAL 213>.A<HB 6> and .R<VAL 213>.A<HG22 13>
+
+/cvmfs/soft.computecanada.ca/easybuild/software/2023/x86-64-v3/MPI/gcc12/openmpi4/ambertools/25.0/bin/teLeap: Warning!
+Close contact of 1.336 angstroms between nonbonded atoms HB and HG23
+-------  .R<VAL 213>.A<HB 6> and .R<VAL 213>.A<HG23 14>
+
+/cvmfs/soft.computecanada.ca/easybuild/software/2023/x86-64-v3/MPI/gcc12/openmpi4/ambertools/25.0/bin/teLeap: Warning!
+Close contact of 1.044 angstroms between nonbonded atoms HA3 and HD2
+-------  .R<GLY 212>.A<HA3 5> and .R<LYS 165>.A<HD2 12>
+
+/cvmfs/soft.computecanada.ca/easybuild/software/2023/x86-64-v3/MPI/gcc12/openmpi4/ambertools/25.0/bin/teLeap: Warning!
+Close contact of 1.498 angstroms between nonbonded atoms N and HA
+-------  .R<THR 208>.A<N 1> and .R<VAL 207>.A<HA 4>
+
+/cvmfs/soft.computecanada.ca/easybuild/software/2023/x86-64-v3/MPI/gcc12/openmpi4/ambertools/25.0/bin/teLeap: Warning!
+Close contact of 0.440 angstroms between nonbonded atoms HA and C
+-------  .R<VAL 207>.A<HA 4> and .R<VAL 207>.A<C 15>
+
+/cvmfs/soft.computecanada.ca/easybuild/software/2023/x86-64-v3/MPI/gcc12/openmpi4/ambertools/25.0/bin/teLeap: Warning!
+Close contact of 0.443 angstroms between nonbonded atoms HB and CG2
+-------  .R<VAL 207>.A<HB 6> and .R<VAL 207>.A<CG2 11>
+
+/cvmfs/soft.computecanada.ca/easybuild/software/2023/x86-64-v3/MPI/gcc12/openmpi4/ambertools/25.0/bin/teLeap: Warning!
+Close contact of 1.244 angstroms between nonbonded atoms HB and HG21
+-------  .R<VAL 207>.A<HB 6> and .R<VAL 207>.A<HG21 12>
+
+/cvmfs/soft.computecanada.ca/easybuild/software/2023/x86-64-v3/MPI/gcc12/openmpi4/ambertools/25.0/bin/teLeap: Warning!
+Close contact of 1.333 angstroms between nonbonded atoms HB and HG22
+-------  .R<VAL 207>.A<HB 6> and .R<VAL 207>.A<HG22 13>
+
+/cvmfs/soft.computecanada.ca/easybuild/software/2023/x86-64-v3/MPI/gcc12/openmpi4/ambertools/25.0/bin/teLeap: Warning!
+Close contact of 1.335 angstroms between nonbonded atoms HB and HG23
+-------  .R<VAL 207>.A<HB 6> and .R<VAL 207>.A<HG23 14>
+
+/cvmfs/soft.computecanada.ca/easybuild/software/2023/x86-64-v3/MPI/gcc12/openmpi4/ambertools/25.0/bin/teLeap: Warning!
+Close contact of 0.420 angstroms between nonbonded atoms HA and C
+-------  .R<VAL 206>.A<HA 4> and .R<VAL 206>.A<C 15>
+
+/cvmfs/soft.computecanada.ca/easybuild/software/2023/x86-64-v3/MPI/gcc12/openmpi4/ambertools/25.0/bin/teLeap: Warning!
+Close contact of 1.494 angstroms between nonbonded atoms HA and O
+-------  .R<VAL 206>.A<HA 4> and .R<VAL 206>.A<O 16>
+
+/cvmfs/soft.computecanada.ca/easybuild/software/2023/x86-64-v3/MPI/gcc12/openmpi4/ambertools/25.0/bin/teLeap: Warning!
+Close contact of 0.440 angstroms between nonbonded atoms HB and CG2
+-------  .R<VAL 206>.A<HB 6> and .R<VAL 206>.A<CG2 11>
+
+/cvmfs/soft.computecanada.ca/easybuild/software/2023/x86-64-v3/MPI/gcc12/openmpi4/ambertools/25.0/bin/teLeap: Warning!
+Close contact of 1.269 angstroms between nonbonded atoms HB and HG21
+-------  .R<VAL 206>.A<HB 6> and .R<VAL 206>.A<HG21 12>
+
+/cvmfs/soft.computecanada.ca/easybuild/software/2023/x86-64-v3/MPI/gcc12/openmpi4/ambertools/25.0/bin/teLeap: Warning!
+Close contact of 1.317 angstroms between nonbonded atoms HB and HG22
+-------  .R<VAL 206>.A<HB 6> and .R<VAL 206>.A<HG22 13>
+
+/cvmfs/soft.computecanada.ca/easybuild/software/2023/x86-64-v3/MPI/gcc12/openmpi4/ambertools/25.0/bin/teLeap: Warning!
+Close contact of 1.326 angstroms between nonbonded atoms HB and HG23
+-------  .R<VAL 206>.A<HB 6> and .R<VAL 206>.A<HG23 14>
+
+/cvmfs/soft.computecanada.ca/easybuild/software/2023/x86-64-v3/MPI/gcc12/openmpi4/ambertools/25.0/bin/teLeap: Warning!
+Close contact of 0.465 angstroms between nonbonded atoms CA and HB2
+-------  .R<LEU 202>.A<CA 3> and .R<LEU 202>.A<HB2 6>
+
+/cvmfs/soft.computecanada.ca/easybuild/software/2023/x86-64-v3/MPI/gcc12/openmpi4/ambertools/25.0/bin/teLeap: Warning!
+Close contact of 1.308 angstroms between nonbonded atoms HA and HB2
+-------  .R<LEU 202>.A<HA 4> and .R<LEU 202>.A<HB2 6>
+
+/cvmfs/soft.computecanada.ca/easybuild/software/2023/x86-64-v3/MPI/gcc12/openmpi4/ambertools/25.0/bin/teLeap: Warning!
+Close contact of 0.434 angstroms between nonbonded atoms HG and CD2
+-------  .R<LEU 202>.A<HG 9> and .R<LEU 202>.A<CD2 14>
+
+/cvmfs/soft.computecanada.ca/easybuild/software/2023/x86-64-v3/MPI/gcc12/openmpi4/ambertools/25.0/bin/teLeap: Warning!
+Close contact of 1.238 angstroms between nonbonded atoms HG and HD21
+-------  .R<LEU 202>.A<HG 9> and .R<LEU 202>.A<HD21 15>
+
+/cvmfs/soft.computecanada.ca/easybuild/software/2023/x86-64-v3/MPI/gcc12/openmpi4/ambertools/25.0/bin/teLeap: Warning!
+Close contact of 1.326 angstroms between nonbonded atoms HG and HD22
+-------  .R<LEU 202>.A<HG 9> and .R<LEU 202>.A<HD22 16>
+
+/cvmfs/soft.computecanada.ca/easybuild/software/2023/x86-64-v3/MPI/gcc12/openmpi4/ambertools/25.0/bin/teLeap: Warning!
+Close contact of 1.331 angstroms between nonbonded atoms HG and HD23
+-------  .R<LEU 202>.A<HG 9> and .R<LEU 202>.A<HD23 17>
+
+/cvmfs/soft.computecanada.ca/easybuild/software/2023/x86-64-v3/MPI/gcc12/openmpi4/ambertools/25.0/bin/teLeap: Warning!
+Close contact of 1.440 angstroms between nonbonded atoms OD1 and HH22
+-------  .R<ASP 190>.A<OD1 9> and .R<ARG 168>.A<HH22 22>
+
+/cvmfs/soft.computecanada.ca/easybuild/software/2023/x86-64-v3/MPI/gcc12/openmpi4/ambertools/25.0/bin/teLeap: Warning!
+Close contact of 1.452 angstroms between nonbonded atoms HE2 and HG2
+-------  .R<MET 184>.A<HE2 14> and .R<PRO 60>.A<HG2 6>
+
+/cvmfs/soft.computecanada.ca/easybuild/software/2023/x86-64-v3/MPI/gcc12/openmpi4/ambertools/25.0/bin/teLeap: Warning!
+Close contact of 0.460 angstroms between nonbonded atoms CA and HB2
+-------  .R<LEU 180>.A<CA 3> and .R<LEU 180>.A<HB2 6>
+
+/cvmfs/soft.computecanada.ca/easybuild/software/2023/x86-64-v3/MPI/gcc12/openmpi4/ambertools/25.0/bin/teLeap: Warning!
+Close contact of 1.298 angstroms between nonbonded atoms HA and HB2
+-------  .R<LEU 180>.A<HA 4> and .R<LEU 180>.A<HB2 6>
+
+/cvmfs/soft.computecanada.ca/easybuild/software/2023/x86-64-v3/MPI/gcc12/openmpi4/ambertools/25.0/bin/teLeap: Warning!
+Close contact of 0.429 angstroms between nonbonded atoms HG and CD2
+-------  .R<LEU 180>.A<HG 9> and .R<LEU 180>.A<CD2 14>
+
+/cvmfs/soft.computecanada.ca/easybuild/software/2023/x86-64-v3/MPI/gcc12/openmpi4/ambertools/25.0/bin/teLeap: Warning!
+Close contact of 1.249 angstroms between nonbonded atoms HG and HD21
+-------  .R<LEU 180>.A<HG 9> and .R<LEU 180>.A<HD21 15>
+
+/cvmfs/soft.computecanada.ca/easybuild/software/2023/x86-64-v3/MPI/gcc12/openmpi4/ambertools/25.0/bin/teLeap: Warning!
+Close contact of 1.326 angstroms between nonbonded atoms HG and HD22
+-------  .R<LEU 180>.A<HG 9> and .R<LEU 180>.A<HD22 16>
+
+/cvmfs/soft.computecanada.ca/easybuild/software/2023/x86-64-v3/MPI/gcc12/openmpi4/ambertools/25.0/bin/teLeap: Warning!
+Close contact of 1.314 angstroms between nonbonded atoms HG and HD23
+-------  .R<LEU 180>.A<HG 9> and .R<LEU 180>.A<HD23 17>
+
+/cvmfs/soft.computecanada.ca/easybuild/software/2023/x86-64-v3/MPI/gcc12/openmpi4/ambertools/25.0/bin/teLeap: Warning!
+Close contact of 1.474 angstroms between nonbonded atoms HD12 and HD1
+-------  .R<LEU 180>.A<HD12 12> and .R<PHE 61>.A<HD1 10>
+
+/cvmfs/soft.computecanada.ca/easybuild/software/2023/x86-64-v3/MPI/gcc12/openmpi4/ambertools/25.0/bin/teLeap: Warning!
+Close contact of 0.440 angstroms between nonbonded atoms HA and C
+-------  .R<VAL 172>.A<HA 4> and .R<VAL 172>.A<C 15>
+
+/cvmfs/soft.computecanada.ca/easybuild/software/2023/x86-64-v3/MPI/gcc12/openmpi4/ambertools/25.0/bin/teLeap: Warning!
+Close contact of 0.435 angstroms between nonbonded atoms HB and CG2
+-------  .R<VAL 172>.A<HB 6> and .R<VAL 172>.A<CG2 11>
+
+/cvmfs/soft.computecanada.ca/easybuild/software/2023/x86-64-v3/MPI/gcc12/openmpi4/ambertools/25.0/bin/teLeap: Warning!
+Close contact of 1.262 angstroms between nonbonded atoms HB and HG21
+-------  .R<VAL 172>.A<HB 6> and .R<VAL 172>.A<HG21 12>
+
+/cvmfs/soft.computecanada.ca/easybuild/software/2023/x86-64-v3/MPI/gcc12/openmpi4/ambertools/25.0/bin/teLeap: Warning!
+Close contact of 1.321 angstroms between nonbonded atoms HB and HG22
+-------  .R<VAL 172>.A<HB 6> and .R<VAL 172>.A<HG22 13>
+
+/cvmfs/soft.computecanada.ca/easybuild/software/2023/x86-64-v3/MPI/gcc12/openmpi4/ambertools/25.0/bin/teLeap: Warning!
+Close contact of 1.320 angstroms between nonbonded atoms HB and HG23
+-------  .R<VAL 172>.A<HB 6> and .R<VAL 172>.A<HG23 14>
+
+/cvmfs/soft.computecanada.ca/easybuild/software/2023/x86-64-v3/MPI/gcc12/openmpi4/ambertools/25.0/bin/teLeap: Warning!
+Close contact of 0.451 angstroms between nonbonded atoms CA and HB2
+-------  .R<LEU 171>.A<CA 3> and .R<LEU 171>.A<HB2 6>
+
+/cvmfs/soft.computecanada.ca/easybuild/software/2023/x86-64-v3/MPI/gcc12/openmpi4/ambertools/25.0/bin/teLeap: Warning!
+Close contact of 1.292 angstroms between nonbonded atoms HA and HB2
+-------  .R<LEU 171>.A<HA 4> and .R<LEU 171>.A<HB2 6>
+
+/cvmfs/soft.computecanada.ca/easybuild/software/2023/x86-64-v3/MPI/gcc12/openmpi4/ambertools/25.0/bin/teLeap: Warning!
+Close contact of 0.429 angstroms between nonbonded atoms HG and CD2
+-------  .R<LEU 171>.A<HG 9> and .R<LEU 171>.A<CD2 14>
+
+/cvmfs/soft.computecanada.ca/easybuild/software/2023/x86-64-v3/MPI/gcc12/openmpi4/ambertools/25.0/bin/teLeap: Warning!
+Close contact of 1.242 angstroms between nonbonded atoms HG and HD21
+-------  .R<LEU 171>.A<HG 9> and .R<LEU 171>.A<HD21 15>
+
+/cvmfs/soft.computecanada.ca/easybuild/software/2023/x86-64-v3/MPI/gcc12/openmpi4/ambertools/25.0/bin/teLeap: Warning!
+Close contact of 1.323 angstroms between nonbonded atoms HG and HD22
+-------  .R<LEU 171>.A<HG 9> and .R<LEU 171>.A<HD22 16>
+
+/cvmfs/soft.computecanada.ca/easybuild/software/2023/x86-64-v3/MPI/gcc12/openmpi4/ambertools/25.0/bin/teLeap: Warning!
+Close contact of 1.322 angstroms between nonbonded atoms HG and HD23
+-------  .R<LEU 171>.A<HG 9> and .R<LEU 171>.A<HD23 17>
+
+/cvmfs/soft.computecanada.ca/easybuild/software/2023/x86-64-v3/MPI/gcc12/openmpi4/ambertools/25.0/bin/teLeap: Warning!
+Close contact of 0.658 angstroms between nonbonded atoms HG2 and HE1
+-------  .R<LYS 165>.A<HG2 9> and .R<HID 10>.A<HE1 12>
+
+/cvmfs/soft.computecanada.ca/easybuild/software/2023/x86-64-v3/MPI/gcc12/openmpi4/ambertools/25.0/bin/teLeap: Warning!
+Close contact of 0.459 angstroms between nonbonded atoms CA and HB2
+-------  .R<LEU 164>.A<CA 3> and .R<LEU 164>.A<HB2 6>
+
+/cvmfs/soft.computecanada.ca/easybuild/software/2023/x86-64-v3/MPI/gcc12/openmpi4/ambertools/25.0/bin/teLeap: Warning!
+Close contact of 1.320 angstroms between nonbonded atoms HA and HB2
+-------  .R<LEU 164>.A<HA 4> and .R<LEU 164>.A<HB2 6>
+
+/cvmfs/soft.computecanada.ca/easybuild/software/2023/x86-64-v3/MPI/gcc12/openmpi4/ambertools/25.0/bin/teLeap: Warning!
+Close contact of 0.434 angstroms between nonbonded atoms HG and CD2
+-------  .R<LEU 164>.A<HG 9> and .R<LEU 164>.A<CD2 14>
+
+/cvmfs/soft.computecanada.ca/easybuild/software/2023/x86-64-v3/MPI/gcc12/openmpi4/ambertools/25.0/bin/teLeap: Warning!
+Close contact of 1.249 angstroms between nonbonded atoms HG and HD21
+-------  .R<LEU 164>.A<HG 9> and .R<LEU 164>.A<HD21 15>
+
+/cvmfs/soft.computecanada.ca/easybuild/software/2023/x86-64-v3/MPI/gcc12/openmpi4/ambertools/25.0/bin/teLeap: Warning!
+Close contact of 1.315 angstroms between nonbonded atoms HG and HD22
+-------  .R<LEU 164>.A<HG 9> and .R<LEU 164>.A<HD22 16>
+
+/cvmfs/soft.computecanada.ca/easybuild/software/2023/x86-64-v3/MPI/gcc12/openmpi4/ambertools/25.0/bin/teLeap: Warning!
+Close contact of 1.333 angstroms between nonbonded atoms HG and HD23
+-------  .R<LEU 164>.A<HG 9> and .R<LEU 164>.A<HD23 17>
+
+/cvmfs/soft.computecanada.ca/easybuild/software/2023/x86-64-v3/MPI/gcc12/openmpi4/ambertools/25.0/bin/teLeap: Warning!
+Close contact of 0.445 angstroms between nonbonded atoms HA and C
+-------  .R<VAL 154>.A<HA 4> and .R<VAL 154>.A<C 15>
+
+/cvmfs/soft.computecanada.ca/easybuild/software/2023/x86-64-v3/MPI/gcc12/openmpi4/ambertools/25.0/bin/teLeap: Warning!
+Close contact of 0.436 angstroms between nonbonded atoms HB and CG2
+-------  .R<VAL 154>.A<HB 6> and .R<VAL 154>.A<CG2 11>
+
+/cvmfs/soft.computecanada.ca/easybuild/software/2023/x86-64-v3/MPI/gcc12/openmpi4/ambertools/25.0/bin/teLeap: Warning!
+Close contact of 1.257 angstroms between nonbonded atoms HB and HG21
+-------  .R<VAL 154>.A<HB 6> and .R<VAL 154>.A<HG21 12>
+
+/cvmfs/soft.computecanada.ca/easybuild/software/2023/x86-64-v3/MPI/gcc12/openmpi4/ambertools/25.0/bin/teLeap: Warning!
+Close contact of 1.326 angstroms between nonbonded atoms HB and HG22
+-------  .R<VAL 154>.A<HB 6> and .R<VAL 154>.A<HG22 13>
+
+/cvmfs/soft.computecanada.ca/easybuild/software/2023/x86-64-v3/MPI/gcc12/openmpi4/ambertools/25.0/bin/teLeap: Warning!
+Close contact of 1.319 angstroms between nonbonded atoms HB and HG23
+-------  .R<VAL 154>.A<HB 6> and .R<VAL 154>.A<HG23 14>
+
+/cvmfs/soft.computecanada.ca/easybuild/software/2023/x86-64-v3/MPI/gcc12/openmpi4/ambertools/25.0/bin/teLeap: Warning!
+Close contact of 0.473 angstroms between nonbonded atoms CA and HB2
+-------  .R<LEU 153>.A<CA 3> and .R<LEU 153>.A<HB2 6>
+
+/cvmfs/soft.computecanada.ca/easybuild/software/2023/x86-64-v3/MPI/gcc12/openmpi4/ambertools/25.0/bin/teLeap: Warning!
+Close contact of 1.284 angstroms between nonbonded atoms HA and HB2
+-------  .R<LEU 153>.A<HA 4> and .R<LEU 153>.A<HB2 6>
+
+/cvmfs/soft.computecanada.ca/easybuild/software/2023/x86-64-v3/MPI/gcc12/openmpi4/ambertools/25.0/bin/teLeap: Warning!
+Close contact of 0.435 angstroms between nonbonded atoms HG and CD2
+-------  .R<LEU 153>.A<HG 9> and .R<LEU 153>.A<CD2 14>
+
+/cvmfs/soft.computecanada.ca/easybuild/software/2023/x86-64-v3/MPI/gcc12/openmpi4/ambertools/25.0/bin/teLeap: Warning!
+Close contact of 1.270 angstroms between nonbonded atoms HG and HD21
+-------  .R<LEU 153>.A<HG 9> and .R<LEU 153>.A<HD21 15>
+
+/cvmfs/soft.computecanada.ca/easybuild/software/2023/x86-64-v3/MPI/gcc12/openmpi4/ambertools/25.0/bin/teLeap: Warning!
+Close contact of 1.317 angstroms between nonbonded atoms HG and HD22
+-------  .R<LEU 153>.A<HG 9> and .R<LEU 153>.A<HD22 16>
+
+/cvmfs/soft.computecanada.ca/easybuild/software/2023/x86-64-v3/MPI/gcc12/openmpi4/ambertools/25.0/bin/teLeap: Warning!
+Close contact of 1.315 angstroms between nonbonded atoms HG and HD23
+-------  .R<LEU 153>.A<HG 9> and .R<LEU 153>.A<HD23 17>
+
+/cvmfs/soft.computecanada.ca/easybuild/software/2023/x86-64-v3/MPI/gcc12/openmpi4/ambertools/25.0/bin/teLeap: Warning!
+Close contact of 0.472 angstroms between nonbonded atoms CA and HB2
+-------  .R<LEU 149>.A<CA 3> and .R<LEU 149>.A<HB2 6>
+
+/cvmfs/soft.computecanada.ca/easybuild/software/2023/x86-64-v3/MPI/gcc12/openmpi4/ambertools/25.0/bin/teLeap: Warning!
+Close contact of 1.282 angstroms between nonbonded atoms HA and HB2
+-------  .R<LEU 149>.A<HA 4> and .R<LEU 149>.A<HB2 6>
+
+/cvmfs/soft.computecanada.ca/easybuild/software/2023/x86-64-v3/MPI/gcc12/openmpi4/ambertools/25.0/bin/teLeap: Warning!
+Close contact of 0.442 angstroms between nonbonded atoms HG and CD2
+-------  .R<LEU 149>.A<HG 9> and .R<LEU 149>.A<CD2 14>
+
+/cvmfs/soft.computecanada.ca/easybuild/software/2023/x86-64-v3/MPI/gcc12/openmpi4/ambertools/25.0/bin/teLeap: Warning!
+Close contact of 1.266 angstroms between nonbonded atoms HG and HD21
+-------  .R<LEU 149>.A<HG 9> and .R<LEU 149>.A<HD21 15>
+
+/cvmfs/soft.computecanada.ca/easybuild/software/2023/x86-64-v3/MPI/gcc12/openmpi4/ambertools/25.0/bin/teLeap: Warning!
+Close contact of 1.323 angstroms between nonbonded atoms HG and HD22
+-------  .R<LEU 149>.A<HG 9> and .R<LEU 149>.A<HD22 16>
+
+/cvmfs/soft.computecanada.ca/easybuild/software/2023/x86-64-v3/MPI/gcc12/openmpi4/ambertools/25.0/bin/teLeap: Warning!
+Close contact of 1.325 angstroms between nonbonded atoms HG and HD23
+-------  .R<LEU 149>.A<HG 9> and .R<LEU 149>.A<HD23 17>
+
+/cvmfs/soft.computecanada.ca/easybuild/software/2023/x86-64-v3/MPI/gcc12/openmpi4/ambertools/25.0/bin/teLeap: Warning!
+Close contact of 1.211 angstroms between nonbonded atoms OG1 and HD2
+-------  .R<THR 142>.A<OG1 11> and .R<HID 10>.A<HD2 15>
+
+/cvmfs/soft.computecanada.ca/easybuild/software/2023/x86-64-v3/MPI/gcc12/openmpi4/ambertools/25.0/bin/teLeap: Warning!
+Close contact of 1.337 angstroms between nonbonded atoms HG1 and CD2
+-------  .R<THR 142>.A<HG1 12> and .R<HID 10>.A<CD2 14>
+
+/cvmfs/soft.computecanada.ca/easybuild/software/2023/x86-64-v3/MPI/gcc12/openmpi4/ambertools/25.0/bin/teLeap: Warning!
+Close contact of 0.498 angstroms between nonbonded atoms HG1 and HD2
+-------  .R<THR 142>.A<HG1 12> and .R<HID 10>.A<HD2 15>
+
+/cvmfs/soft.computecanada.ca/easybuild/software/2023/x86-64-v3/MPI/gcc12/openmpi4/ambertools/25.0/bin/teLeap: Warning!
+Close contact of 1.041 angstroms between nonbonded atoms HD2 and HB2
+-------  .R<HID 141>.A<HD2 15> and .R<HID 36>.A<HB2 6>
+
+/cvmfs/soft.computecanada.ca/easybuild/software/2023/x86-64-v3/MPI/gcc12/openmpi4/ambertools/25.0/bin/teLeap: Warning!
+Close contact of 1.404 angstroms between nonbonded atoms HA and HG2
+-------  .R<THR 140>.A<HA 4> and .R<GLU 93>.A<HG2 9>
+
+/cvmfs/soft.computecanada.ca/easybuild/software/2023/x86-64-v3/MPI/gcc12/openmpi4/ambertools/25.0/bin/teLeap: Warning!
+Close contact of 0.434 angstroms between nonbonded atoms HA and C
+-------  .R<VAL 135>.A<HA 4> and .R<VAL 135>.A<C 15>
+
+/cvmfs/soft.computecanada.ca/easybuild/software/2023/x86-64-v3/MPI/gcc12/openmpi4/ambertools/25.0/bin/teLeap: Warning!
+Close contact of 0.440 angstroms between nonbonded atoms HB and CG2
+-------  .R<VAL 135>.A<HB 6> and .R<VAL 135>.A<CG2 11>
+
+/cvmfs/soft.computecanada.ca/easybuild/software/2023/x86-64-v3/MPI/gcc12/openmpi4/ambertools/25.0/bin/teLeap: Warning!
+Close contact of 1.274 angstroms between nonbonded atoms HB and HG21
+-------  .R<VAL 135>.A<HB 6> and .R<VAL 135>.A<HG21 12>
+
+/cvmfs/soft.computecanada.ca/easybuild/software/2023/x86-64-v3/MPI/gcc12/openmpi4/ambertools/25.0/bin/teLeap: Warning!
+Close contact of 1.319 angstroms between nonbonded atoms HB and HG22
+-------  .R<VAL 135>.A<HB 6> and .R<VAL 135>.A<HG22 13>
+
+/cvmfs/soft.computecanada.ca/easybuild/software/2023/x86-64-v3/MPI/gcc12/openmpi4/ambertools/25.0/bin/teLeap: Warning!
+Close contact of 1.320 angstroms between nonbonded atoms HB and HG23
+-------  .R<VAL 135>.A<HB 6> and .R<VAL 135>.A<HG23 14>
+
+/cvmfs/soft.computecanada.ca/easybuild/software/2023/x86-64-v3/MPI/gcc12/openmpi4/ambertools/25.0/bin/teLeap: Warning!
+Close contact of 1.176 angstroms between nonbonded atoms HG21 and HD21
+-------  .R<ILE 133>.A<HG21 8> and .R<LEU 90>.A<HD21 15>
+
+/cvmfs/soft.computecanada.ca/easybuild/software/2023/x86-64-v3/MPI/gcc12/openmpi4/ambertools/25.0/bin/teLeap: Warning!
+Close contact of 0.432 angstroms between nonbonded atoms HA and C
+-------  .R<VAL 131>.A<HA 4> and .R<VAL 131>.A<C 15>
+
+/cvmfs/soft.computecanada.ca/easybuild/software/2023/x86-64-v3/MPI/gcc12/openmpi4/ambertools/25.0/bin/teLeap: Warning!
+Close contact of 1.494 angstroms between nonbonded atoms HA and O
+-------  .R<VAL 131>.A<HA 4> and .R<VAL 131>.A<O 16>
+
+/cvmfs/soft.computecanada.ca/easybuild/software/2023/x86-64-v3/MPI/gcc12/openmpi4/ambertools/25.0/bin/teLeap: Warning!
+Close contact of 0.441 angstroms between nonbonded atoms HB and CG2
+-------  .R<VAL 131>.A<HB 6> and .R<VAL 131>.A<CG2 11>
+
+/cvmfs/soft.computecanada.ca/easybuild/software/2023/x86-64-v3/MPI/gcc12/openmpi4/ambertools/25.0/bin/teLeap: Warning!
+Close contact of 1.256 angstroms between nonbonded atoms HB and HG21
+-------  .R<VAL 131>.A<HB 6> and .R<VAL 131>.A<HG21 12>
+
+/cvmfs/soft.computecanada.ca/easybuild/software/2023/x86-64-v3/MPI/gcc12/openmpi4/ambertools/25.0/bin/teLeap: Warning!
+Close contact of 1.329 angstroms between nonbonded atoms HB and HG22
+-------  .R<VAL 131>.A<HB 6> and .R<VAL 131>.A<HG22 13>
+
+/cvmfs/soft.computecanada.ca/easybuild/software/2023/x86-64-v3/MPI/gcc12/openmpi4/ambertools/25.0/bin/teLeap: Warning!
+Close contact of 1.326 angstroms between nonbonded atoms HB and HG23
+-------  .R<VAL 131>.A<HB 6> and .R<VAL 131>.A<HG23 14>
+
+/cvmfs/soft.computecanada.ca/easybuild/software/2023/x86-64-v3/MPI/gcc12/openmpi4/ambertools/25.0/bin/teLeap: Warning!
+Close contact of 0.469 angstroms between nonbonded atoms CA and HB2
+-------  .R<LEU 129>.A<CA 3> and .R<LEU 129>.A<HB2 6>
+
+/cvmfs/soft.computecanada.ca/easybuild/software/2023/x86-64-v3/MPI/gcc12/openmpi4/ambertools/25.0/bin/teLeap: Warning!
+Close contact of 1.290 angstroms between nonbonded atoms HA and HB2
+-------  .R<LEU 129>.A<HA 4> and .R<LEU 129>.A<HB2 6>
+
+/cvmfs/soft.computecanada.ca/easybuild/software/2023/x86-64-v3/MPI/gcc12/openmpi4/ambertools/25.0/bin/teLeap: Warning!
+Close contact of 0.439 angstroms between nonbonded atoms HG and CD2
+-------  .R<LEU 129>.A<HG 9> and .R<LEU 129>.A<CD2 14>
+
+/cvmfs/soft.computecanada.ca/easybuild/software/2023/x86-64-v3/MPI/gcc12/openmpi4/ambertools/25.0/bin/teLeap: Warning!
+Close contact of 1.250 angstroms between nonbonded atoms HG and HD21
+-------  .R<LEU 129>.A<HG 9> and .R<LEU 129>.A<HD21 15>
+
+/cvmfs/soft.computecanada.ca/easybuild/software/2023/x86-64-v3/MPI/gcc12/openmpi4/ambertools/25.0/bin/teLeap: Warning!
+Close contact of 1.327 angstroms between nonbonded atoms HG and HD22
+-------  .R<LEU 129>.A<HG 9> and .R<LEU 129>.A<HD22 16>
+
+/cvmfs/soft.computecanada.ca/easybuild/software/2023/x86-64-v3/MPI/gcc12/openmpi4/ambertools/25.0/bin/teLeap: Warning!
+Close contact of 1.329 angstroms between nonbonded atoms HG and HD23
+-------  .R<LEU 129>.A<HG 9> and .R<LEU 129>.A<HD23 17>
+
+/cvmfs/soft.computecanada.ca/easybuild/software/2023/x86-64-v3/MPI/gcc12/openmpi4/ambertools/25.0/bin/teLeap: Warning!
+Close contact of 0.455 angstroms between nonbonded atoms CA and HB2
+-------  .R<LEU 126>.A<CA 3> and .R<LEU 126>.A<HB2 6>
+
+/cvmfs/soft.computecanada.ca/easybuild/software/2023/x86-64-v3/MPI/gcc12/openmpi4/ambertools/25.0/bin/teLeap: Warning!
+Close contact of 1.269 angstroms between nonbonded atoms HA and HB2
+-------  .R<LEU 126>.A<HA 4> and .R<LEU 126>.A<HB2 6>
+
+/cvmfs/soft.computecanada.ca/easybuild/software/2023/x86-64-v3/MPI/gcc12/openmpi4/ambertools/25.0/bin/teLeap: Warning!
+Close contact of 0.431 angstroms between nonbonded atoms HG and CD2
+-------  .R<LEU 126>.A<HG 9> and .R<LEU 126>.A<CD2 14>
+
+/cvmfs/soft.computecanada.ca/easybuild/software/2023/x86-64-v3/MPI/gcc12/openmpi4/ambertools/25.0/bin/teLeap: Warning!
+Close contact of 1.263 angstroms between nonbonded atoms HG and HD21
+-------  .R<LEU 126>.A<HG 9> and .R<LEU 126>.A<HD21 15>
+
+/cvmfs/soft.computecanada.ca/easybuild/software/2023/x86-64-v3/MPI/gcc12/openmpi4/ambertools/25.0/bin/teLeap: Warning!
+Close contact of 1.313 angstroms between nonbonded atoms HG and HD22
+-------  .R<LEU 126>.A<HG 9> and .R<LEU 126>.A<HD22 16>
+
+/cvmfs/soft.computecanada.ca/easybuild/software/2023/x86-64-v3/MPI/gcc12/openmpi4/ambertools/25.0/bin/teLeap: Warning!
+Close contact of 1.318 angstroms between nonbonded atoms HG and HD23
+-------  .R<LEU 126>.A<HG 9> and .R<LEU 126>.A<HD23 17>
+
+/cvmfs/soft.computecanada.ca/easybuild/software/2023/x86-64-v3/MPI/gcc12/openmpi4/ambertools/25.0/bin/teLeap: Warning!
+Close contact of 0.438 angstroms between nonbonded atoms HA and C
+-------  .R<VAL 123>.A<HA 4> and .R<VAL 123>.A<C 15>
+
+/cvmfs/soft.computecanada.ca/easybuild/software/2023/x86-64-v3/MPI/gcc12/openmpi4/ambertools/25.0/bin/teLeap: Warning!
+Close contact of 0.433 angstroms between nonbonded atoms HB and CG2
+-------  .R<VAL 123>.A<HB 6> and .R<VAL 123>.A<CG2 11>
+
+/cvmfs/soft.computecanada.ca/easybuild/software/2023/x86-64-v3/MPI/gcc12/openmpi4/ambertools/25.0/bin/teLeap: Warning!
+Close contact of 1.247 angstroms between nonbonded atoms HB and HG21
+-------  .R<VAL 123>.A<HB 6> and .R<VAL 123>.A<HG21 12>
+
+/cvmfs/soft.computecanada.ca/easybuild/software/2023/x86-64-v3/MPI/gcc12/openmpi4/ambertools/25.0/bin/teLeap: Warning!
+Close contact of 1.326 angstroms between nonbonded atoms HB and HG22
+-------  .R<VAL 123>.A<HB 6> and .R<VAL 123>.A<HG22 13>
+
+/cvmfs/soft.computecanada.ca/easybuild/software/2023/x86-64-v3/MPI/gcc12/openmpi4/ambertools/25.0/bin/teLeap: Warning!
+Close contact of 1.323 angstroms between nonbonded atoms HB and HG23
+-------  .R<VAL 123>.A<HB 6> and .R<VAL 123>.A<HG23 14>
+
+/cvmfs/soft.computecanada.ca/easybuild/software/2023/x86-64-v3/MPI/gcc12/openmpi4/ambertools/25.0/bin/teLeap: Warning!
+Close contact of 1.366 angstroms between nonbonded atoms OE1 and HB2
+-------  .R<GLN 122>.A<OE1 12> and .R<ALA 56>.A<HB2 7>
+
+/cvmfs/soft.computecanada.ca/easybuild/software/2023/x86-64-v3/MPI/gcc12/openmpi4/ambertools/25.0/bin/teLeap: Warning!
+Close contact of 1.178 angstroms between nonbonded atoms HE22 and HA
+-------  .R<GLN 122>.A<HE22 15> and .R<LEU 67>.A<HA 4>
+
+/cvmfs/soft.computecanada.ca/easybuild/software/2023/x86-64-v3/MPI/gcc12/openmpi4/ambertools/25.0/bin/teLeap: Warning!
+Close contact of 1.189 angstroms between nonbonded atoms HB2 and HB3
+-------  .R<MET 119>.A<HB2 6> and .R<ALA 58>.A<HB3 8>
+
+/cvmfs/soft.computecanada.ca/easybuild/software/2023/x86-64-v3/MPI/gcc12/openmpi4/ambertools/25.0/bin/teLeap: Warning!
+Close contact of 0.437 angstroms between nonbonded atoms HA and C
+-------  .R<VAL 113>.A<HA 4> and .R<VAL 113>.A<C 15>
+
+/cvmfs/soft.computecanada.ca/easybuild/software/2023/x86-64-v3/MPI/gcc12/openmpi4/ambertools/25.0/bin/teLeap: Warning!
+Close contact of 0.439 angstroms between nonbonded atoms HB and CG2
+-------  .R<VAL 113>.A<HB 6> and .R<VAL 113>.A<CG2 11>
+
+/cvmfs/soft.computecanada.ca/easybuild/software/2023/x86-64-v3/MPI/gcc12/openmpi4/ambertools/25.0/bin/teLeap: Warning!
+Close contact of 1.250 angstroms between nonbonded atoms HB and HG21
+-------  .R<VAL 113>.A<HB 6> and .R<VAL 113>.A<HG21 12>
+
+/cvmfs/soft.computecanada.ca/easybuild/software/2023/x86-64-v3/MPI/gcc12/openmpi4/ambertools/25.0/bin/teLeap: Warning!
+Close contact of 1.328 angstroms between nonbonded atoms HB and HG22
+-------  .R<VAL 113>.A<HB 6> and .R<VAL 113>.A<HG22 13>
+
+/cvmfs/soft.computecanada.ca/easybuild/software/2023/x86-64-v3/MPI/gcc12/openmpi4/ambertools/25.0/bin/teLeap: Warning!
+Close contact of 1.328 angstroms between nonbonded atoms HB and HG23
+-------  .R<VAL 113>.A<HB 6> and .R<VAL 113>.A<HG23 14>
+
+/cvmfs/soft.computecanada.ca/easybuild/software/2023/x86-64-v3/MPI/gcc12/openmpi4/ambertools/25.0/bin/teLeap: Warning!
+Close contact of 0.440 angstroms between nonbonded atoms HA and C
+-------  .R<VAL 108>.A<HA 4> and .R<VAL 108>.A<C 15>
+
+/cvmfs/soft.computecanada.ca/easybuild/software/2023/x86-64-v3/MPI/gcc12/openmpi4/ambertools/25.0/bin/teLeap: Warning!
+Close contact of 0.433 angstroms between nonbonded atoms HB and CG2
+-------  .R<VAL 108>.A<HB 6> and .R<VAL 108>.A<CG2 11>
+
+/cvmfs/soft.computecanada.ca/easybuild/software/2023/x86-64-v3/MPI/gcc12/openmpi4/ambertools/25.0/bin/teLeap: Warning!
+Close contact of 1.245 angstroms between nonbonded atoms HB and HG21
+-------  .R<VAL 108>.A<HB 6> and .R<VAL 108>.A<HG21 12>
+
+/cvmfs/soft.computecanada.ca/easybuild/software/2023/x86-64-v3/MPI/gcc12/openmpi4/ambertools/25.0/bin/teLeap: Warning!
+Close contact of 1.327 angstroms between nonbonded atoms HB and HG22
+-------  .R<VAL 108>.A<HB 6> and .R<VAL 108>.A<HG22 13>
+
+/cvmfs/soft.computecanada.ca/easybuild/software/2023/x86-64-v3/MPI/gcc12/openmpi4/ambertools/25.0/bin/teLeap: Warning!
+Close contact of 1.323 angstroms between nonbonded atoms HB and HG23
+-------  .R<VAL 108>.A<HB 6> and .R<VAL 108>.A<HG23 14>
+
+/cvmfs/soft.computecanada.ca/easybuild/software/2023/x86-64-v3/MPI/gcc12/openmpi4/ambertools/25.0/bin/teLeap: Warning!
+Close contact of 1.251 angstroms between nonbonded atoms H and O
+-------  .R<LEU 89>.A<H 2> and .R<VAL 54>.A<O 16>
+
+/cvmfs/soft.computecanada.ca/easybuild/software/2023/x86-64-v3/MPI/gcc12/openmpi4/ambertools/25.0/bin/teLeap: Warning!
+Close contact of 1.298 angstroms between nonbonded atoms HD13 and H
+-------  .R<ILE 82>.A<HD13 17> and .R<VAL 49>.A<H 2>
+
+/cvmfs/soft.computecanada.ca/easybuild/software/2023/x86-64-v3/MPI/gcc12/openmpi4/ambertools/25.0/bin/teLeap: Warning!
+Close contact of 0.440 angstroms between nonbonded atoms HA and C
+-------  .R<VAL 77>.A<HA 4> and .R<VAL 77>.A<C 15>
+
+/cvmfs/soft.computecanada.ca/easybuild/software/2023/x86-64-v3/MPI/gcc12/openmpi4/ambertools/25.0/bin/teLeap: Warning!
+Close contact of 0.431 angstroms between nonbonded atoms HB and CG2
+-------  .R<VAL 77>.A<HB 6> and .R<VAL 77>.A<CG2 11>
+
+/cvmfs/soft.computecanada.ca/easybuild/software/2023/x86-64-v3/MPI/gcc12/openmpi4/ambertools/25.0/bin/teLeap: Warning!
+Close contact of 1.254 angstroms between nonbonded atoms HB and HG21
+-------  .R<VAL 77>.A<HB 6> and .R<VAL 77>.A<HG21 12>
+
+/cvmfs/soft.computecanada.ca/easybuild/software/2023/x86-64-v3/MPI/gcc12/openmpi4/ambertools/25.0/bin/teLeap: Warning!
+Close contact of 1.324 angstroms between nonbonded atoms HB and HG22
+-------  .R<VAL 77>.A<HB 6> and .R<VAL 77>.A<HG22 13>
+
+/cvmfs/soft.computecanada.ca/easybuild/software/2023/x86-64-v3/MPI/gcc12/openmpi4/ambertools/25.0/bin/teLeap: Warning!
+Close contact of 1.316 angstroms between nonbonded atoms HB and HG23
+-------  .R<VAL 77>.A<HB 6> and .R<VAL 77>.A<HG23 14>
+
+/cvmfs/soft.computecanada.ca/easybuild/software/2023/x86-64-v3/MPI/gcc12/openmpi4/ambertools/25.0/bin/teLeap: Warning!
+Close contact of 0.433 angstroms between nonbonded atoms HA and C
+-------  .R<VAL 74>.A<HA 4> and .R<VAL 74>.A<C 15>
+
+/cvmfs/soft.computecanada.ca/easybuild/software/2023/x86-64-v3/MPI/gcc12/openmpi4/ambertools/25.0/bin/teLeap: Warning!
+Close contact of 0.438 angstroms between nonbonded atoms HB and CG2
+-------  .R<VAL 74>.A<HB 6> and .R<VAL 74>.A<CG2 11>
+
+/cvmfs/soft.computecanada.ca/easybuild/software/2023/x86-64-v3/MPI/gcc12/openmpi4/ambertools/25.0/bin/teLeap: Warning!
+Close contact of 1.249 angstroms between nonbonded atoms HB and HG21
+-------  .R<VAL 74>.A<HB 6> and .R<VAL 74>.A<HG21 12>
+
+/cvmfs/soft.computecanada.ca/easybuild/software/2023/x86-64-v3/MPI/gcc12/openmpi4/ambertools/25.0/bin/teLeap: Warning!
+Close contact of 1.327 angstroms between nonbonded atoms HB and HG22
+-------  .R<VAL 74>.A<HB 6> and .R<VAL 74>.A<HG22 13>
+
+/cvmfs/soft.computecanada.ca/easybuild/software/2023/x86-64-v3/MPI/gcc12/openmpi4/ambertools/25.0/bin/teLeap: Warning!
+Close contact of 1.329 angstroms between nonbonded atoms HB and HG23
+-------  .R<VAL 74>.A<HB 6> and .R<VAL 74>.A<HG23 14>
+
+/cvmfs/soft.computecanada.ca/easybuild/software/2023/x86-64-v3/MPI/gcc12/openmpi4/ambertools/25.0/bin/teLeap: Warning!
+Close contact of 0.471 angstroms between nonbonded atoms CA and HB2
+-------  .R<LEU 71>.A<CA 3> and .R<LEU 71>.A<HB2 6>
+
+/cvmfs/soft.computecanada.ca/easybuild/software/2023/x86-64-v3/MPI/gcc12/openmpi4/ambertools/25.0/bin/teLeap: Warning!
+Close contact of 1.297 angstroms between nonbonded atoms HA and HB2
+-------  .R<LEU 71>.A<HA 4> and .R<LEU 71>.A<HB2 6>
+
+/cvmfs/soft.computecanada.ca/easybuild/software/2023/x86-64-v3/MPI/gcc12/openmpi4/ambertools/25.0/bin/teLeap: Warning!
+Close contact of 0.432 angstroms between nonbonded atoms HG and CD2
+-------  .R<LEU 71>.A<HG 9> and .R<LEU 71>.A<CD2 14>
+
+/cvmfs/soft.computecanada.ca/easybuild/software/2023/x86-64-v3/MPI/gcc12/openmpi4/ambertools/25.0/bin/teLeap: Warning!
+Close contact of 1.256 angstroms between nonbonded atoms HG and HD21
+-------  .R<LEU 71>.A<HG 9> and .R<LEU 71>.A<HD21 15>
+
+/cvmfs/soft.computecanada.ca/easybuild/software/2023/x86-64-v3/MPI/gcc12/openmpi4/ambertools/25.0/bin/teLeap: Warning!
+Close contact of 1.315 angstroms between nonbonded atoms HG and HD22
+-------  .R<LEU 71>.A<HG 9> and .R<LEU 71>.A<HD22 16>
+
+/cvmfs/soft.computecanada.ca/easybuild/software/2023/x86-64-v3/MPI/gcc12/openmpi4/ambertools/25.0/bin/teLeap: Warning!
+Close contact of 1.324 angstroms between nonbonded atoms HG and HD23
+-------  .R<LEU 71>.A<HG 9> and .R<LEU 71>.A<HD23 17>
+
+/cvmfs/soft.computecanada.ca/easybuild/software/2023/x86-64-v3/MPI/gcc12/openmpi4/ambertools/25.0/bin/teLeap: Warning!
+Close contact of 0.423 angstroms between nonbonded atoms HA and C
+-------  .R<VAL 55>.A<HA 4> and .R<VAL 55>.A<C 15>
+
+/cvmfs/soft.computecanada.ca/easybuild/software/2023/x86-64-v3/MPI/gcc12/openmpi4/ambertools/25.0/bin/teLeap: Warning!
+Close contact of 0.441 angstroms between nonbonded atoms HB and CG2
+-------  .R<VAL 55>.A<HB 6> and .R<VAL 55>.A<CG2 11>
+
+/cvmfs/soft.computecanada.ca/easybuild/software/2023/x86-64-v3/MPI/gcc12/openmpi4/ambertools/25.0/bin/teLeap: Warning!
+Close contact of 1.266 angstroms between nonbonded atoms HB and HG21
+-------  .R<VAL 55>.A<HB 6> and .R<VAL 55>.A<HG21 12>
+
+/cvmfs/soft.computecanada.ca/easybuild/software/2023/x86-64-v3/MPI/gcc12/openmpi4/ambertools/25.0/bin/teLeap: Warning!
+Close contact of 1.318 angstroms between nonbonded atoms HB and HG22
+-------  .R<VAL 55>.A<HB 6> and .R<VAL 55>.A<HG22 13>
+
+/cvmfs/soft.computecanada.ca/easybuild/software/2023/x86-64-v3/MPI/gcc12/openmpi4/ambertools/25.0/bin/teLeap: Warning!
+Close contact of 1.329 angstroms between nonbonded atoms HB and HG23
+-------  .R<VAL 55>.A<HB 6> and .R<VAL 55>.A<HG23 14>
+
+/cvmfs/soft.computecanada.ca/easybuild/software/2023/x86-64-v3/MPI/gcc12/openmpi4/ambertools/25.0/bin/teLeap: Warning!
+Close contact of 0.436 angstroms between nonbonded atoms HA and C
+-------  .R<VAL 54>.A<HA 4> and .R<VAL 54>.A<C 15>
+
+/cvmfs/soft.computecanada.ca/easybuild/software/2023/x86-64-v3/MPI/gcc12/openmpi4/ambertools/25.0/bin/teLeap: Warning!
+Close contact of 0.444 angstroms between nonbonded atoms HB and CG2
+-------  .R<VAL 54>.A<HB 6> and .R<VAL 54>.A<CG2 11>
+
+/cvmfs/soft.computecanada.ca/easybuild/software/2023/x86-64-v3/MPI/gcc12/openmpi4/ambertools/25.0/bin/teLeap: Warning!
+Close contact of 1.264 angstroms between nonbonded atoms HB and HG21
+-------  .R<VAL 54>.A<HB 6> and .R<VAL 54>.A<HG21 12>
+
+/cvmfs/soft.computecanada.ca/easybuild/software/2023/x86-64-v3/MPI/gcc12/openmpi4/ambertools/25.0/bin/teLeap: Warning!
+Close contact of 1.327 angstroms between nonbonded atoms HB and HG22
+-------  .R<VAL 54>.A<HB 6> and .R<VAL 54>.A<HG22 13>
+
+/cvmfs/soft.computecanada.ca/easybuild/software/2023/x86-64-v3/MPI/gcc12/openmpi4/ambertools/25.0/bin/teLeap: Warning!
+Close contact of 1.327 angstroms between nonbonded atoms HB and HG23
+-------  .R<VAL 54>.A<HB 6> and .R<VAL 54>.A<HG23 14>
+
+/cvmfs/soft.computecanada.ca/easybuild/software/2023/x86-64-v3/MPI/gcc12/openmpi4/ambertools/25.0/bin/teLeap: Warning!
+Close contact of 0.425 angstroms between nonbonded atoms HA and C
+-------  .R<VAL 53>.A<HA 4> and .R<VAL 53>.A<C 15>
+
+/cvmfs/soft.computecanada.ca/easybuild/software/2023/x86-64-v3/MPI/gcc12/openmpi4/ambertools/25.0/bin/teLeap: Warning!
+Close contact of 0.439 angstroms between nonbonded atoms HB and CG2
+-------  .R<VAL 53>.A<HB 6> and .R<VAL 53>.A<CG2 11>
+
+/cvmfs/soft.computecanada.ca/easybuild/software/2023/x86-64-v3/MPI/gcc12/openmpi4/ambertools/25.0/bin/teLeap: Warning!
+Close contact of 1.269 angstroms between nonbonded atoms HB and HG21
+-------  .R<VAL 53>.A<HB 6> and .R<VAL 53>.A<HG21 12>
+
+/cvmfs/soft.computecanada.ca/easybuild/software/2023/x86-64-v3/MPI/gcc12/openmpi4/ambertools/25.0/bin/teLeap: Warning!
+Close contact of 1.316 angstroms between nonbonded atoms HB and HG22
+-------  .R<VAL 53>.A<HB 6> and .R<VAL 53>.A<HG22 13>
+
+/cvmfs/soft.computecanada.ca/easybuild/software/2023/x86-64-v3/MPI/gcc12/openmpi4/ambertools/25.0/bin/teLeap: Warning!
+Close contact of 1.325 angstroms between nonbonded atoms HB and HG23
+-------  .R<VAL 53>.A<HB 6> and .R<VAL 53>.A<HG23 14>
+
+/cvmfs/soft.computecanada.ca/easybuild/software/2023/x86-64-v3/MPI/gcc12/openmpi4/ambertools/25.0/bin/teLeap: Warning!
+Close contact of 0.431 angstroms between nonbonded atoms HA and C
+-------  .R<VAL 49>.A<HA 4> and .R<VAL 49>.A<C 15>
+
+/cvmfs/soft.computecanada.ca/easybuild/software/2023/x86-64-v3/MPI/gcc12/openmpi4/ambertools/25.0/bin/teLeap: Warning!
+Close contact of 0.437 angstroms between nonbonded atoms HB and CG2
+-------  .R<VAL 49>.A<HB 6> and .R<VAL 49>.A<CG2 11>
+
+/cvmfs/soft.computecanada.ca/easybuild/software/2023/x86-64-v3/MPI/gcc12/openmpi4/ambertools/25.0/bin/teLeap: Warning!
+Close contact of 1.244 angstroms between nonbonded atoms HB and HG21
+-------  .R<VAL 49>.A<HB 6> and .R<VAL 49>.A<HG21 12>
+
+/cvmfs/soft.computecanada.ca/easybuild/software/2023/x86-64-v3/MPI/gcc12/openmpi4/ambertools/25.0/bin/teLeap: Warning!
+Close contact of 1.329 angstroms between nonbonded atoms HB and HG22
+-------  .R<VAL 49>.A<HB 6> and .R<VAL 49>.A<HG22 13>
+
+/cvmfs/soft.computecanada.ca/easybuild/software/2023/x86-64-v3/MPI/gcc12/openmpi4/ambertools/25.0/bin/teLeap: Warning!
+Close contact of 1.329 angstroms between nonbonded atoms HB and HG23
+-------  .R<VAL 49>.A<HB 6> and .R<VAL 49>.A<HG23 14>
+
+/cvmfs/soft.computecanada.ca/easybuild/software/2023/x86-64-v3/MPI/gcc12/openmpi4/ambertools/25.0/bin/teLeap: Warning!
+Close contact of 0.430 angstroms between nonbonded atoms HA and C
+-------  .R<VAL 47>.A<HA 4> and .R<VAL 47>.A<C 15>
+
+/cvmfs/soft.computecanada.ca/easybuild/software/2023/x86-64-v3/MPI/gcc12/openmpi4/ambertools/25.0/bin/teLeap: Warning!
+Close contact of 0.438 angstroms between nonbonded atoms HB and CG2
+-------  .R<VAL 47>.A<HB 6> and .R<VAL 47>.A<CG2 11>
+
+/cvmfs/soft.computecanada.ca/easybuild/software/2023/x86-64-v3/MPI/gcc12/openmpi4/ambertools/25.0/bin/teLeap: Warning!
+Close contact of 1.249 angstroms between nonbonded atoms HB and HG21
+-------  .R<VAL 47>.A<HB 6> and .R<VAL 47>.A<HG21 12>
+
+/cvmfs/soft.computecanada.ca/easybuild/software/2023/x86-64-v3/MPI/gcc12/openmpi4/ambertools/25.0/bin/teLeap: Warning!
+Close contact of 1.335 angstroms between nonbonded atoms HB and HG22
+-------  .R<VAL 47>.A<HB 6> and .R<VAL 47>.A<HG22 13>
+
+/cvmfs/soft.computecanada.ca/easybuild/software/2023/x86-64-v3/MPI/gcc12/openmpi4/ambertools/25.0/bin/teLeap: Warning!
+Close contact of 1.320 angstroms between nonbonded atoms HB and HG23
+-------  .R<VAL 47>.A<HB 6> and .R<VAL 47>.A<HG23 14>
+
+/cvmfs/soft.computecanada.ca/easybuild/software/2023/x86-64-v3/MPI/gcc12/openmpi4/ambertools/25.0/bin/teLeap: Warning!
+Close contact of 0.446 angstroms between nonbonded atoms CA and HB2
+-------  .R<LEU 45>.A<CA 3> and .R<LEU 45>.A<HB2 6>
+
+/cvmfs/soft.computecanada.ca/easybuild/software/2023/x86-64-v3/MPI/gcc12/openmpi4/ambertools/25.0/bin/teLeap: Warning!
+Close contact of 1.286 angstroms between nonbonded atoms HA and HB2
+-------  .R<LEU 45>.A<HA 4> and .R<LEU 45>.A<HB2 6>
+
+/cvmfs/soft.computecanada.ca/easybuild/software/2023/x86-64-v3/MPI/gcc12/openmpi4/ambertools/25.0/bin/teLeap: Warning!
+Close contact of 0.437 angstroms between nonbonded atoms HG and CD2
+-------  .R<LEU 45>.A<HG 9> and .R<LEU 45>.A<CD2 14>
+
+/cvmfs/soft.computecanada.ca/easybuild/software/2023/x86-64-v3/MPI/gcc12/openmpi4/ambertools/25.0/bin/teLeap: Warning!
+Close contact of 1.246 angstroms between nonbonded atoms HG and HD21
+-------  .R<LEU 45>.A<HG 9> and .R<LEU 45>.A<HD21 15>
+
+/cvmfs/soft.computecanada.ca/easybuild/software/2023/x86-64-v3/MPI/gcc12/openmpi4/ambertools/25.0/bin/teLeap: Warning!
+Close contact of 1.330 angstroms between nonbonded atoms HG and HD22
+-------  .R<LEU 45>.A<HG 9> and .R<LEU 45>.A<HD22 16>
+
+/cvmfs/soft.computecanada.ca/easybuild/software/2023/x86-64-v3/MPI/gcc12/openmpi4/ambertools/25.0/bin/teLeap: Warning!
+Close contact of 1.325 angstroms between nonbonded atoms HG and HD23
+-------  .R<LEU 45>.A<HG 9> and .R<LEU 45>.A<HD23 17>
+
+/cvmfs/soft.computecanada.ca/easybuild/software/2023/x86-64-v3/MPI/gcc12/openmpi4/ambertools/25.0/bin/teLeap: Warning!
+Close contact of 0.438 angstroms between nonbonded atoms HA and C
+-------  .R<VAL 43>.A<HA 4> and .R<VAL 43>.A<C 15>
+
+/cvmfs/soft.computecanada.ca/easybuild/software/2023/x86-64-v3/MPI/gcc12/openmpi4/ambertools/25.0/bin/teLeap: Warning!
+Close contact of 0.447 angstroms between nonbonded atoms HB and CG2
+-------  .R<VAL 43>.A<HB 6> and .R<VAL 43>.A<CG2 11>
+
+/cvmfs/soft.computecanada.ca/easybuild/software/2023/x86-64-v3/MPI/gcc12/openmpi4/ambertools/25.0/bin/teLeap: Warning!
+Close contact of 1.260 angstroms between nonbonded atoms HB and HG21
+-------  .R<VAL 43>.A<HB 6> and .R<VAL 43>.A<HG21 12>
+
+/cvmfs/soft.computecanada.ca/easybuild/software/2023/x86-64-v3/MPI/gcc12/openmpi4/ambertools/25.0/bin/teLeap: Warning!
+Close contact of 1.334 angstroms between nonbonded atoms HB and HG22
+-------  .R<VAL 43>.A<HB 6> and .R<VAL 43>.A<HG22 13>
+
+/cvmfs/soft.computecanada.ca/easybuild/software/2023/x86-64-v3/MPI/gcc12/openmpi4/ambertools/25.0/bin/teLeap: Warning!
+Close contact of 1.327 angstroms between nonbonded atoms HB and HG23
+-------  .R<VAL 43>.A<HB 6> and .R<VAL 43>.A<HG23 14>
+
+/cvmfs/soft.computecanada.ca/easybuild/software/2023/x86-64-v3/MPI/gcc12/openmpi4/ambertools/25.0/bin/teLeap: Warning!
+Close contact of 0.433 angstroms between nonbonded atoms HA and C
+-------  .R<VAL 39>.A<HA 4> and .R<VAL 39>.A<C 15>
+
+/cvmfs/soft.computecanada.ca/easybuild/software/2023/x86-64-v3/MPI/gcc12/openmpi4/ambertools/25.0/bin/teLeap: Warning!
+Close contact of 0.443 angstroms between nonbonded atoms HB and CG2
+-------  .R<VAL 39>.A<HB 6> and .R<VAL 39>.A<CG2 11>
+
+/cvmfs/soft.computecanada.ca/easybuild/software/2023/x86-64-v3/MPI/gcc12/openmpi4/ambertools/25.0/bin/teLeap: Warning!
+Close contact of 1.252 angstroms between nonbonded atoms HB and HG21
+-------  .R<VAL 39>.A<HB 6> and .R<VAL 39>.A<HG21 12>
+
+/cvmfs/soft.computecanada.ca/easybuild/software/2023/x86-64-v3/MPI/gcc12/openmpi4/ambertools/25.0/bin/teLeap: Warning!
+Close contact of 1.328 angstroms between nonbonded atoms HB and HG22
+-------  .R<VAL 39>.A<HB 6> and .R<VAL 39>.A<HG22 13>
+
+/cvmfs/soft.computecanada.ca/easybuild/software/2023/x86-64-v3/MPI/gcc12/openmpi4/ambertools/25.0/bin/teLeap: Warning!
+Close contact of 1.334 angstroms between nonbonded atoms HB and HG23
+-------  .R<VAL 39>.A<HB 6> and .R<VAL 39>.A<HG23 14>
+
+/cvmfs/soft.computecanada.ca/easybuild/software/2023/x86-64-v3/MPI/gcc12/openmpi4/ambertools/25.0/bin/teLeap: Warning!
+Close contact of 0.422 angstroms between nonbonded atoms HA and C
+-------  .R<VAL 31>.A<HA 4> and .R<VAL 31>.A<C 15>
+
+/cvmfs/soft.computecanada.ca/easybuild/software/2023/x86-64-v3/MPI/gcc12/openmpi4/ambertools/25.0/bin/teLeap: Warning!
+Close contact of 1.493 angstroms between nonbonded atoms HA and O
+-------  .R<VAL 31>.A<HA 4> and .R<VAL 31>.A<O 16>
+
+/cvmfs/soft.computecanada.ca/easybuild/software/2023/x86-64-v3/MPI/gcc12/openmpi4/ambertools/25.0/bin/teLeap: Warning!
+Close contact of 0.441 angstroms between nonbonded atoms HB and CG2
+-------  .R<VAL 31>.A<HB 6> and .R<VAL 31>.A<CG2 11>
+
+/cvmfs/soft.computecanada.ca/easybuild/software/2023/x86-64-v3/MPI/gcc12/openmpi4/ambertools/25.0/bin/teLeap: Warning!
+Close contact of 1.268 angstroms between nonbonded atoms HB and HG21
+-------  .R<VAL 31>.A<HB 6> and .R<VAL 31>.A<HG21 12>
+
+/cvmfs/soft.computecanada.ca/easybuild/software/2023/x86-64-v3/MPI/gcc12/openmpi4/ambertools/25.0/bin/teLeap: Warning!
+Close contact of 1.321 angstroms between nonbonded atoms HB and HG22
+-------  .R<VAL 31>.A<HB 6> and .R<VAL 31>.A<HG22 13>
+
+/cvmfs/soft.computecanada.ca/easybuild/software/2023/x86-64-v3/MPI/gcc12/openmpi4/ambertools/25.0/bin/teLeap: Warning!
+Close contact of 1.324 angstroms between nonbonded atoms HB and HG23
+-------  .R<VAL 31>.A<HB 6> and .R<VAL 31>.A<HG23 14>
+
+/cvmfs/soft.computecanada.ca/easybuild/software/2023/x86-64-v3/MPI/gcc12/openmpi4/ambertools/25.0/bin/teLeap: Warning!
+Close contact of 1.105 angstroms between nonbonded atoms HD1 and H
+-------  .R<HID 29>.A<HD1 10> and .R<LYS 3>.A<H 2>
+
+/cvmfs/soft.computecanada.ca/easybuild/software/2023/x86-64-v3/MPI/gcc12/openmpi4/ambertools/25.0/bin/teLeap: Warning!
+Close contact of 0.456 angstroms between nonbonded atoms CA and HB2
+-------  .R<LEU 27>.A<CA 3> and .R<LEU 27>.A<HB2 6>
+
+/cvmfs/soft.computecanada.ca/easybuild/software/2023/x86-64-v3/MPI/gcc12/openmpi4/ambertools/25.0/bin/teLeap: Warning!
+Close contact of 1.293 angstroms between nonbonded atoms HA and HB2
+-------  .R<LEU 27>.A<HA 4> and .R<LEU 27>.A<HB2 6>
+
+/cvmfs/soft.computecanada.ca/easybuild/software/2023/x86-64-v3/MPI/gcc12/openmpi4/ambertools/25.0/bin/teLeap: Warning!
+Close contact of 0.440 angstroms between nonbonded atoms HG and CD2
+-------  .R<LEU 27>.A<HG 9> and .R<LEU 27>.A<CD2 14>
+
+/cvmfs/soft.computecanada.ca/easybuild/software/2023/x86-64-v3/MPI/gcc12/openmpi4/ambertools/25.0/bin/teLeap: Warning!
+Close contact of 1.255 angstroms between nonbonded atoms HG and HD21
+-------  .R<LEU 27>.A<HG 9> and .R<LEU 27>.A<HD21 15>
+
+/cvmfs/soft.computecanada.ca/easybuild/software/2023/x86-64-v3/MPI/gcc12/openmpi4/ambertools/25.0/bin/teLeap: Warning!
+Close contact of 1.318 angstroms between nonbonded atoms HG and HD22
+-------  .R<LEU 27>.A<HG 9> and .R<LEU 27>.A<HD22 16>
+
+/cvmfs/soft.computecanada.ca/easybuild/software/2023/x86-64-v3/MPI/gcc12/openmpi4/ambertools/25.0/bin/teLeap: Warning!
+Close contact of 1.336 angstroms between nonbonded atoms HG and HD23
+-------  .R<LEU 27>.A<HG 9> and .R<LEU 27>.A<HD23 17>
+
+/cvmfs/soft.computecanada.ca/easybuild/software/2023/x86-64-v3/MPI/gcc12/openmpi4/ambertools/25.0/bin/teLeap: Warning!
+Close contact of 0.458 angstroms between nonbonded atoms CA and HB2
+-------  .R<LEU 24>.A<CA 3> and .R<LEU 24>.A<HB2 6>
+
+/cvmfs/soft.computecanada.ca/easybuild/software/2023/x86-64-v3/MPI/gcc12/openmpi4/ambertools/25.0/bin/teLeap: Warning!
+Close contact of 1.273 angstroms between nonbonded atoms HA and HB2
+-------  .R<LEU 24>.A<HA 4> and .R<LEU 24>.A<HB2 6>
+
+/cvmfs/soft.computecanada.ca/easybuild/software/2023/x86-64-v3/MPI/gcc12/openmpi4/ambertools/25.0/bin/teLeap: Warning!
+Close contact of 0.438 angstroms between nonbonded atoms HG and CD2
+-------  .R<LEU 24>.A<HG 9> and .R<LEU 24>.A<CD2 14>
+
+/cvmfs/soft.computecanada.ca/easybuild/software/2023/x86-64-v3/MPI/gcc12/openmpi4/ambertools/25.0/bin/teLeap: Warning!
+Close contact of 1.262 angstroms between nonbonded atoms HG and HD21
+-------  .R<LEU 24>.A<HG 9> and .R<LEU 24>.A<HD21 15>
+
+/cvmfs/soft.computecanada.ca/easybuild/software/2023/x86-64-v3/MPI/gcc12/openmpi4/ambertools/25.0/bin/teLeap: Warning!
+Close contact of 1.321 angstroms between nonbonded atoms HG and HD22
+-------  .R<LEU 24>.A<HG 9> and .R<LEU 24>.A<HD22 16>
+
+/cvmfs/soft.computecanada.ca/easybuild/software/2023/x86-64-v3/MPI/gcc12/openmpi4/ambertools/25.0/bin/teLeap: Warning!
+Close contact of 1.325 angstroms between nonbonded atoms HG and HD23
+-------  .R<LEU 24>.A<HG 9> and .R<LEU 24>.A<HD23 17>
+
+/cvmfs/soft.computecanada.ca/easybuild/software/2023/x86-64-v3/MPI/gcc12/openmpi4/ambertools/25.0/bin/teLeap: Warning!
+Close contact of 0.461 angstroms between nonbonded atoms CA and HB2
+-------  .R<LEU 19>.A<CA 3> and .R<LEU 19>.A<HB2 6>
+
+/cvmfs/soft.computecanada.ca/easybuild/software/2023/x86-64-v3/MPI/gcc12/openmpi4/ambertools/25.0/bin/teLeap: Warning!
+Close contact of 1.274 angstroms between nonbonded atoms HA and HB2
+-------  .R<LEU 19>.A<HA 4> and .R<LEU 19>.A<HB2 6>
+
+/cvmfs/soft.computecanada.ca/easybuild/software/2023/x86-64-v3/MPI/gcc12/openmpi4/ambertools/25.0/bin/teLeap: Warning!
+Close contact of 0.439 angstroms between nonbonded atoms HG and CD2
+-------  .R<LEU 19>.A<HG 9> and .R<LEU 19>.A<CD2 14>
+
+/cvmfs/soft.computecanada.ca/easybuild/software/2023/x86-64-v3/MPI/gcc12/openmpi4/ambertools/25.0/bin/teLeap: Warning!
+Close contact of 1.270 angstroms between nonbonded atoms HG and HD21
+-------  .R<LEU 19>.A<HG 9> and .R<LEU 19>.A<HD21 15>
+
+/cvmfs/soft.computecanada.ca/easybuild/software/2023/x86-64-v3/MPI/gcc12/openmpi4/ambertools/25.0/bin/teLeap: Warning!
+Close contact of 1.320 angstroms between nonbonded atoms HG and HD22
+-------  .R<LEU 19>.A<HG 9> and .R<LEU 19>.A<HD22 16>
+
+/cvmfs/soft.computecanada.ca/easybuild/software/2023/x86-64-v3/MPI/gcc12/openmpi4/ambertools/25.0/bin/teLeap: Warning!
+Close contact of 1.320 angstroms between nonbonded atoms HG and HD23
+-------  .R<LEU 19>.A<HG 9> and .R<LEU 19>.A<HD23 17>
+
+/cvmfs/soft.computecanada.ca/easybuild/software/2023/x86-64-v3/MPI/gcc12/openmpi4/ambertools/25.0/bin/teLeap: Warning!
+Close contact of 0.480 angstroms between nonbonded atoms CA and HB2
+-------  .R<LEU 7>.A<CA 3> and .R<LEU 7>.A<HB2 6>
+
+/cvmfs/soft.computecanada.ca/easybuild/software/2023/x86-64-v3/MPI/gcc12/openmpi4/ambertools/25.0/bin/teLeap: Warning!
+Close contact of 1.289 angstroms between nonbonded atoms HA and HB2
+-------  .R<LEU 7>.A<HA 4> and .R<LEU 7>.A<HB2 6>
+
+/cvmfs/soft.computecanada.ca/easybuild/software/2023/x86-64-v3/MPI/gcc12/openmpi4/ambertools/25.0/bin/teLeap: Warning!
+Close contact of 0.441 angstroms between nonbonded atoms HG and CD2
+-------  .R<LEU 7>.A<HG 9> and .R<LEU 7>.A<CD2 14>
+
+/cvmfs/soft.computecanada.ca/easybuild/software/2023/x86-64-v3/MPI/gcc12/openmpi4/ambertools/25.0/bin/teLeap: Warning!
+Close contact of 1.281 angstroms between nonbonded atoms HG and HD21
+-------  .R<LEU 7>.A<HG 9> and .R<LEU 7>.A<HD21 15>
+
+/cvmfs/soft.computecanada.ca/easybuild/software/2023/x86-64-v3/MPI/gcc12/openmpi4/ambertools/25.0/bin/teLeap: Warning!
+Close contact of 1.315 angstroms between nonbonded atoms HG and HD22
+-------  .R<LEU 7>.A<HG 9> and .R<LEU 7>.A<HD22 16>
+
+/cvmfs/soft.computecanada.ca/easybuild/software/2023/x86-64-v3/MPI/gcc12/openmpi4/ambertools/25.0/bin/teLeap: Warning!
+Close contact of 1.318 angstroms between nonbonded atoms HG and HD23
+-------  .R<LEU 7>.A<HG 9> and .R<LEU 7>.A<HD23 17>
+
+/cvmfs/soft.computecanada.ca/easybuild/software/2023/x86-64-v3/MPI/gcc12/openmpi4/ambertools/25.0/bin/teLeap: Warning!
+Close contact of 0.470 angstroms between nonbonded atoms CA and HB2
+-------  .R<LEU 6>.A<CA 3> and .R<LEU 6>.A<HB2 6>
+
+/cvmfs/soft.computecanada.ca/easybuild/software/2023/x86-64-v3/MPI/gcc12/openmpi4/ambertools/25.0/bin/teLeap: Warning!
+Close contact of 1.290 angstroms between nonbonded atoms HA and HB2
+-------  .R<LEU 6>.A<HA 4> and .R<LEU 6>.A<HB2 6>
+
+/cvmfs/soft.computecanada.ca/easybuild/software/2023/x86-64-v3/MPI/gcc12/openmpi4/ambertools/25.0/bin/teLeap: Warning!
+Close contact of 0.441 angstroms between nonbonded atoms HG and CD2
+-------  .R<LEU 6>.A<HG 9> and .R<LEU 6>.A<CD2 14>
+
+/cvmfs/soft.computecanada.ca/easybuild/software/2023/x86-64-v3/MPI/gcc12/openmpi4/ambertools/25.0/bin/teLeap: Warning!
+Close contact of 1.270 angstroms between nonbonded atoms HG and HD21
+-------  .R<LEU 6>.A<HG 9> and .R<LEU 6>.A<HD21 15>
+
+/cvmfs/soft.computecanada.ca/easybuild/software/2023/x86-64-v3/MPI/gcc12/openmpi4/ambertools/25.0/bin/teLeap: Warning!
+Close contact of 1.319 angstroms between nonbonded atoms HG and HD22
+-------  .R<LEU 6>.A<HG 9> and .R<LEU 6>.A<HD22 16>
+
+/cvmfs/soft.computecanada.ca/easybuild/software/2023/x86-64-v3/MPI/gcc12/openmpi4/ambertools/25.0/bin/teLeap: Warning!
+Close contact of 1.324 angstroms between nonbonded atoms HG and HD23
+-------  .R<LEU 6>.A<HG 9> and .R<LEU 6>.A<HD23 17>
+
+/cvmfs/soft.computecanada.ca/easybuild/software/2023/x86-64-v3/MPI/gcc12/openmpi4/ambertools/25.0/bin/teLeap: Warning!
+Close contact of 0.418 angstroms between nonbonded atoms HA and C
+-------  .R<VAL 5>.A<HA 4> and .R<VAL 5>.A<C 15>
+
+/cvmfs/soft.computecanada.ca/easybuild/software/2023/x86-64-v3/MPI/gcc12/openmpi4/ambertools/25.0/bin/teLeap: Warning!
+Close contact of 0.446 angstroms between nonbonded atoms HB and CG2
+-------  .R<VAL 5>.A<HB 6> and .R<VAL 5>.A<CG2 11>
+
+/cvmfs/soft.computecanada.ca/easybuild/software/2023/x86-64-v3/MPI/gcc12/openmpi4/ambertools/25.0/bin/teLeap: Warning!
+Close contact of 1.258 angstroms between nonbonded atoms HB and HG21
+-------  .R<VAL 5>.A<HB 6> and .R<VAL 5>.A<HG21 12>
+
+/cvmfs/soft.computecanada.ca/easybuild/software/2023/x86-64-v3/MPI/gcc12/openmpi4/ambertools/25.0/bin/teLeap: Warning!
+Close contact of 1.332 angstroms between nonbonded atoms HB and HG22
+-------  .R<VAL 5>.A<HB 6> and .R<VAL 5>.A<HG22 13>
+
+/cvmfs/soft.computecanada.ca/easybuild/software/2023/x86-64-v3/MPI/gcc12/openmpi4/ambertools/25.0/bin/teLeap: Warning!
+Close contact of 1.330 angstroms between nonbonded atoms HB and HG23
+-------  .R<VAL 5>.A<HB 6> and .R<VAL 5>.A<HG23 14>
+
+/cvmfs/soft.computecanada.ca/easybuild/software/2023/x86-64-v3/MPI/gcc12/openmpi4/ambertools/25.0/bin/teLeap: Warning!
+Close contact of 1.451 angstroms between nonbonded atoms H and H1
+-------  .R<ALA 2>.A<H 2> and .R<NMET 1>.A<H1 2>
+Checking parameters for unit 'system'.
+Checking for bond parameters.
+Checking for angle parameters.
+check:  Warnings: 243
+Unit is OK.
+> 
+> quit
+	Quit
+
+Exiting LEaP: Errors = 0; Warnings = 246; Notes = 0.

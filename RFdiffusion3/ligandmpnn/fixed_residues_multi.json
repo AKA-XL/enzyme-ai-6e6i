@@ -1,0 +1,6 @@
+{
+  "/global/home/hpc4763/RFdiffusion2/RFdiffusion3/backbones/rfd3_T100_m0.pdb": "A52 A92 A108 A109 A110 A116 A161 A169 A184",
+  "/global/home/hpc4763/RFdiffusion2/RFdiffusion3/backbones/rfd3_T100_m1.pdb": "A27 A30 A62 A63 A66 A137 A142 A143 A170",
+  "/global/home/hpc4763/RFdiffusion2/RFdiffusion3/backbones/rfd3_cp_m0.pdb": "A12 A40 A52 A70 A84 A86 A109 A110 A113 A114 A115",
+  "/global/home/hpc4763/RFdiffusion2/RFdiffusion3/backbones/rfd3_cp_m1.pdb": "A20 A59 A73 A74 A75 A80 A100 A119 A141 A142 A145"
+}

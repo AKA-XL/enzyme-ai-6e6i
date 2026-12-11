@@ -1,0 +1,22 @@
+Remark line goes here
+MASS
+
+BOND
+
+ANGLE
+o -ce-o   104.709     126.820   Calculated using  o-ca- o, penalty score= 23.0
+c -ce-o    78.780     120.730   same as c -cf-o , penalty score= 11.5
+
+DIHE
+
+IMPROPER
+c -o -ce-o          1.1          180.0         2.0          Using the default value
+ce-ce-c -o         10.5          180.0         2.0          Using general improper torsional angle  X- X- c- o, penalty score=  6.0)
+c -c2-ce-ha         1.1          180.0         2.0          Same as X -X -ca-ha, penalty score= 46.8 (use general term))
+c3-c3-c2-ce         1.1          180.0         2.0          Using the default value
+ca-ca-ca-ha         1.1          180.0         2.0          Using general improper torsional angle  X- X-ca-ha, penalty score=  6.0)
+
+NONBON
+
+
+

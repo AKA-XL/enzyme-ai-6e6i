@@ -1,0 +1,258 @@
+[
+  {
+    "seq_id": "rfd3_T100_m0_s0",
+    "ca_rmsd": 4.02,
+    "lig_rmsd": 8.13,
+    "n_ca": 9,
+    "note": "n=17 pred / 17 ref heavy",
+    "missing": []
+  },
+  {
+    "seq_id": "rfd3_T100_m0_s1",
+    "ca_rmsd": 6.66,
+    "lig_rmsd": 6.65,
+    "n_ca": 9,
+    "note": "n=17 pred / 17 ref heavy",
+    "missing": []
+  },
+  {
+    "seq_id": "rfd3_T100_m0_s2",
+    "ca_rmsd": 6.42,
+    "lig_rmsd": 8.52,
+    "n_ca": 9,
+    "note": "n=17 pred / 17 ref heavy",
+    "missing": []
+  },
+  {
+    "seq_id": "rfd3_T100_m0_s3",
+    "ca_rmsd": 6.2,
+    "lig_rmsd": 10.72,
+    "n_ca": 9,
+    "note": "n=17 pred / 17 ref heavy",
+    "missing": []
+  },
+  {
+    "seq_id": "rfd3_T100_m0_s4",
+    "ca_rmsd": 3.24,
+    "lig_rmsd": 5.43,
+    "n_ca": 9,
+    "note": "n=17 pred / 17 ref heavy",
+    "missing": []
+  },
+  {
+    "seq_id": "rfd3_T100_m0_s5",
+    "ca_rmsd": 4.0,
+    "lig_rmsd": 9.34,
+    "n_ca": 9,
+    "note": "n=17 pred / 17 ref heavy",
+    "missing": []
+  },
+  {
+    "seq_id": "rfd3_T100_m0_s6",
+    "ca_rmsd": 6.25,
+    "lig_rmsd": 4.77,
+    "n_ca": 9,
+    "note": "n=17 pred / 17 ref heavy",
+    "missing": []
+  },
+  {
+    "seq_id": "rfd3_T100_m0_s7",
+    "ca_rmsd": 3.53,
+    "lig_rmsd": 9.7,
+    "n_ca": 9,
+    "note": "n=17 pred / 17 ref heavy",
+    "missing": []
+  },
+  {
+    "seq_id": "rfd3_T100_m1_s0",
+    "ca_rmsd": 3.8,
+    "lig_rmsd": 3.19,
+    "n_ca": 9,
+    "note": "n=17 pred / 17 ref heavy",
+    "missing": []
+  },
+  {
+    "seq_id": "rfd3_T100_m1_s1",
+    "ca_rmsd": 6.46,
+    "lig_rmsd": 5.41,
+    "n_ca": 9,
+    "note": "n=17 pred / 17 ref heavy",
+    "missing": []
+  },
+  {
+    "seq_id": "rfd3_T100_m1_s2",
+    "ca_rmsd": 3.87,
+    "lig_rmsd": 3.49,
+    "n_ca": 9,
+    "note": "n=17 pred / 17 ref heavy",
+    "missing": []
+  },
+  {
+    "seq_id": "rfd3_T100_m1_s3",
+    "ca_rmsd": 3.99,
+    "lig_rmsd": 3.34,
+    "n_ca": 9,
+    "note": "n=17 pred / 17 ref heavy",
+    "missing": []
+  },
+  {
+    "seq_id": "rfd3_T100_m1_s4",
+    "ca_rmsd": 4.63,
+    "lig_rmsd": 3.09,
+    "n_ca": 9,
+    "note": "n=17 pred / 17 ref heavy",
+    "missing": []
+  },
+  {
+    "seq_id": "rfd3_T100_m1_s5",
+    "ca_rmsd": 5.36,
+    "lig_rmsd": 4.4,
+    "n_ca": 9,
+    "note": "n=17 pred / 17 ref heavy",
+    "missing": []
+  },
+  {
+    "seq_id": "rfd3_T100_m1_s6",
+    "ca_rmsd": 4.31,
+    "lig_rmsd": 2.58,
+    "n_ca": 9,
+    "note": "n=17 pred / 17 ref heavy",
+    "missing": []
+  },
+  {
+    "seq_id": "rfd3_T100_m1_s7",
+    "ca_rmsd": 4.02,
+    "lig_rmsd": 2.66,
+    "n_ca": 9,
+    "note": "n=17 pred / 17 ref heavy",
+    "missing": []
+  },
+  {
+    "seq_id": "rfd3_cp_m0_s0",
+    "ca_rmsd": 3.47,
+    "lig_rmsd": 4.77,
+    "n_ca": 9,
+    "note": "n=17 pred / 17 ref heavy",
+    "missing": []
+  },
+  {
+    "seq_id": "rfd3_cp_m0_s1",
+    "ca_rmsd": 3.05,
+    "lig_rmsd": 4.86,
+    "n_ca": 9,
+    "note": "n=17 pred / 17 ref heavy",
+    "missing": []
+  },
+  {
+    "seq_id": "rfd3_cp_m0_s2",
+    "ca_rmsd": 3.02,
+    "lig_rmsd": 4.24,
+    "n_ca": 9,
+    "note": "n=17 pred / 17 ref heavy",
+    "missing": []
+  },
+  {
+    "seq_id": "rfd3_cp_m0_s3",
+    "ca_rmsd": 3.07,
+    "lig_rmsd": 4.13,
+    "n_ca": 9,
+    "note": "n=17 pred / 17 ref heavy",
+    "missing": []
+  },
+  {
+    "seq_id": "rfd3_cp_m0_s4",
+    "ca_rmsd": 3.27,
+    "lig_rmsd": 5.49,
+    "n_ca": 9,
+    "note": "n=17 pred / 17 ref heavy",
+    "missing": []
+  },
+  {
+    "seq_id": "rfd3_cp_m0_s5",
+    "ca_rmsd": 3.08,
+    "lig_rmsd": 3.37,
+    "n_ca": 9,
+    "note": "n=17 pred / 17 ref heavy",
+    "missing": []
+  },
+  {
+    "seq_id": "rfd3_cp_m0_s6",
+    "ca_rmsd": 3.07,
+    "lig_rmsd": 4.81,
+    "n_ca": 9,
+    "note": "n=17 pred / 17 ref heavy",
+    "missing": []
+  },
+  {
+    "seq_id": "rfd3_cp_m0_s7",
+    "ca_rmsd": 3.17,
+    "lig_rmsd": 4.11,
+    "n_ca": 9,
+    "note": "n=17 pred / 17 ref heavy",
+    "missing": []
+  },
+  {
+    "seq_id": "rfd3_cp_m1_s0",
+    "ca_rmsd": 6.65,
+    "lig_rmsd": 3.45,
+    "n_ca": 9,
+    "note": "n=17 pred / 17 ref heavy",
+    "missing": []
+  },
+  {
+    "seq_id": "rfd3_cp_m1_s1",
+    "ca_rmsd": 13.52,
+    "lig_rmsd": 9.18,
+    "n_ca": 9,
+    "note": "n=17 pred / 17 ref heavy",
+    "missing": []
+  },
+  {
+    "seq_id": "rfd3_cp_m1_s2",
+    "ca_rmsd": 5.7,
+    "lig_rmsd": 7.91,
+    "n_ca": 9,
+    "note": "n=17 pred / 17 ref heavy",
+    "missing": []
+  },
+  {
+    "seq_id": "rfd3_cp_m1_s3",
+    "ca_rmsd": 6.34,
+    "lig_rmsd": 9.73,
+    "n_ca": 9,
+    "note": "n=17 pred / 17 ref heavy",
+    "missing": []
+  },
+  {
+    "seq_id": "rfd3_cp_m1_s4",
+    "ca_rmsd": 5.34,
+    "lig_rmsd": 3.81,
+    "n_ca": 9,
+    "note": "n=17 pred / 17 ref heavy",
+    "missing": []
+  },
+  {
+    "seq_id": "rfd3_cp_m1_s5",
+    "ca_rmsd": 5.89,
+    "lig_rmsd": 4.3,
+    "n_ca": 9,
+    "note": "n=17 pred / 17 ref heavy",
+    "missing": []
+  },
+  {
+    "seq_id": "rfd3_cp_m1_s6",
+    "ca_rmsd": 6.15,
+    "lig_rmsd": 9.6,
+    "n_ca": 9,
+    "note": "n=17 pred / 17 ref heavy",
+    "missing": []
+  },
+  {
+    "seq_id": "rfd3_cp_m1_s7",
+    "ca_rmsd": 6.05,
+    "lig_rmsd": 4.6,
+    "n_ca": 9,
+    "note": "n=17 pred / 17 ref heavy",
+    "missing": []
+  }
+]

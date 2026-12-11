@@ -1,0 +1,130 @@
+{
+  "rfd3_T100_m0_s0": {
+    "vina_dg": -7.1,
+    "status": "ok"
+  },
+  "rfd3_T100_m0_s1": {
+    "vina_dg": -5.3,
+    "status": "ok"
+  },
+  "rfd3_T100_m0_s2": {
+    "vina_dg": -7.0,
+    "status": "ok"
+  },
+  "rfd3_T100_m0_s3": {
+    "vina_dg": -5.8,
+    "status": "ok"
+  },
+  "rfd3_T100_m0_s4": {
+    "vina_dg": -6.5,
+    "status": "ok"
+  },
+  "rfd3_T100_m0_s5": {
+    "vina_dg": -4.9,
+    "status": "ok"
+  },
+  "rfd3_T100_m0_s6": {
+    "vina_dg": -6.9,
+    "status": "ok"
+  },
+  "rfd3_T100_m0_s7": {
+    "vina_dg": -6.1,
+    "status": "ok"
+  },
+  "rfd3_T100_m1_s0": {
+    "vina_dg": -7.9,
+    "status": "ok"
+  },
+  "rfd3_T100_m1_s1": {
+    "vina_dg": -6.9,
+    "status": "ok"
+  },
+  "rfd3_T100_m1_s2": {
+    "vina_dg": -7.6,
+    "status": "ok"
+  },
+  "rfd3_T100_m1_s3": {
+    "vina_dg": -7.6,
+    "status": "ok"
+  },
+  "rfd3_T100_m1_s4": {
+    "vina_dg": -7.0,
+    "status": "ok"
+  },
+  "rfd3_T100_m1_s5": {
+    "vina_dg": -6.6,
+    "status": "ok"
+  },
+  "rfd3_T100_m1_s6": {
+    "vina_dg": -7.4,
+    "status": "ok"
+  },
+  "rfd3_T100_m1_s7": {
+    "vina_dg": -5.0,
+    "status": "ok"
+  },
+  "rfd3_cp_m0_s0": {
+    "vina_dg": -6.1,
+    "status": "ok"
+  },
+  "rfd3_cp_m0_s1": {
+    "vina_dg": -6.3,
+    "status": "ok"
+  },
+  "rfd3_cp_m0_s2": {
+    "vina_dg": -8.8,
+    "status": "ok"
+  },
+  "rfd3_cp_m0_s3": {
+    "vina_dg": -8.1,
+    "status": "ok"
+  },
+  "rfd3_cp_m0_s4": {
+    "vina_dg": -7.5,
+    "status": "ok"
+  },
+  "rfd3_cp_m0_s5": {
+    "vina_dg": -6.0,
+    "status": "ok"
+  },
+  "rfd3_cp_m0_s6": {
+    "vina_dg": -7.0,
+    "status": "ok"
+  },
+  "rfd3_cp_m0_s7": {
+    "vina_dg": -5.5,
+    "status": "ok"
+  },
+  "rfd3_cp_m1_s0": {
+    "vina_dg": -7.5,
+    "status": "ok"
+  },
+  "rfd3_cp_m1_s1": {
+    "vina_dg": -6.6,
+    "status": "ok"
+  },
+  "rfd3_cp_m1_s2": {
+    "vina_dg": -7.1,
+    "status": "ok"
+  },
+  "rfd3_cp_m1_s3": {
+    "vina_dg": -7.3,
+    "status": "ok"
+  },
+  "rfd3_cp_m1_s4": {
+    "vina_dg": -7.1,
+    "status": "ok"
+  },
+  "rfd3_cp_m1_s5": {
+    "vina_dg": -6.7,
+    "status": "ok"
+  },
+  "rfd3_cp_m1_s6": {
+    "vina_dg": -6.4,
+    "status": "ok"
+  },
+  "rfd3_cp_m1_s7": {
+    "vina_dg": -8.0,
+    "status": "ok"
+  }
+}

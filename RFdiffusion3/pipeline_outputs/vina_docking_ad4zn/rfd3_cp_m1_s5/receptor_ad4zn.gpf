@@ -1,0 +1,17 @@
+npts 40 40 40
+parameter_file /global/home/hpc4763/RFdiffusion2/pipeline_outputs/AD4.1_bound_Zd.dat
+gridfld receptor_ad4zn.maps.fld
+spacing 0.600
+receptor_types A C HD N NA OA S Zd Zn
+ligand_types C A OA HD Zd
+receptor /global/home/hpc4763/RFdiffusion2/RFdiffusion3/pipeline_outputs/vina_docking_ad4zn/rfd3_cp_m1_s5/receptor_ad4zn.pdbqt
+gridcenter 2.316 -2.045 -1.344
+smooth 0.5
+map receptor_ad4zn.C.map
+map receptor_ad4zn.A.map
+map receptor_ad4zn.OA.map
+map receptor_ad4zn.HD.map
+map receptor_ad4zn.Zd.map
+elecmap receptor_ad4zn.e.map
+dsolvmap receptor_ad4zn.d.map
+dielectric -0.1465

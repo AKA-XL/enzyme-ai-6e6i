@@ -1,0 +1,94 @@
+{
+    "diffused_index_map": {
+        "C6": "A145",
+        "C8": "A141",
+        "C72": "A119",
+        "C179": "A142",
+        "C190": "A100",
+        "C223": "A20",
+        "C282": "A74",
+        "C285": "A73",
+        "C286": "A75",
+        "D29": "A59",
+        "B234": "A80"
+    },
+    "metrics": {
+        "join_point_rmsd_by_token": {
+            "C6": 0.4039503335952759,
+            "C8": 1.6466758251190186,
+            "C72": 0.5232940316200256,
+            "C179": 0.8910805583000183,
+            "C190": 0.8888043761253357,
+            "C223": 0.9203487634658813,
+            "C282": 3.7620646953582764,
+            "D29": 1.1293787956237793,
+            "B234": 0.8413453698158264
+        },
+        "insertion.mae": 2.0309590101242065,
+        "insertion.rmcd": 1.323391323739832,
+        "insertion_rmsd": 1.416507672179829,
+        "join_point_rmsd": 1.222993638780382,
+        "n_conjoined_residues": 1,
+        "max_ca_deviation": 3.6113548278808594,
+        "n_chainbreaks": 2,
+        "n_clashing.interresidue_clashes_w_sidechain": 1,
+        "n_clashing.interresidue_clashes_w_backbone": 1,
+        "n_clashing.ligand_clashes": 0,
+        "n_clashing.ligand_min_distance": 3.9855258464813232,
+        "non_loop_fraction": 0.6556291390728477,
+        "loop_fraction": 0.3443708609271523,
+        "helix_fraction": 0.6556291390728477,
+        "sheet_fraction": 0.0,
+        "num_ss_elements": 7,
+        "radius_of_gyration": 14.224763216154964,
+        "alanine_content": 0.40522875816993464,
+        "glycine_content": 0.0718954248366013,
+        "num_residues": 153,
+        "diffused_com": [
+            1.0933257341384888,
+            -0.7040240168571472,
+            -1.2212566137313843
+        ],
+        "fixed_com": [
+            -0.0008690243703313172,
+            -0.0019298734841868281,
+            0.00033714657183736563
+        ]
+    },
+    "specification": {
+        "input": "/mnt/d/RFdiffusion2/pipeline_outputs/6E6I_chainC_crossprotomer.pdb",
+        "unindex": "C6,C8,C72,C179,C190,C223,C282,C285,C286,D29,B234",
+        "length": "150-250",
+        "ligand": "HVS,ZN",
+        "allow_ligand_on_existing_chain": true,
+        "extra": {
+            "example": "6E6I_crossprotomer_rfd3",
+            "task_name": "6E6I_cp_rfd3_6E6I_crossprotomer_rfd3",
+            "sampled_contig": "153P",
+            "num_tokens_in": 166,
+            "num_residues_in": 166,
+            "num_chains": 1,
+            "num_atoms": 818,
+            "num_residues": 167,
+            "example_id": "6E6I_cp_rfd3_6E6I_crossprotomer_rfd3_0"
+        },
+        "select_fixed_atoms": {
+            "C6": "NE2,CD2,CE1",
+            "C8": "NE2,CD2,CE1",
+            "C72": "NH1,CZ,NE,NH2",
+            "C179": "NE2,CD2,CE1",
+            "C190": "OH,CZ,CE1,CE2",
+            "C223": "NE2,CD2,CE1",
+            "C282": "OE1,CD,OE2",
+            "C285": "N,CA,C",
+            "C286": "CB,CA",
+            "D29": "NE2,CD2,CE1",
+            "B234": "NH1,CZ,NE,NH2",
+            "HVS": "O08,C06,O07,O05,C04,C03",
+            "ZN": "ZN"
+        },
+        "select_unfixed_sequence": false
+    },
+    "ckpt_path": "/mnt/c/Users/xinra/.foundry/checkpoints/rfd3_latest.ckpt",
+    "seed": null
+}

@@ -1,0 +1,11 @@
+------- Partition 0 Processor 0 Exiting: Called CmiAbort ------
+Reason: UCX: runtime_init failed: 3
+[0] Stack Traceback:
+  [0:0] namd2 0x155a346 CmiAbortHelper(char const*, char const*, char const*, int, int)
+  [0:1] namd2 0x155a2eb CmiAbort
+  [0:2] namd2 0x155a0ee LrtsInit(int*, char***, int*, int*)
+  [0:3] namd2 0x155a706 ConverseInit
+  [0:4] namd2 0x774554 BackEnd::init(int, char**)
+  [0:5] namd2 0x76da52 main
+  [0:6] libc.so.6 0x154eb5669e1b __libc_start_main
+  [0:7] namd2 0x67c12a _start

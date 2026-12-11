@@ -1,0 +1,19 @@
+npts 50 50 50
+parameter_file /global/home/hpc4763/RFdiffusion2/pipeline_outputs/AD4.1_bound_Zd.dat
+gridfld receptor_ad4zn.maps.fld
+spacing 0.600
+receptor_types A C HD N NA OA S
+ligand_types A C HD N OA S Zd
+receptor /global/home/hpc4763/RFdiffusion2/mbl_validation/data/holo_docking/L1/receptor_ad4zn.pdbqt
+gridcenter 5.930 1.668 3.312
+smooth 0.5
+map receptor_ad4zn.A.map
+map receptor_ad4zn.C.map
+map receptor_ad4zn.HD.map
+map receptor_ad4zn.N.map
+map receptor_ad4zn.OA.map
+map receptor_ad4zn.S.map
+map receptor_ad4zn.Zd.map
+elecmap receptor_ad4zn.e.map
+dsolvmap receptor_ad4zn.d.map
+dielectric -0.1465

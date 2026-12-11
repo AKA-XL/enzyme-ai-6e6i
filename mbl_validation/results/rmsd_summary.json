@@ -1,0 +1,112 @@
+{
+  "option_a": [
+    {
+      "variant": "NDM-1",
+      "n_aligned": 232,
+      "rmsd_all": 0.881,
+      "rmsd_cat": 0.266
+    },
+    {
+      "variant": "CcrA",
+      "n_aligned": 228,
+      "rmsd_all": 0.583,
+      "rmsd_cat": 0.259
+    },
+    {
+      "variant": "L1",
+      "n_aligned": 266,
+      "rmsd_all": 2.619,
+      "rmsd_cat": 0.907
+    },
+    {
+      "variant": "VIM-2",
+      "n_aligned": 230,
+      "rmsd_all": 0.489,
+      "rmsd_cat": 0.267
+    },
+    {
+      "variant": "IMP-1",
+      "n_aligned": 220,
+      "rmsd_all": 0.578,
+      "rmsd_cat": 0.35
+    },
+    {
+      "variant": "BcII",
+      "n_aligned": 213,
+      "rmsd_all": 0.578,
+      "rmsd_cat": 0.334
+    }
+  ],
+  "option_b": [
+    {
+      "pair": "NDM-1 / CcrA",
+      "n_common": 224,
+      "rmsd_cat": 0.628,
+      "rmsd_lig": 1.462,
+      "delta_log_eff": 0.783
+    },
+    {
+      "pair": "NDM-1 / L1",
+      "n_common": 232,
+      "rmsd_cat": 6.535,
+      "rmsd_lig": 10.471,
+      "delta_log_eff": 0.259
+    },
+    {
+      "pair": "NDM-1 / VIM-2",
+      "n_common": 225,
+      "rmsd_cat": 0.801,
+      "rmsd_lig": 2.017,
+      "delta_log_eff": 0.959
+    },
+    {
+      "pair": "NDM-1 / IMP-1",
+      "n_common": 220,
+      "rmsd_cat": 0.525,
+      "rmsd_lig": 1.502,
+      "delta_log_eff": 1.114
+    },
+    {
+      "pair": "CcrA / L1",
+      "n_common": 228,
+      "rmsd_cat": 7.029,
+      "rmsd_lig": 11.033,
+      "delta_log_eff": 0.524
+    },
+    {
+      "pair": "CcrA / VIM-2",
+      "n_common": 223,
+      "rmsd_cat": 0.854,
+      "rmsd_lig": 1.46,
+      "delta_log_eff": 0.176
+    },
+    {
+      "pair": "CcrA / IMP-1",
+      "n_common": 219,
+      "rmsd_cat": 0.768,
+      "rmsd_lig": 1.743,
+      "delta_log_eff": 0.331
+    },
+    {
+      "pair": "L1 / VIM-2",
+      "n_common": 227,
+      "rmsd_cat": 7.014,
+      "rmsd_lig": 10.66,
+      "delta_log_eff": 0.7
+    },
+    {
+      "pair": "L1 / IMP-1",
+      "n_common": 220,
+      "rmsd_cat": 6.456,
+      "rmsd_lig": 10.367,
+      "delta_log_eff": 0.855
+    },
+    {
+      "pair": "VIM-2 / IMP-1",
+      "n_common": 216,
+      "rmsd_cat": 1.135,
+      "rmsd_lig": 1.866,
+      "delta_log_eff": 0.155
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+* HVS topology (GAFF2 via ParmEd) for psfgen
+*
+
+! MASS section: define all GAFF2-derived atom types used in HVS
+! Format: MASS index type-name mass element
+MASS  100  C3LTU   12.011  C  ! sp3 carbon
+MASS  101  C2LTU   12.011  C  ! sp2 carbon (alkene)
+MASS  102  CELTU   12.011  C  ! sp2 carbon (conjugated)
+MASS  103  CLTU    12.011  C  ! carbonyl/carboxylate carbon
+MASS  104  OLTU    15.999  O  ! carbonyl/carboxylate oxygen
+MASS  105  CALTU   12.011  C  ! aromatic carbon
+MASS  106  HCLTU    1.008  H  ! aliphatic hydrogen
+MASS  107  HALTU    1.008  H  ! aromatic hydrogen
+
+RESI HVS   -1.0020
+GROUP
+ATOM C01  C3LTU   -0.0599
+ATOM C02  C2LTU   -0.1164
+ATOM C03  CELTU   -0.2072
+ATOM C04  CLTU     0.4533
+ATOM O05  OLTU    -0.5671
+ATOM C06  CLTU     0.8586
+ATOM O07  OLTU    -0.8083
+ATOM O08  OLTU    -0.8083
+ATOM C09  C3LTU   -0.1362
+ATOM C10  CLTU     0.5927
+ATOM O11  OLTU    -0.5621
+ATOM C12  CALTU   -0.1796
+ATOM C13  CALTU   -0.0870
+ATOM C14  CALTU   -0.1430
+ATOM C15  CALTU   -0.1250
+ATOM C16  CALTU   -0.1430
+ATOM C17  CALTU   -0.0870
+ATOM H    HCLTU    0.0450
+ATOM H1   HCLTU    0.0450
+ATOM H2   HCLTU    0.0450
+ATOM H3   HALTU    0.1330
+ATOM H4   HCLTU    0.0612
+ATOM H5   HCLTU    0.0612
+ATOM H6   HALTU    0.1645
+ATOM H7   HALTU    0.1420
+ATOM H8   HALTU    0.1200
+ATOM H9   HALTU    0.1420
+ATOM H10  HALTU    0.1645
+
+BOND C01 C02  C02 C03  C02 C09  C03 C04  C04 C06  C04 O05
+BOND C06 O07  C06 O08  C09 C10  C10 O11  C10 C12  C12 C13
+BOND C12 C17  C13 C14  C14 C15  C15 C16  C16 C17  C01 H
+BOND C01 H1  C01 H2  C03 H3  C09 H4  C09 H5  C13 H6
+BOND C14 H7  C15 H8  C16 H9  C17 H10
+
+END

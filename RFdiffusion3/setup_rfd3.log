@@ -1,0 +1,1225 @@
+=== Step 1: Create rfd3 conda environment (Python 3.12) ===
+2 channel Terms of Service accepted
+Retrieving notices: - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / done
+Channels:
+ - conda-forge
+ - defaults
+Platform: linux-64
+Collecting package metadata (repodata.json): \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - done
+Solving environment: | done
+
+## Package Plan ##
+
+  environment location: /global/home/hpc4763/miniconda3/envs/rfd3
+
+  added / updated specs:
+    - python=3.12
+
+
+The following packages will be downloaded:
+
+    package                    |            build
+    ---------------------------|-----------------
+    _openmp_mutex-4.5          |           20_gnu          28 KB  conda-forge
+    bzip2-1.0.8                |       hda65f42_9         254 KB  conda-forge
+    ca-certificates-2026.7.22  |       hbd8a1cb_0         129 KB  conda-forge
+    icu-78.3                   |       h54a6638_2        13.8 MB  conda-forge
+    ld_impl_linux-64-2.46.1    |default_hbd61a6d_102         728 KB  conda-forge
+    libexpat-2.8.1             |       hecca717_1          76 KB  conda-forge
+    libffi-3.5.2               |       h3435931_0          57 KB  conda-forge
+    libgcc-15.2.0              |      he0feb66_20        1017 KB  conda-forge
+    libgcc-ng-15.2.0           |      h69a702a_20          27 KB  conda-forge
+    libgomp-15.2.0             |      he0feb66_20         590 KB  conda-forge
+    liblzma-5.8.3              |       hb03c661_0         111 KB  conda-forge
+    libnsl-2.0.1               |       hb9d3cd8_1          33 KB  conda-forge
+    libsqlite-3.53.4           |       hf4e2dac_0         942 KB  conda-forge
+    libstdcxx-15.2.0           |      h934c35e_20         5.6 MB  conda-forge
+    libuuid-2.42.2             |       h5347b49_0          39 KB  conda-forge
+    libzlib-1.3.2              |       h25fd6f3_2          62 KB  conda-forge
+    ncurses-6.6                |       hdb14827_0         897 KB  conda-forge
+    python-3.12.13             |hd63d673_0_cpython        30.1 MB  conda-forge
+    readline-8.3               |       h853b02a_0         337 KB  conda-forge
+    tk-8.6.13                  | noxft_hd70dff1_3         3.4 MB  conda-forge
+    tzdata-2026c               |       h151e31d_0         116 KB  conda-forge
+    ------------------------------------------------------------
+                                           Total:        58.2 MB
+
+The following NEW packages will be INSTALLED:
+
+  _openmp_mutex      conda-forge/linux-64::_openmp_mutex-4.5-20_gnu 
+  bzip2              conda-forge/linux-64::bzip2-1.0.8-hda65f42_9 
+  ca-certificates    conda-forge/noarch::ca-certificates-2026.7.22-hbd8a1cb_0 
+  icu                conda-forge/linux-64::icu-78.3-h54a6638_2 
+  ld_impl_linux-64   conda-forge/linux-64::ld_impl_linux-64-2.46.1-default_hbd61a6d_102 
+  libexpat           conda-forge/linux-64::libexpat-2.8.1-hecca717_1 
+  libffi             conda-forge/linux-64::libffi-3.5.2-h3435931_0 
+  libgcc             conda-forge/linux-64::libgcc-15.2.0-he0feb66_20 
+  libgcc-ng          conda-forge/linux-64::libgcc-ng-15.2.0-h69a702a_20 
+  libgomp            conda-forge/linux-64::libgomp-15.2.0-he0feb66_20 
+  liblzma            conda-forge/linux-64::liblzma-5.8.3-hb03c661_0 
+  libnsl             conda-forge/linux-64::libnsl-2.0.1-hb9d3cd8_1 
+  libsqlite          conda-forge/linux-64::libsqlite-3.53.4-hf4e2dac_0 
+  libstdcxx          conda-forge/linux-64::libstdcxx-15.2.0-h934c35e_20 
+  libuuid            conda-forge/linux-64::libuuid-2.42.2-h5347b49_0 
+  libxcrypt          conda-forge/linux-64::libxcrypt-4.4.36-hd590300_1 
+  libzlib            conda-forge/linux-64::libzlib-1.3.2-h25fd6f3_2 
+  ncurses            conda-forge/linux-64::ncurses-6.6-hdb14827_0 
+  openssl            conda-forge/linux-64::openssl-3.6.3-h35e630c_0 
+  python             conda-forge/linux-64::python-3.12.13-hd63d673_0_cpython 
+  readline           conda-forge/linux-64::readline-8.3-h853b02a_0 
+  tk                 conda-forge/linux-64::tk-8.6.13-noxft_hd70dff1_3 
+  tzdata             conda-forge/noarch::tzdata-2026c-h151e31d_0 
+  zstd               conda-forge/linux-64::zstd-1.5.7-hb78ec9c_6 
+
+
+
+Downloading and Extracting Packages: ...working...python-3.12.13       | 30.1 MB   |            |   0% 
+icu-78.3             | 13.8 MB   |            |   0% [A
+
+libstdcxx-15.2.0     | 5.6 MB    |            |   0% [A[A
+
+
+tk-8.6.13            | 3.4 MB    |            |   0% [A[A[A
+
+
+
+libgcc-15.2.0        | 1017 KB   |            |   0% [A[A[A[A
+
+
+
+
+libsqlite-3.53.4     | 942 KB    |            |   0% [A[A[A[A[A
+
+
+
+
+
+ncurses-6.6          | 897 KB    |            |   0% [A[A[A[A[A[A
+
+
+
+
+
+
+ld_impl_linux-64-2.4 | 728 KB    |            |   0% [A[A[A[A[A[A[A
+
+
+
+
+
+
+
+libgomp-15.2.0       | 590 KB    |            |   0% [A[A[A[A[A[A[A[A
+
+
+
+
+
+
+
+
+readline-8.3         | 337 KB    |            |   0% [A[A[A[A[A[A[A[A[A
+
+
+
+
+
+
+
+
+
+bzip2-1.0.8          | 254 KB    |            |   0% [A[A[A[A[A[A[A[A[A[A
+
+
+
+
+
+
+
+
+
+
+ca-certificates-2026 | 129 KB    |            |   0% [A[A[A[A[A[A[A[A[A[A[A
+
+
+
+
+
+
+
+
+
+
+
+tzdata-2026c         | 116 KB    |            |   0% [A[A[A[A[A[A[A[A[A[A[A[A
+
+
+
+
+
+
+
+
+
+
+
+
+liblzma-5.8.3        | 111 KB    |            |   0% [A[A[A[A[A[A[A[A[A[A[A[A[A
+
+
+
+
+
+
+
+
+
+
+
+
+
+libexpat-2.8.1       | 76 KB     |            |   0% [A[A[A[A[A[A[A[A[A[A[A[A[A[A
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+libzlib-1.3.2        | 62 KB     |            |   0% [A[A[A[A[A[A[A[A[A[A[A[A[A[A[A
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+libffi-3.5.2         | 57 KB     |            |   0% [A[A[A[A[A[A[A[A[A[A[A[A[A[A[A[A
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+libuuid-2.42.2       | 39 KB     |            |   0% [A[A[A[A[A[A[A[A[A[A[A[A[A[A[A[A[A
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+libnsl-2.0.1         | 33 KB     |            |   0% [A[A[A[A[A[A[A[A[A[A[A[A[A[A[A[A[A[A
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+ ... (more hidden) ...[A[A[A[A[A[A[A[A[A[A[A[A[A[A[A[A[A[A[A
+icu-78.3             | 13.8 MB   | 5          |   6% [Apython-3.12.13       | 30.1 MB   | 1          |   1% 
+
+libstdcxx-15.2.0     | 5.6 MB    | #8         |  19% [A[A
+
+
+tk-8.6.13            | 3.4 MB    | ##1        |  22% [A[A[A
+
+
+
+libgcc-15.2.0        | 1017 KB   | ######2    |  63% [A[A[A[A
+
+
+
+libgcc-15.2.0        | 1017 KB   | ########## | 100% [A[A[A[A
+
+
+
+
+libsqlite-3.53.4     | 942 KB    | 1          |   2% [A[A[A[A[A
+
+
+
+
+libsqlite-3.53.4     | 942 KB    | ########## | 100% [A[A[A[A[A
+
+
+tk-8.6.13            | 3.4 MB    | ########## | 100% [A[A[A
+
+
+
+
+
+ncurses-6.6          | 897 KB    | 1          |   2% [A[A[A[A[A[A
+
+
+
+
+
+
+ld_impl_linux-64-2.4 | 728 KB    | 2          |   2% [A[A[A[A[A[A[A
+
+
+
+
+
+ncurses-6.6          | 897 KB    | ########## | 100% [A[A[A[A[A[A
+
+
+
+
+
+
+ld_impl_linux-64-2.4 | 728 KB    | ########## | 100% [A[A[A[A[A[A[A
+
+
+
+
+
+
+
+libgomp-15.2.0       | 590 KB    | 2          |   3% [A[A[A[A[A[A[A[A
+
+
+
+
+
+
+
+
+readline-8.3         | 337 KB    | 4          |   5% [A[A[A[A[A[A[A[A[A
+
+
+
+
+libsqlite-3.53.4     | 942 KB    | ########## | 100% [A[A[A[A[A
+
+
+
+
+
+
+
+libgomp-15.2.0       | 590 KB    | ########## | 100% [A[A[A[A[A[A[A[A
+
+
+
+
+
+
+
+
+readline-8.3         | 337 KB    | ########## | 100% [A[A[A[A[A[A[A[A[A
+
+
+
+
+
+
+
+
+
+bzip2-1.0.8          | 254 KB    | 6          |   6% [A[A[A[A[A[A[A[A[A[A
+
+
+
+
+
+
+
+
+
+bzip2-1.0.8          | 254 KB    | ########## | 100% [A[A[A[A[A[A[A[A[A[A
+
+
+
+
+
+
+
+
+
+
+ca-certificates-2026 | 129 KB    | #2         |  12% [A[A[A[A[A[A[A[A[A[A[A
+
+
+
+
+
+
+
+
+
+
+ca-certificates-2026 | 129 KB    | ########## | 100% [A[A[A[A[A[A[A[A[A[A[A
+
+
+
+
+
+
+
+
+
+
+
+tzdata-2026c         | 116 KB    | #3         |  14% [A[A[A[A[A[A[A[A[A[A[A[A
+
+
+
+
+
+
+
+
+
+
+
+tzdata-2026c         | 116 KB    | ########## | 100% [A[A[A[A[A[A[A[A[A[A[A[A
+
+
+
+libgcc-15.2.0        | 1017 KB   | ########## | 100% [A[A[A[A
+
+
+
+
+
+
+
+
+
+
+
+
+liblzma-5.8.3        | 111 KB    | #4         |  14% [A[A[A[A[A[A[A[A[A[A[A[A[A
+
+
+
+
+
+
+
+
+
+
+
+
+liblzma-5.8.3        | 111 KB    | ########## | 100% [A[A[A[A[A[A[A[A[A[A[A[A[A
+icu-78.3             | 13.8 MB   | #1         |  11% [A
+
+
+
+
+
+
+
+
+
+
+
+
+
+libexpat-2.8.1       | 76 KB     | ##1        |  21% [A[A[A[A[A[A[A[A[A[A[A[A[A[Apython-3.12.13       | 30.1 MB   | 7          |   7% 
+
+
+
+
+
+
+
+
+
+
+
+
+
+libexpat-2.8.1       | 76 KB     | ########## | 100% [A[A[A[A[A[A[A[A[A[A[A[A[A[A
+
+libstdcxx-15.2.0     | 5.6 MB    | ######7    |  68% [A[A
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+libzlib-1.3.2        | 62 KB     | ##5        |  26% [A[A[A[A[A[A[A[A[A[A[A[A[A[A[A
+icu-78.3             | 13.8 MB   | #######4   |  74% [A
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+libzlib-1.3.2        | 62 KB     | ########## | 100% [A[A[A[A[A[A[A[A[A[A[A[A[A[A[Apython-3.12.13       | 30.1 MB   | ##3        |  24% 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+libffi-3.5.2         | 57 KB     | ##7        |  28% [A[A[A[A[A[A[A[A[A[A[A[A[A[A[A[A
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+libuuid-2.42.2       | 39 KB     | ####       |  41% [A[A[A[A[A[A[A[A[A[A[A[A[A[A[A[A[A
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+libffi-3.5.2         | 57 KB     | ########## | 100% [A[A[A[A[A[A[A[A[A[A[A[A[A[A[A[A
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+libuuid-2.42.2       | 39 KB     | ########## | 100% [A[A[A[A[A[A[A[A[A[A[A[A[A[A[A[A[A
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+libnsl-2.0.1         | 33 KB     | ####8      |  49% [A[A[A[A[A[A[A[A[A[A[A[A[A[A[A[A[A[A
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+libnsl-2.0.1         | 33 KB     | ########## | 100% [A[A[A[A[A[A[A[A[A[A[A[A[A[A[A[A[A[A
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+ ... (more hidden) ...[A[A[A[A[A[A[A[A[A[A[A[A[A[A[A[A[A[A[A
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+ ... (more hidden) ...[A[A[A[A[A[A[A[A[A[A[A[A[A[A[A[A[A[A[A
+
+libstdcxx-15.2.0     | 5.6 MB    | ########## | 100% [A[A
+
+libstdcxx-15.2.0     | 5.6 MB    | ########## | 100% [A[Apython-3.12.13       | 30.1 MB   | ###9       |  39% 
+
+
+
+
+
+
+ld_impl_linux-64-2.4 | 728 KB    | ########## | 100% [A[A[A[A[A[A[A
+
+
+
+
+
+
+ld_impl_linux-64-2.4 | 728 KB    | ########## | 100% [A[A[A[A[A[A[Apython-3.12.13       | 30.1 MB   | ######1    |  61% 
+icu-78.3             | 13.8 MB   | ########## | 100% [A
+
+
+
+
+
+
+
+libgomp-15.2.0       | 590 KB    | ########## | 100% [A[A[A[A[A[A[A[A
+
+
+
+
+
+
+
+libgomp-15.2.0       | 590 KB    | ########## | 100% [A[A[A[A[A[A[A[Apython-3.12.13       | 30.1 MB   | #########1 |  91% python-3.12.13       | 30.1 MB   | ########## | 100% 
+
+
+
+
+
+
+
+
+readline-8.3         | 337 KB    | ########## | 100% [A[A[A[A[A[A[A[A[A
+
+
+
+
+
+
+
+
+readline-8.3         | 337 KB    | ########## | 100% [A[A[A[A[A[A[A[A[A
+
+
+
+
+
+
+
+
+
+bzip2-1.0.8          | 254 KB    | ########## | 100% [A[A[A[A[A[A[A[A[A[A
+
+
+
+
+
+
+
+
+
+bzip2-1.0.8          | 254 KB    | ########## | 100% [A[A[A[A[A[A[A[A[A[A
+
+
+
+
+
+
+
+
+
+
+ca-certificates-2026 | 129 KB    | ########## | 100% [A[A[A[A[A[A[A[A[A[A[A
+
+
+
+
+
+
+
+
+
+
+ca-certificates-2026 | 129 KB    | ########## | 100% [A[A[A[A[A[A[A[A[A[A[A
+
+
+tk-8.6.13            | 3.4 MB    | ########## | 100% [A[A[A
+
+
+tk-8.6.13            | 3.4 MB    | ########## | 100% [A[A[A
+
+
+
+
+
+
+
+
+
+
+
+
+liblzma-5.8.3        | 111 KB    | ########## | 100% [A[A[A[A[A[A[A[A[A[A[A[A[A
+
+
+
+
+
+
+
+
+
+
+
+
+liblzma-5.8.3        | 111 KB    | ########## | 100% [A[A[A[A[A[A[A[A[A[A[A[A[A
+
+
+
+
+
+
+
+
+
+
+
+
+
+libexpat-2.8.1       | 76 KB     | ########## | 100% [A[A[A[A[A[A[A[A[A[A[A[A[A[A
+
+
+
+
+
+
+
+
+
+
+
+
+
+libexpat-2.8.1       | 76 KB     | ########## | 100% [A[A[A[A[A[A[A[A[A[A[A[A[A[A
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+libzlib-1.3.2        | 62 KB     | ########## | 100% [A[A[A[A[A[A[A[A[A[A[A[A[A[A[A
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+libzlib-1.3.2        | 62 KB     | ########## | 100% [A[A[A[A[A[A[A[A[A[A[A[A[A[A[A
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+libffi-3.5.2         | 57 KB     | ########## | 100% [A[A[A[A[A[A[A[A[A[A[A[A[A[A[A[A
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+libffi-3.5.2         | 57 KB     | ########## | 100% [A[A[A[A[A[A[A[A[A[A[A[A[A[A[A[A
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+libuuid-2.42.2       | 39 KB     | ########## | 100% [A[A[A[A[A[A[A[A[A[A[A[A[A[A[A[A[A
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+libuuid-2.42.2       | 39 KB     | ########## | 100% [A[A[A[A[A[A[A[A[A[A[A[A[A[A[A[A[A
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+libnsl-2.0.1         | 33 KB     | ########## | 100% [A[A[A[A[A[A[A[A[A[A[A[A[A[A[A[A[A[A
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+libnsl-2.0.1         | 33 KB     | ########## | 100% [A[A[A[A[A[A[A[A[A[A[A[A[A[A[A[A[A[A
+
+
+
+
+
+
+
+
+
+
+
+tzdata-2026c         | 116 KB    | ########## | 100% [A[A[A[A[A[A[A[A[A[A[A[A
+
+
+
+
+
+
+
+
+
+
+
+tzdata-2026c         | 116 KB    | ########## | 100% [A[A[A[A[A[A[A[A[A[A[A[A
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+ ... (more hidden) ...[A[A[A[A[A[A[A[A[A[A[A[A[A[A[A[A[A[A[A
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+ ... (more hidden) ...[A[A[A[A[A[A[A[A[A[A[A[A[A[A[A[A[A[A[A
+
+libstdcxx-15.2.0     | 5.6 MB    | ########## | 100% [A[A
+icu-78.3             | 13.8 MB   | ########## | 100% [A
+
+
+
+
+
+ncurses-6.6          | 897 KB    | ########## | 100% [A[A[A[A[A[A
+
+
+
+
+
+ncurses-6.6          | 897 KB    | ########## | 100% [A[A[A[A[A[Apython-3.12.13       | 30.1 MB   | ########## | 100% 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+                      [A[A[A[A[A[A[A[A[A[A[A[A[A[A[A[A[A[A[A                                                     
+                                                     [A
+
+                                                     [A[A
+
+
+                                                     [A[A[A
+
+
+
+                                                     [A[A[A[A
+
+
+
+
+                                                     [A[A[A[A[A
+
+
+
+
+
+                                                     [A[A[A[A[A[A
+
+
+
+
+
+
+                                                     [A[A[A[A[A[A[A
+
+
+
+
+
+
+
+                                                     [A[A[A[A[A[A[A[A
+
+
+
+
+
+
+
+
+                                                     [A[A[A[A[A[A[A[A[A
+
+
+
+
+
+
+
+
+
+                                                     [A[A[A[A[A[A[A[A[A[A
+
+
+
+
+
+
+
+
+
+
+                                                     [A[A[A[A[A[A[A[A[A[A[A
+
+
+
+
+
+
+
+
+
+
+
+                                                     [A[A[A[A[A[A[A[A[A[A[A[A
+
+
+
+
+
+
+
+
+
+
+
+
+                                                     [A[A[A[A[A[A[A[A[A[A[A[A[A
+
+
+
+
+
+
+
+
+
+
+
+
+
+                                                     [A[A[A[A[A[A[A[A[A[A[A[A[A[A
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+                                                     [A[A[A[A[A[A[A[A[A[A[A[A[A[A[A
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+                                                     [A[A[A[A[A[A[A[A[A[A[A[A[A[A[A[A
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+                                                     [A[A[A[A[A[A[A[A[A[A[A[A[A[A[A[A[A
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+                                                     [A[A[A[A[A[A[A[A[A[A[A[A[A[A[A[A[A[A
+[A done
+Preparing transaction: - \ | / done
+Verifying transaction: \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | done
+Executing transaction: - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | done
+#
+# To activate this environment, use
+#
+#     $ conda activate rfd3
+#
+# To deactivate an active environment, use
+#
+#     $ conda deactivate
+
+=== Step 2: Install atomworks ===
+/global/home/hpc4763/RFdiffusion2/RFdiffusion3/setup_rfd3.sh: line 13: /global/home/hpc4763/miniconda3/envs/rfd3/bin/pip: No such file or directory

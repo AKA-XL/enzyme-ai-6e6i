@@ -1,0 +1,42 @@
+# build_native.tleap
+# Build native 6E6I monomer system for NAC MD simulation.
+# Protein: chain A (332 res), His6/8/179 = HID (Zn-coordinating via NE2).
+# Substrate: 4-methyl-HOPDA (HVS) in keto form, GAFF2.
+# Zn: non-bonded model (ff14SB defaults).
+# Solvent: TIP3P, 12 Å box.
+#
+# Run: module load ambertools/25.0 && tleap -f build_native.tleap
+
+source leaprc.protein.ff14SB
+source leaprc.gaff2
+source leaprc.water.tip3p
+
+# Keto-TSA GAFF2 parameters (same parameters as T100_d0_s3 — same molecule)
+loadamberparams ../../toppar/tsa_keto/tsa_keto_gaff2.frcmod
+TSA = loadmol2   native_hvs_site.mol2
+
+# Native 6E6I chain A protein (His6/8/179 = HID)
+prot = loadpdb chain_A_amber.pdb
+
+# Zn (non-bonded model)
+zn = loadpdb chain_A_zn.pdb
+
+# Combine
+system = combine { prot TSA zn }
+
+charge system
+
+# Solvate (12 Å TIP3P buffer)
+solvatebox system TIP3PBOX 12.0
+
+# Neutralize then add ~0.15 M NaCl
+addIons system Na+ 0
+addIons system Cl- 0
+addIonsRand system Na+ 14 Cl- 14
+
+saveamberparm system system.prmtop system.inpcrd
+savepdb       system system.pdb
+
+check system
+
+quit

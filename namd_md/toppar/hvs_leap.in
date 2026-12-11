@@ -1,0 +1,5 @@
+source leaprc.gaff2
+loadamberparams hvs.frcmod
+HVS = loadmol2 hvs_gaff2.mol2
+saveamberparm HVS hvs.prmtop hvs.inpcrd
+quit

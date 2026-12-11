@@ -1,0 +1,35 @@
+{
+  "NDM-1": {
+    "status": "skipped_existing"
+  },
+  "NDM-4": {
+    "status": "skipped_existing"
+  },
+  "VIM-2": {
+    "status": "skipped_existing"
+  },
+  "VIM-1": {
+    "status": "skipped_existing"
+  },
+  "IMP-1": {
+    "status": "skipped_existing"
+  },
+  "L1": {
+    "status": "skipped_existing"
+  },
+  "BcII": {
+    "status": "skipped_existing"
+  },
+  "SPM-1": {
+    "status": "skipped_existing"
+  },
+  "GIM-1": {
+    "status": "skipped_existing"
+  },
+  "CcrA": {
+    "status": "skipped_existing"
+  },
+  "VIM-4": {
+    "status": "skipped_existing"
+  }
+}

@@ -1,0 +1,5 @@
+variant,overall_confidence,ligand_confidence,n_proximal,status
+LigY_WT,0.4398,0.3175,27,ok
+LigY_S222A,0.4384,0.3184,27,ok
+LigY_H223Q,0.4358,0.3127,27,ok
+LigY_R234K,0.4398,0.3175,27,ok

@@ -1,0 +1,55 @@
+configuration {
+  step     25000000
+  dt 2.000000e+00
+  version 2024-06-04
+}
+
+colvar {
+  name Zn_HID36_NE2
+  x       2.6939154262792
+}
+
+colvar {
+  name Zn_HID141_NE2
+  x       2.0656002094124
+}
+
+colvar {
+  name Zn_HID188_NE2
+  x       2.4089743996122
+}
+
+colvar {
+  name Zn_TSA_Oketo
+  x       2.2226361714216
+}
+
+colvar {
+  name Zn_TSA_O07
+  x       2.0287302397688
+}
+
+colvar {
+  name Zn_TSA_O11_gemdiol
+  x       5.8844051966262
+}
+
+colvar {
+  name Zn_TSA_O12_gemdiol
+  x       4.4693810379745
+}
+
+restraint {
+  configuration {
+    step 25000000
+    name harmonic1
+  }
+}
+
+restraint {
+  configuration {
+    step 25000000
+    name harmonic2
+  }
+}
+

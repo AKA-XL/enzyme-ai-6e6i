@@ -1,0 +1,35 @@
+# build_keto.tleap — T100_d0_s3 keto system, His10/141/188 Zn cradle variant.
+#
+# Identical to ../6E6I_T100_d0_s3_keto/build_keto.tleap except that Zn is
+# placed at the combined best-fit position for the His10/141/188 NE2 triplet
+# plus the TSA carboxylate O, instead of the His36/141/188 position used in
+# the original build. Protein and substrate coordinates are unchanged.
+#
+# Run with: module load ambertools/25.0 && tleap -f build_keto.tleap
+
+source leaprc.protein.ff14SB
+source leaprc.gaff2
+source leaprc.water.tip3p
+
+loadamberparams /global/home/hpc4763/RFdiffusion2/namd_md/toppar/tsa_keto/tsa_keto_gaff2.frcmod
+TSA = loadmol2   /global/home/hpc4763/RFdiffusion2/namd_md/toppar/tsa_keto/tsa_keto_site.mol2
+
+prot = loadpdb /global/home/hpc4763/RFdiffusion2/namd_md/systems/6E6I_T100_d0_s3_gaff2/chain_A_amber.pdb
+zn   = loadpdb /global/home/hpc4763/RFdiffusion2/namd_md/systems/6E6I_T100_d0_s3_keto_h10/chain_A_zn_h10.pdb
+
+system = combine { prot TSA zn }
+
+charge system
+
+solvatebox system TIP3PBOX 12.0
+
+addIons system Na+ 0
+addIons system Cl- 0
+addIonsRand system Na+ 14 Cl- 14
+
+saveamberparm system system.prmtop system.inpcrd
+savepdb       system system.pdb
+
+check system
+
+quit

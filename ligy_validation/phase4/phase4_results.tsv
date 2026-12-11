@@ -1,0 +1,5 @@
+variant	ca_rmsd_A	lig_rmsd_A	vina_kcal_mol	status
+LigY_WT	5.88	7.72	-7.8	ok
+LigY_S222A	5.42	7.08	-6.9	ok
+LigY_H223Q	5.8	6.65	-7.0	ok
+LigY_R234K	7.69	7.12	-7.2	ok

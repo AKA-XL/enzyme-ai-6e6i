@@ -1,0 +1,117 @@
+{
+  "thresholds": {
+    "plddt_cat_min": 90.0,
+    "rmsd_cat_max": 4.0,
+    "rmsd_lig_max": 6.0
+  },
+  "results": [
+    {
+      "variant": "NDM-1",
+      "plddt_cat": 98.11,
+      "plddt_overall": 97.48,
+      "step1_pass": true,
+      "rmsd_cat": 0.384,
+      "rmsd_lig": 1.062,
+      "step2_pass": true,
+      "vina_score": -8.688,
+      "vina_rank": 8
+    },
+    {
+      "variant": "CcrA",
+      "plddt_cat": 96.24,
+      "plddt_overall": 95.94,
+      "step1_pass": true,
+      "rmsd_cat": 0.467,
+      "rmsd_lig": 0.787,
+      "step2_pass": true,
+      "vina_score": -8.752,
+      "vina_rank": 7
+    },
+    {
+      "variant": "VIM-2",
+      "plddt_cat": 98.28,
+      "plddt_overall": 97.7,
+      "step1_pass": true,
+      "rmsd_cat": 0.661,
+      "rmsd_lig": 1.136,
+      "step2_pass": true,
+      "vina_score": -10.08,
+      "vina_rank": 4
+    },
+    {
+      "variant": "IMP-1",
+      "plddt_cat": 98.4,
+      "plddt_overall": 97.78,
+      "step1_pass": true,
+      "rmsd_cat": 0.469,
+      "rmsd_lig": 0.95,
+      "step2_pass": true,
+      "vina_score": -9.611,
+      "vina_rank": 5
+    },
+    {
+      "variant": "L1",
+      "plddt_cat": 96.89,
+      "plddt_overall": 95.0,
+      "step1_pass": true,
+      "rmsd_cat": 6.377,
+      "rmsd_lig": 10.466,
+      "step2_pass": false,
+      "vina_score": null
+    },
+    {
+      "variant": "NDM-4",
+      "plddt_cat": 98.13,
+      "plddt_overall": 97.83,
+      "step1_pass": true,
+      "rmsd_cat": 0.33,
+      "rmsd_lig": 1.164,
+      "step2_pass": true,
+      "vina_score": -8.844,
+      "vina_rank": 6
+    },
+    {
+      "variant": "VIM-1",
+      "plddt_cat": 97.45,
+      "plddt_overall": 94.8,
+      "step1_pass": true,
+      "rmsd_cat": 0.884,
+      "rmsd_lig": 1.396,
+      "step2_pass": true,
+      "vina_score": -10.17,
+      "vina_rank": 2
+    },
+    {
+      "variant": "SPM-1",
+      "plddt_cat": 95.08,
+      "plddt_overall": 93.27,
+      "step1_pass": true,
+      "rmsd_cat": 2.921,
+      "rmsd_lig": 11.355,
+      "step2_pass": false,
+      "vina_score": null
+    },
+    {
+      "variant": "GIM-1",
+      "plddt_cat": 98.2,
+      "plddt_overall": 97.06,
+      "step1_pass": true,
+      "rmsd_cat": 0.458,
+      "rmsd_lig": 2.335,
+      "step2_pass": true,
+      "vina_score": -10.09,
+      "vina_rank": 3
+    },
+    {
+      "variant": "VIM-4",
+      "plddt_cat": 98.06,
+      "plddt_overall": 97.28,
+      "step1_pass": true,
+      "rmsd_cat": 0.7,
+      "rmsd_lig": 0.971,
+      "step2_pass": true,
+      "vina_score": -10.32,
+      "vina_rank": 1
+    }
+  ]
+}

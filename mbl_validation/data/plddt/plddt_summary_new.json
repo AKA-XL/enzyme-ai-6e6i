@@ -1,0 +1,74 @@
+[
+  {
+    "variant": "NDM-4",
+    "pdb_id": "4TYF",
+    "seq_len": 230,
+    "cat_positions": [
+      80,
+      82,
+      84,
+      149,
+      168,
+      210
+    ],
+    "plddt_overall": 97.83,
+    "plddt_cat": 98.13
+  },
+  {
+    "variant": "VIM-1",
+    "pdb_id": "5N5G",
+    "seq_len": 233,
+    "cat_positions": [
+      88,
+      90,
+      92,
+      153,
+      172,
+      214
+    ],
+    "plddt_overall": 94.8,
+    "plddt_cat": 97.45
+  },
+  {
+    "variant": "SPM-1",
+    "pdb_id": "2FHX",
+    "seq_len": 234,
+    "cat_positions": [
+      74,
+      76,
+      154
+    ],
+    "plddt_overall": 93.27,
+    "plddt_cat": 95.08
+  },
+  {
+    "variant": "GIM-1",
+    "pdb_id": "2YNT",
+    "seq_len": 221,
+    "cat_positions": [
+      77,
+      79,
+      81,
+      139,
+      158,
+      200
+    ],
+    "plddt_overall": 97.06,
+    "plddt_cat": 98.2
+  },
+  {
+    "variant": "VIM-4",
+    "pdb_id": "2WHG",
+    "seq_len": 230,
+    "cat_positions": [
+      83,
+      85,
+      87,
+      148,
+      167,
+      209
+    ],
+    "plddt_overall": 97.28,
+    "plddt_cat": 98.06
+  }
+]

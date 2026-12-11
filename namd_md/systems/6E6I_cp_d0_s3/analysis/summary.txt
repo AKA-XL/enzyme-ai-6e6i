@@ -1,0 +1,14 @@
+Design         : 6E6I_cp_d0_s3
+Frames         : 1000
+Simulation time: 50.0 ns
+
+Backbone RMSD  : min=0.000 Å  mean=2.048 Å  max=2.507 Å  final=2.264 Å
+
+Cα RMSF        : min=0.388 Å  mean=0.893 Å  max=5.142 Å
+
+Top 5 most flexible residues:
+  ALA243 (PROT)  5.142 Å
+  ALA242 (PROT)  3.166 Å
+  GLY76 (PROT)  2.981 Å
+  PRO75 (PROT)  2.330 Å
+  ALA46 (PROT)  2.132 Å

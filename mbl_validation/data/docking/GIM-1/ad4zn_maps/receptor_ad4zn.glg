@@ -1,0 +1,1222 @@
+
+       _______________________________________________________
+
+__________//____________________________/////_________________/________
+_________/__/____________/_____________/______________/_______/________
+________/____/___________/_____________/______________________/________
+________/____/__/_____/_/////___/////__/__////_/_///__/__////_/________
+_______/______/_/_____/__/_____/_____/_/_____/_//___/_/_/____//________
+_______////////_/_____/__/_____/_____/_/_____/_/______/_/_____/________
+_______/______/_/____//__/___/_/_____/_/_____/_/______/_/____//________
+_______/______/__////_/___///___/////___/////__/______/__////_/________
+
+       _______________________________________________________
+
+                                ______
+                               /      \
+                              /        \
+                             /          \
+                             \    /\    /
+                              \  /  \  /
+                               \/ /\ \/
+                                 /  \
+                                /____\
+
+
+                ______________________________________ 
+               |                                      |
+               |            AutoGrid 4.2.7.x          |
+               |                                      |
+               |        Garrett M. Morris, TSRI       |
+               |            Ruth Huey, TSRI           |
+               |        David S. Goodsell, TSRI       |
+               |         Arthur J. Olson, TSRI        |
+               |                                      |
+               |        (C) 1989-2020, TSRI           |
+               |   The Scripps Research Institute     |
+               |______________________________________|
+
+                ______________________________________ 
+               |                                      |
+               | Calculation of van der Waals, H-Bond,|
+               |   Electrostatic Potential Energy, &  |
+               |   Desolvation Free Energy Grid Maps  |
+               |             for AutoDock             |
+               | For help, email autodock@scripps.edu |
+               |______________________________________|
+
+
+
+
+                           $Revision: 1.160 $
+Compilation parameters:  NUM_RECEPTOR_TYPES=20 NEINT=1024
+  AG_MAX_ATOMS=100000  AG_MAX_NBONDS=4 MAX_MAPS=128 NDIEL=8192 MAX_ATOM_TYPES=126
+        e_vdW_Hb table allows    15876 entries of size 1024
+Maximum number of maps that can be computed = 128 (defined by MAX_MAPS in "autocomm.h").
+  Non-bond cutoff for internal energy calculation (SOFTNBC): 8.00
+  Optimize internal energy scoring (USE_8A_NBCUTOFF):  yes
+  Faster search for nearby atoms (USE_BHTREE):  no
+  Run calculations in parallel if possible (_OPENMP):  yes
+  Maximum number of parallel threads (MAXTHREADS): 32
+This file was created at:			0:56 17" a.m., 08/05/2026
+                   using:			"unknown_host"
+
+
+GPF> npts 50 50 50
+
+Number of grid points in x-direction:	51
+Number of grid points in y-direction:	51
+Number of grid points in z-direction:	51
+
+GPF> parameter_file /global/home/hpc4763/RFdiffusion2/pipeline_outputs/AD4.1_bound_Zd.dat
+Using read_parameter_library() to try to open and read "/global/home/hpc4763/RFdiffusion2/pipeline_outputs/AD4.1_bound_Zd.dat".
+
+GPF> gridfld receptor_ad4zn.maps.fld
+
+Creating (AVS-readable) grid maps file : receptor_ad4zn.maps.fld
+
+Creating (AVS-readable) grid-coordinates extrema file : receptor_ad4zn.maps.xyz
+
+GPF> spacing 0.600
+Grid Spacing :			0.600 Angstrom
+
+GPF> receptor_types A C HD N NA OA S
+GPF> ligand_types A C HD N OA S Zd
+0 'A' ->'A' vdW/Hb/cov
+1 'C' ->'C' vdW/Hb/cov
+2 'HD' ->'HD' vdW/Hb/cov
+3 'N' ->'N' vdW/Hb/cov
+4 'OA' ->'OA' vdW/Hb/cov
+5 'S' ->'S' vdW/Hb/cov
+6 'Zd' ->'Zd' vdW/Hb/cov
+Allocated space for 9 gridmap objects
+8 CPU threads will be used for calculation
+
+Atom type names for ligand atom types 1-7 used for ligand-atom affinity grid maps:
+
+			Atom type number 1 corresponds to atom type name "A".
+			Atom type number 2 corresponds to atom type name "C".
+			Atom type number 3 corresponds to atom type name "HD".
+			Atom type number 4 corresponds to atom type name "N".
+			Atom type number 5 corresponds to atom type name "OA".
+			Atom type number 6 corresponds to atom type name "S".
+			Atom type number 7 corresponds to atom type name "Zd".
+
+
+GPF> receptor /global/home/hpc4763/RFdiffusion2/mbl_validation/data/docking/GIM-1/receptor_ad4zn.pdbqt
+
+Receptor Input File :	/global/home/hpc4763/RFdiffusion2/mbl_validation/data/docking/GIM-1/receptor_ad4zn.pdbqt
+
+Receptor Atom Type Assignments:
+
+
+Maximum partial atomic charge found = +0.516 e
+Minimum partial atomic charge found = -0.344 e
+
+Atom	Atom	Number of this Type
+Type	 ID 	 in Receptor
+____	____	___________________
+ 0	 A		   336
+ 1	 C		  3061
+ 2	 HD		  1294
+ 3	 N		   702
+ 4	 NA		   185
+ 5	 OA		  1056
+ 6	 S		    11
+
+Total number of atoms :		6645 atoms 
+Total charge :			0.17 e
+
+
+Receptor coordinates fit within the following volume:
+
+                   _______(117.7, 78.5, 66.1)
+                  /|     /|
+                 / |    / |
+                /______/  |
+                |  |___|__| Midpoint = (81.3, 32.4, 34.1)
+                |  /   |  /
+                | /    | /
+                |/_____|/
+(44.9, -13.6, 2.0)      
+
+Maximum coordinates :		(117.653, 78.461, 66.118)
+Minimum coordinates :		(44.852, -13.562, 2.000)
+
+
+GPF> gridcenter 94.808 38.632 32.426
+
+Grid maps will be centered on user-defined coordinates:
+
+		(94.808, 38.632, 32.426)
+
+Grid maps will cover the following volume:
+
+                   _______(109.8, 53.6, 47.4)
+                  /|     /|
+                 / |    / |
+                /______/  |
+                |  |___|__| Midpoint = (94.8, 38.6, 32.4)
+                |  /   |  /
+                | /    | /
+                |/_____|/
+(79.8, 23.6, 17.4)      
+
+Grid map x-dimension :		30.0 Angstroms
+Grid map y-dimension :		30.0 Angstroms
+Grid map z-dimension :		30.0 Angstroms
+
+Maximum coordinates :		(109.808, 53.632, 47.426)
+Minimum coordinates :		(79.808, 23.632, 17.426)
+
+GPF> smooth 0.5
+
+Potentials will be smoothed by: 0.500 Angstrom
+
+GPF> map receptor_ad4zn.A.map
+
+Output Grid Map 1:   receptor_ad4zn.A.map
+
+GPF> map receptor_ad4zn.C.map
+
+Output Grid Map 2:   receptor_ad4zn.C.map
+
+GPF> map receptor_ad4zn.HD.map
+
+Output Grid Map 3:   receptor_ad4zn.HD.map
+
+GPF> map receptor_ad4zn.N.map
+
+Output Grid Map 4:   receptor_ad4zn.N.map
+
+GPF> map receptor_ad4zn.OA.map
+
+Output Grid Map 5:   receptor_ad4zn.OA.map
+
+GPF> map receptor_ad4zn.S.map
+
+Output Grid Map 6:   receptor_ad4zn.S.map
+
+GPF> map receptor_ad4zn.Zd.map
+
+Output Grid Map 7:   receptor_ad4zn.Zd.map
+
+GPF> elecmap receptor_ad4zn.e.map
+
+Output Electrostatic Potential Energy Grid Map: receptor_ad4zn.e.map
+
+GPF> dsolvmap receptor_ad4zn.d.map
+
+Output Desolvation Free Energy Grid Map: receptor_ad4zn.d.map
+
+GPF> dielectric -0.1465
+
+Using *distance-dependent* dielectric function of Mehler and Solmajer, Prot.Eng.4, 903-910.
+
+
+>>> Closing the grid parameter file (GPF)... <<<
+
+________________________________________________________________________________
+
+
+
+No Floating Grid was requested.
+
+
+No Constriction Grid was requested.
+
+
+Calculating Pairwise Interaction Energies
+
+/global/home/hpc4763/bin/autogrid_install/bin/autogrid4: WARNING:  Found an H-bonding O atom with three bonded atoms, atom serial number 301
+
+
+
+/global/home/hpc4763/bin/autogrid_install/bin/autogrid4: WARNING:  Found an H-bonding O atom with three bonded atoms, atom serial number 301
+
+
+
+/global/home/hpc4763/bin/autogrid_install/bin/autogrid4: WARNING:  Found an H-bonding O atom with three bonded atoms, atom serial number 301
+
+
+
+/global/home/hpc4763/bin/autogrid_install/bin/autogrid4: WARNING:  Found an H-bonding O atom with three bonded atoms, atom serial number 303
+
+
+
+/global/home/hpc4763/bin/autogrid_install/bin/autogrid4: WARNING:  Found an H-bonding O atom with three bonded atoms, atom serial number 303
+
+
+
+/global/home/hpc4763/bin/autogrid_install/bin/autogrid4: WARNING:  Found an H-bonding O atom with three bonded atoms, atom serial number 303
+
+
+
+/global/home/hpc4763/bin/autogrid_install/bin/autogrid4: WARNING:  Found an H-bonding O atom with three bonded atoms, atom serial number 398
+
+
+
+/global/home/hpc4763/bin/autogrid_install/bin/autogrid4: WARNING:  Found an H-bonding O atom with three bonded atoms, atom serial number 528
+
+
+
+/global/home/hpc4763/bin/autogrid_install/bin/autogrid4: WARNING:  Found an H-bonding O atom with three bonded atoms, atom serial number 528
+
+
+
+/global/home/hpc4763/bin/autogrid_install/bin/autogrid4: WARNING:  Found an H-bonding O atom with three bonded atoms, atom serial number 528
+
+
+
+/global/home/hpc4763/bin/autogrid_install/bin/autogrid4: WARNING:  Found an H-bonding O atom with three bonded atoms, atom serial number 529
+
+
+
+/global/home/hpc4763/bin/autogrid_install/bin/autogrid4: WARNING:  Found an H-bonding O atom with three bonded atoms, atom serial number 529
+
+
+
+/global/home/hpc4763/bin/autogrid_install/bin/autogrid4: WARNING:  Found an H-bonding O atom with three bonded atoms, atom serial number 529
+
+
+
+/global/home/hpc4763/bin/autogrid_install/bin/autogrid4: WARNING:  Found an H-bonding O atom with three bonded atoms, atom serial number 537
+
+
+
+/global/home/hpc4763/bin/autogrid_install/bin/autogrid4: WARNING:  Found an H-bonding O atom with three bonded atoms, atom serial number 537
+
+
+
+/global/home/hpc4763/bin/autogrid_install/bin/autogrid4: WARNING:  Found an H-bonding O atom with three bonded atoms, atom serial number 537
+
+
+
+/global/home/hpc4763/bin/autogrid_install/bin/autogrid4: WARNING:  Found an H-bonding O atom with three bonded atoms, atom serial number 539
+
+
+
+/global/home/hpc4763/bin/autogrid_install/bin/autogrid4: WARNING:  Found an H-bonding O atom with three bonded atoms, atom serial number 539
+
+
+
+/global/home/hpc4763/bin/autogrid_install/bin/autogrid4: WARNING:  Found an H-bonding O atom with three bonded atoms, atom serial number 539
+
+
+
+/global/home/hpc4763/bin/autogrid_install/bin/autogrid4: WARNING:  Found an H-bonding O atom with three bonded atoms, atom serial number 540
+
+
+
+/global/home/hpc4763/bin/autogrid_install/bin/autogrid4: WARNING:  Found an H-bonding O atom with three bonded atoms, atom serial number 540
+
+
+
+/global/home/hpc4763/bin/autogrid_install/bin/autogrid4: WARNING:  Found an H-bonding O atom with three bonded atoms, atom serial number 540
+
+
+
+/global/home/hpc4763/bin/autogrid_install/bin/autogrid4: WARNING:  Found an H-bonding O atom with three bonded atoms, atom serial number 543
+
+
+
+/global/home/hpc4763/bin/autogrid_install/bin/autogrid4: WARNING:  Found an H-bonding O atom with three bonded atoms, atom serial number 543
+
+
+
+/global/home/hpc4763/bin/autogrid_install/bin/autogrid4: WARNING:  Found an H-bonding O atom with three bonded atoms, atom serial number 543
+
+
+
+/global/home/hpc4763/bin/autogrid_install/bin/autogrid4: WARNING:  Found an H-bonding O atom with three bonded atoms, atom serial number 616
+
+
+
+/global/home/hpc4763/bin/autogrid_install/bin/autogrid4: WARNING:  Found an H-bonding O atom with three bonded atoms, atom serial number 616
+
+
+
+/global/home/hpc4763/bin/autogrid_install/bin/autogrid4: WARNING:  Found an H-bonding O atom with three bonded atoms, atom serial number 616
+
+
+
+/global/home/hpc4763/bin/autogrid_install/bin/autogrid4: WARNING:  Found an H-bonding O atom with three bonded atoms, atom serial number 618
+
+
+
+/global/home/hpc4763/bin/autogrid_install/bin/autogrid4: WARNING:  Found an H-bonding O atom with three bonded atoms, atom serial number 618
+
+
+
+/global/home/hpc4763/bin/autogrid_install/bin/autogrid4: WARNING:  Found an H-bonding O atom with three bonded atoms, atom serial number 618
+
+
+
+/global/home/hpc4763/bin/autogrid_install/bin/autogrid4: WARNING:  Found an H-bonding O atom with three bonded atoms, atom serial number 688
+
+
+
+/global/home/hpc4763/bin/autogrid_install/bin/autogrid4: WARNING:  Found an H-bonding O atom with three bonded atoms, atom serial number 688
+
+
+
+/global/home/hpc4763/bin/autogrid_install/bin/autogrid4: WARNING:  Found an H-bonding O atom with three bonded atoms, atom serial number 688
+
+
+
+/global/home/hpc4763/bin/autogrid_install/bin/autogrid4: WARNING:  Found an H-bonding O atom with three bonded atoms, atom serial number 689
+
+
+
+/global/home/hpc4763/bin/autogrid_install/bin/autogrid4: WARNING:  Found an H-bonding O atom with three bonded atoms, atom serial number 689
+
+
+
+/global/home/hpc4763/bin/autogrid_install/bin/autogrid4: WARNING:  Found an H-bonding O atom with three bonded atoms, atom serial number 689
+
+
+
+/global/home/hpc4763/bin/autogrid_install/bin/autogrid4: WARNING:  Found an H-bonding O atom with three bonded atoms, atom serial number 1279
+
+
+
+/global/home/hpc4763/bin/autogrid_install/bin/autogrid4: WARNING:  Found an H-bonding O atom with three bonded atoms, atom serial number 1279
+
+
+
+/global/home/hpc4763/bin/autogrid_install/bin/autogrid4: WARNING:  Found an H-bonding O atom with three bonded atoms, atom serial number 1279
+
+
+
+/global/home/hpc4763/bin/autogrid_install/bin/autogrid4: WARNING:  Found an H-bonding O atom with three bonded atoms, atom serial number 1280
+
+
+
+/global/home/hpc4763/bin/autogrid_install/bin/autogrid4: WARNING:  Found an H-bonding O atom with three bonded atoms, atom serial number 1280
+
+
+
+/global/home/hpc4763/bin/autogrid_install/bin/autogrid4: WARNING:  Found an H-bonding O atom with three bonded atoms, atom serial number 1280
+
+
+
+/global/home/hpc4763/bin/autogrid_install/bin/autogrid4: WARNING:  Found an H-bonding O atom with three bonded atoms, atom serial number 1286
+
+
+
+/global/home/hpc4763/bin/autogrid_install/bin/autogrid4: WARNING:  Found an H-bonding O atom with three bonded atoms, atom serial number 1289
+
+
+
+/global/home/hpc4763/bin/autogrid_install/bin/autogrid4: WARNING:  Found an H-bonding O atom with three bonded atoms, atom serial number 1289
+
+
+
+/global/home/hpc4763/bin/autogrid_install/bin/autogrid4: WARNING:  Found an H-bonding O atom with three bonded atoms, atom serial number 1289
+
+
+
+/global/home/hpc4763/bin/autogrid_install/bin/autogrid4: WARNING:  Found an H-bonding O atom with three bonded atoms, atom serial number 1312
+
+
+
+/global/home/hpc4763/bin/autogrid_install/bin/autogrid4: WARNING:  Found an H-bonding O atom with three bonded atoms, atom serial number 1312
+
+
+
+/global/home/hpc4763/bin/autogrid_install/bin/autogrid4: WARNING:  Found an H-bonding O atom with three bonded atoms, atom serial number 1313
+
+
+
+/global/home/hpc4763/bin/autogrid_install/bin/autogrid4: WARNING:  Found an H-bonding O atom with three bonded atoms, atom serial number 1313
+
+
+
+/global/home/hpc4763/bin/autogrid_install/bin/autogrid4: WARNING:  Found an H-bonding O atom with three bonded atoms, atom serial number 1320
+
+
+
+/global/home/hpc4763/bin/autogrid_install/bin/autogrid4: WARNING:  Found an H-bonding O atom with three bonded atoms, atom serial number 1321
+
+
+
+/global/home/hpc4763/bin/autogrid_install/bin/autogrid4: WARNING:  Found an H-bonding O atom with three bonded atoms, atom serial number 1321
+
+
+
+/global/home/hpc4763/bin/autogrid_install/bin/autogrid4: WARNING:  Found an H-bonding O atom with three bonded atoms, atom serial number 1326
+
+
+
+/global/home/hpc4763/bin/autogrid_install/bin/autogrid4: WARNING:  Found an H-bonding O atom with three bonded atoms, atom serial number 2168
+
+
+
+/global/home/hpc4763/bin/autogrid_install/bin/autogrid4: WARNING:  Found an H-bonding O atom with three bonded atoms, atom serial number 2168
+
+
+
+/global/home/hpc4763/bin/autogrid_install/bin/autogrid4: WARNING:  Found an H-bonding O atom with three bonded atoms, atom serial number 2168
+
+
+
+/global/home/hpc4763/bin/autogrid_install/bin/autogrid4: WARNING:  Found an H-bonding O atom with three bonded atoms, atom serial number 2170
+
+
+
+/global/home/hpc4763/bin/autogrid_install/bin/autogrid4: WARNING:  Found an H-bonding O atom with three bonded atoms, atom serial number 2170
+
+
+
+/global/home/hpc4763/bin/autogrid_install/bin/autogrid4: WARNING:  Found an H-bonding O atom with three bonded atoms, atom serial number 2170
+
+
+
+/global/home/hpc4763/bin/autogrid_install/bin/autogrid4: WARNING:  Found an H-bonding O atom with three bonded atoms, atom serial number 2174
+
+
+
+/global/home/hpc4763/bin/autogrid_install/bin/autogrid4: WARNING:  Found an H-bonding O atom with three bonded atoms, atom serial number 2177
+
+
+
+/global/home/hpc4763/bin/autogrid_install/bin/autogrid4: WARNING:  Found an H-bonding O atom with three bonded atoms, atom serial number 2764
+
+
+
+/global/home/hpc4763/bin/autogrid_install/bin/autogrid4: WARNING:  Found an H-bonding O atom with three bonded atoms, atom serial number 2764
+
+
+
+/global/home/hpc4763/bin/autogrid_install/bin/autogrid4: WARNING:  Found an H-bonding O atom with three bonded atoms, atom serial number 2764
+
+
+
+/global/home/hpc4763/bin/autogrid_install/bin/autogrid4: WARNING:  Found an H-bonding O atom with three bonded atoms, atom serial number 2766
+
+
+
+/global/home/hpc4763/bin/autogrid_install/bin/autogrid4: WARNING:  Found an H-bonding O atom with three bonded atoms, atom serial number 2766
+
+
+
+/global/home/hpc4763/bin/autogrid_install/bin/autogrid4: WARNING:  Found an H-bonding O atom with three bonded atoms, atom serial number 2766
+
+
+
+/global/home/hpc4763/bin/autogrid_install/bin/autogrid4: WARNING:  Found an H-bonding O atom with three bonded atoms, atom serial number 2770
+
+
+
+/global/home/hpc4763/bin/autogrid_install/bin/autogrid4: WARNING:  Found an H-bonding O atom with three bonded atoms, atom serial number 2771
+
+
+
+/global/home/hpc4763/bin/autogrid_install/bin/autogrid4: WARNING:  Found an H-bonding O atom with three bonded atoms, atom serial number 3049
+
+
+
+/global/home/hpc4763/bin/autogrid_install/bin/autogrid4: WARNING:  Found an H-bonding O atom with three bonded atoms, atom serial number 3049
+
+
+
+/global/home/hpc4763/bin/autogrid_install/bin/autogrid4: WARNING:  Found an H-bonding O atom with three bonded atoms, atom serial number 3049
+
+
+
+/global/home/hpc4763/bin/autogrid_install/bin/autogrid4: WARNING:  Found an H-bonding O atom with three bonded atoms, atom serial number 3050
+
+
+
+/global/home/hpc4763/bin/autogrid_install/bin/autogrid4: WARNING:  Found an H-bonding O atom with three bonded atoms, atom serial number 3050
+
+
+
+/global/home/hpc4763/bin/autogrid_install/bin/autogrid4: WARNING:  Found an H-bonding O atom with three bonded atoms, atom serial number 3050
+
+
+
+/global/home/hpc4763/bin/autogrid_install/bin/autogrid4: WARNING:  Found an H-bonding O atom with three bonded atoms, atom serial number 3387
+
+
+
+/global/home/hpc4763/bin/autogrid_install/bin/autogrid4: WARNING:  Found an H-bonding O atom with three bonded atoms, atom serial number 3387
+
+
+
+/global/home/hpc4763/bin/autogrid_install/bin/autogrid4: WARNING:  Found an H-bonding O atom with three bonded atoms, atom serial number 3387
+
+
+
+/global/home/hpc4763/bin/autogrid_install/bin/autogrid4: WARNING:  Found an H-bonding O atom with three bonded atoms, atom serial number 3389
+
+
+
+/global/home/hpc4763/bin/autogrid_install/bin/autogrid4: WARNING:  Found an H-bonding O atom with three bonded atoms, atom serial number 3389
+
+
+
+/global/home/hpc4763/bin/autogrid_install/bin/autogrid4: WARNING:  Found an H-bonding O atom with three bonded atoms, atom serial number 3389
+
+
+
+/global/home/hpc4763/bin/autogrid_install/bin/autogrid4: WARNING:  Found an H-bonding O atom with three bonded atoms, atom serial number 3398
+
+
+
+/global/home/hpc4763/bin/autogrid_install/bin/autogrid4: WARNING:  Found an H-bonding O atom with three bonded atoms, atom serial number 3398
+
+
+
+/global/home/hpc4763/bin/autogrid_install/bin/autogrid4: WARNING:  Found an H-bonding O atom with three bonded atoms, atom serial number 3398
+
+
+
+/global/home/hpc4763/bin/autogrid_install/bin/autogrid4: WARNING:  Found an H-bonding O atom with three bonded atoms, atom serial number 3399
+
+
+
+/global/home/hpc4763/bin/autogrid_install/bin/autogrid4: WARNING:  Found an H-bonding O atom with three bonded atoms, atom serial number 3399
+
+
+
+/global/home/hpc4763/bin/autogrid_install/bin/autogrid4: WARNING:  Found an H-bonding O atom with three bonded atoms, atom serial number 3399
+
+
+
+/global/home/hpc4763/bin/autogrid_install/bin/autogrid4: WARNING:  Found an H-bonding O atom with three bonded atoms, atom serial number 3402
+
+
+
+/global/home/hpc4763/bin/autogrid_install/bin/autogrid4: WARNING:  Found an H-bonding O atom with three bonded atoms, atom serial number 3402
+
+
+
+/global/home/hpc4763/bin/autogrid_install/bin/autogrid4: WARNING:  Found an H-bonding O atom with three bonded atoms, atom serial number 3402
+
+
+
+/global/home/hpc4763/bin/autogrid_install/bin/autogrid4: WARNING:  Found an H-bonding O atom with three bonded atoms, atom serial number 3402
+
+
+
+/global/home/hpc4763/bin/autogrid_install/bin/autogrid4: WARNING:  Found an H-bonding O atom with three bonded atoms, atom serial number 3402
+
+
+
+/global/home/hpc4763/bin/autogrid_install/bin/autogrid4: WARNING:  Found an H-bonding O atom with three bonded atoms, atom serial number 3405
+
+
+
+/global/home/hpc4763/bin/autogrid_install/bin/autogrid4: WARNING:  Found an H-bonding O atom with three bonded atoms, atom serial number 3405
+
+
+
+/global/home/hpc4763/bin/autogrid_install/bin/autogrid4: WARNING:  Found an H-bonding O atom with three bonded atoms, atom serial number 3405
+
+
+
+/global/home/hpc4763/bin/autogrid_install/bin/autogrid4: WARNING:  Found an H-bonding O atom with three bonded atoms, atom serial number 3405
+
+
+
+/global/home/hpc4763/bin/autogrid_install/bin/autogrid4: WARNING:  Found an H-bonding O atom with three bonded atoms, atom serial number 3405
+
+
+
+/global/home/hpc4763/bin/autogrid_install/bin/autogrid4: WARNING:  Found an H-bonding O atom with three bonded atoms, atom serial number 3431
+
+
+
+/global/home/hpc4763/bin/autogrid_install/bin/autogrid4: WARNING:  Found an H-bonding O atom with three bonded atoms, atom serial number 3431
+
+
+
+/global/home/hpc4763/bin/autogrid_install/bin/autogrid4: WARNING:  Found an H-bonding O atom with three bonded atoms, atom serial number 3431
+
+
+
+/global/home/hpc4763/bin/autogrid_install/bin/autogrid4: WARNING:  Found an H-bonding O atom with three bonded atoms, atom serial number 3432
+
+
+
+/global/home/hpc4763/bin/autogrid_install/bin/autogrid4: WARNING:  Found an H-bonding O atom with three bonded atoms, atom serial number 3432
+
+
+
+/global/home/hpc4763/bin/autogrid_install/bin/autogrid4: WARNING:  Found an H-bonding O atom with three bonded atoms, atom serial number 3432
+
+
+
+/global/home/hpc4763/bin/autogrid_install/bin/autogrid4: WARNING:  Found an H-bonding O atom with three bonded atoms, atom serial number 3436
+
+
+
+/global/home/hpc4763/bin/autogrid_install/bin/autogrid4: WARNING:  Found an H-bonding O atom with three bonded atoms, atom serial number 3441
+
+
+
+/global/home/hpc4763/bin/autogrid_install/bin/autogrid4: WARNING:  Found an H-bonding O atom with three bonded atoms, atom serial number 3441
+
+
+
+/global/home/hpc4763/bin/autogrid_install/bin/autogrid4: WARNING:  Found an H-bonding O atom with three bonded atoms, atom serial number 3441
+
+
+
+/global/home/hpc4763/bin/autogrid_install/bin/autogrid4: WARNING:  Found an H-bonding O atom with three bonded atoms, atom serial number 3913
+
+
+
+/global/home/hpc4763/bin/autogrid_install/bin/autogrid4: WARNING:  Found an H-bonding O atom with three bonded atoms, atom serial number 3913
+
+
+
+/global/home/hpc4763/bin/autogrid_install/bin/autogrid4: WARNING:  Found an H-bonding O atom with three bonded atoms, atom serial number 3913
+
+
+
+/global/home/hpc4763/bin/autogrid_install/bin/autogrid4: WARNING:  Found an H-bonding O atom with three bonded atoms, atom serial number 3914
+
+
+
+/global/home/hpc4763/bin/autogrid_install/bin/autogrid4: WARNING:  Found an H-bonding O atom with three bonded atoms, atom serial number 3914
+
+
+
+/global/home/hpc4763/bin/autogrid_install/bin/autogrid4: WARNING:  Found an H-bonding O atom with three bonded atoms, atom serial number 3914
+
+
+
+/global/home/hpc4763/bin/autogrid_install/bin/autogrid4: WARNING:  Found an H-bonding O atom with three bonded atoms, atom serial number 3914
+
+
+
+/global/home/hpc4763/bin/autogrid_install/bin/autogrid4: WARNING:  Found an H-bonding O atom with three bonded atoms, atom serial number 3918
+
+
+
+/global/home/hpc4763/bin/autogrid_install/bin/autogrid4: WARNING:  Found an H-bonding O atom with three bonded atoms, atom serial number 3919
+
+
+
+/global/home/hpc4763/bin/autogrid_install/bin/autogrid4: WARNING:  Found an H-bonding O atom with three bonded atoms, atom serial number 3944
+
+
+
+/global/home/hpc4763/bin/autogrid_install/bin/autogrid4: WARNING:  Found an H-bonding O atom with three bonded atoms, atom serial number 3944
+
+
+
+/global/home/hpc4763/bin/autogrid_install/bin/autogrid4: WARNING:  Found an H-bonding O atom with three bonded atoms, atom serial number 3944
+
+
+
+/global/home/hpc4763/bin/autogrid_install/bin/autogrid4: WARNING:  Found an H-bonding O atom with three bonded atoms, atom serial number 3945
+
+
+
+/global/home/hpc4763/bin/autogrid_install/bin/autogrid4: WARNING:  Found an H-bonding O atom with three bonded atoms, atom serial number 3945
+
+
+
+/global/home/hpc4763/bin/autogrid_install/bin/autogrid4: WARNING:  Found an H-bonding O atom with three bonded atoms, atom serial number 3945
+
+
+
+/global/home/hpc4763/bin/autogrid_install/bin/autogrid4: WARNING:  Found an H-bonding O atom with three bonded atoms, atom serial number 3949
+
+
+
+/global/home/hpc4763/bin/autogrid_install/bin/autogrid4: WARNING:  Found an H-bonding O atom with three bonded atoms, atom serial number 3950
+
+
+
+/global/home/hpc4763/bin/autogrid_install/bin/autogrid4: WARNING:  Found an H-bonding O atom with three bonded atoms, atom serial number 3960
+
+
+
+/global/home/hpc4763/bin/autogrid_install/bin/autogrid4: WARNING:  Found an H-bonding O atom with three bonded atoms, atom serial number 3967
+
+
+
+/global/home/hpc4763/bin/autogrid_install/bin/autogrid4: WARNING:  Found an H-bonding O atom with three bonded atoms, atom serial number 3967
+
+
+
+/global/home/hpc4763/bin/autogrid_install/bin/autogrid4: WARNING:  Found an H-bonding O atom with three bonded atoms, atom serial number 3967
+
+
+
+/global/home/hpc4763/bin/autogrid_install/bin/autogrid4: WARNING:  Found an H-bonding O atom with three bonded atoms, atom serial number 3968
+
+
+
+/global/home/hpc4763/bin/autogrid_install/bin/autogrid4: WARNING:  Found an H-bonding O atom with three bonded atoms, atom serial number 3968
+
+
+
+/global/home/hpc4763/bin/autogrid_install/bin/autogrid4: WARNING:  Found an H-bonding O atom with three bonded atoms, atom serial number 3968
+
+
+
+/global/home/hpc4763/bin/autogrid_install/bin/autogrid4: WARNING:  Found an H-bonding O atom with three bonded atoms, atom serial number 4071
+
+
+
+/global/home/hpc4763/bin/autogrid_install/bin/autogrid4: WARNING:  Found an H-bonding O atom with three bonded atoms, atom serial number 4074
+
+
+
+/global/home/hpc4763/bin/autogrid_install/bin/autogrid4: WARNING:  Found an H-bonding O atom with three bonded atoms, atom serial number 4074
+
+
+
+/global/home/hpc4763/bin/autogrid_install/bin/autogrid4: WARNING:  Found an H-bonding O atom with three bonded atoms, atom serial number 4074
+
+
+
+/global/home/hpc4763/bin/autogrid_install/bin/autogrid4: WARNING:  Found an H-bonding O atom with three bonded atoms, atom serial number 4076
+
+
+
+/global/home/hpc4763/bin/autogrid_install/bin/autogrid4: WARNING:  Found an H-bonding O atom with three bonded atoms, atom serial number 4076
+
+
+
+/global/home/hpc4763/bin/autogrid_install/bin/autogrid4: WARNING:  Found an H-bonding O atom with three bonded atoms, atom serial number 4076
+
+
+
+/global/home/hpc4763/bin/autogrid_install/bin/autogrid4: WARNING:  Found an H-bonding O atom with three bonded atoms, atom serial number 4147
+
+
+
+/global/home/hpc4763/bin/autogrid_install/bin/autogrid4: WARNING:  Found an H-bonding O atom with three bonded atoms, atom serial number 4147
+
+
+
+/global/home/hpc4763/bin/autogrid_install/bin/autogrid4: WARNING:  Found an H-bonding O atom with three bonded atoms, atom serial number 4147
+
+
+
+/global/home/hpc4763/bin/autogrid_install/bin/autogrid4: WARNING:  Found an H-bonding O atom with three bonded atoms, atom serial number 4148
+
+
+
+/global/home/hpc4763/bin/autogrid_install/bin/autogrid4: WARNING:  Found an H-bonding O atom with three bonded atoms, atom serial number 4148
+
+
+
+/global/home/hpc4763/bin/autogrid_install/bin/autogrid4: WARNING:  Found an H-bonding O atom with three bonded atoms, atom serial number 4148
+
+
+
+/global/home/hpc4763/bin/autogrid_install/bin/autogrid4: WARNING:  Found an H-bonding O atom with three bonded atoms, atom serial number 4155
+
+
+
+/global/home/hpc4763/bin/autogrid_install/bin/autogrid4: WARNING:  Found an H-bonding O atom with three bonded atoms, atom serial number 4155
+
+
+
+/global/home/hpc4763/bin/autogrid_install/bin/autogrid4: WARNING:  Found an H-bonding O atom with three bonded atoms, atom serial number 4155
+
+
+
+/global/home/hpc4763/bin/autogrid_install/bin/autogrid4: WARNING:  Found an H-bonding O atom with three bonded atoms, atom serial number 4157
+
+
+
+/global/home/hpc4763/bin/autogrid_install/bin/autogrid4: WARNING:  Found an H-bonding O atom with three bonded atoms, atom serial number 4157
+
+
+
+/global/home/hpc4763/bin/autogrid_install/bin/autogrid4: WARNING:  Found an H-bonding O atom with three bonded atoms, atom serial number 4157
+
+
+
+/global/home/hpc4763/bin/autogrid_install/bin/autogrid4: WARNING:  Found an H-bonding O atom with three bonded atoms, atom serial number 4265
+
+
+
+/global/home/hpc4763/bin/autogrid_install/bin/autogrid4: WARNING:  Found an H-bonding O atom with three bonded atoms, atom serial number 4265
+
+
+
+/global/home/hpc4763/bin/autogrid_install/bin/autogrid4: WARNING:  Found an H-bonding O atom with three bonded atoms, atom serial number 4265
+
+
+
+/global/home/hpc4763/bin/autogrid_install/bin/autogrid4: WARNING:  Found an H-bonding O atom with three bonded atoms, atom serial number 4266
+
+
+
+/global/home/hpc4763/bin/autogrid_install/bin/autogrid4: WARNING:  Found an H-bonding O atom with three bonded atoms, atom serial number 4266
+
+
+
+/global/home/hpc4763/bin/autogrid_install/bin/autogrid4: WARNING:  Found an H-bonding O atom with three bonded atoms, atom serial number 4266
+
+
+
+/global/home/hpc4763/bin/autogrid_install/bin/autogrid4: WARNING:  Found an H-bonding O atom with three bonded atoms, atom serial number 4272
+
+
+
+/global/home/hpc4763/bin/autogrid_install/bin/autogrid4: WARNING:  Found an H-bonding O atom with three bonded atoms, atom serial number 4793
+
+
+
+/global/home/hpc4763/bin/autogrid_install/bin/autogrid4: WARNING:  Found an H-bonding O atom with three bonded atoms, atom serial number 4793
+
+
+
+/global/home/hpc4763/bin/autogrid_install/bin/autogrid4: WARNING:  Found an H-bonding O atom with three bonded atoms, atom serial number 4793
+
+
+
+/global/home/hpc4763/bin/autogrid_install/bin/autogrid4: WARNING:  Found an H-bonding O atom with three bonded atoms, atom serial number 4794
+
+
+
+/global/home/hpc4763/bin/autogrid_install/bin/autogrid4: WARNING:  Found an H-bonding O atom with three bonded atoms, atom serial number 4794
+
+
+
+/global/home/hpc4763/bin/autogrid_install/bin/autogrid4: WARNING:  Found an H-bonding O atom with three bonded atoms, atom serial number 4794
+
+
+
+/global/home/hpc4763/bin/autogrid_install/bin/autogrid4: WARNING:  Found an H-bonding O atom with three bonded atoms, atom serial number 4800
+
+
+
+/global/home/hpc4763/bin/autogrid_install/bin/autogrid4: WARNING:  Found an H-bonding O atom with three bonded atoms, atom serial number 4800
+
+
+
+/global/home/hpc4763/bin/autogrid_install/bin/autogrid4: WARNING:  Found an H-bonding O atom with three bonded atoms, atom serial number 4800
+
+
+
+/global/home/hpc4763/bin/autogrid_install/bin/autogrid4: WARNING:  Found an H-bonding O atom with three bonded atoms, atom serial number 4802
+
+
+
+/global/home/hpc4763/bin/autogrid_install/bin/autogrid4: WARNING:  Found an H-bonding O atom with three bonded atoms, atom serial number 4802
+
+
+
+/global/home/hpc4763/bin/autogrid_install/bin/autogrid4: WARNING:  Found an H-bonding O atom with three bonded atoms, atom serial number 4802
+
+
+
+/global/home/hpc4763/bin/autogrid_install/bin/autogrid4: WARNING:  Found an H-bonding O atom with three bonded atoms, atom serial number 5106
+
+
+
+/global/home/hpc4763/bin/autogrid_install/bin/autogrid4: WARNING:  Found an H-bonding O atom with three bonded atoms, atom serial number 5106
+
+
+
+/global/home/hpc4763/bin/autogrid_install/bin/autogrid4: WARNING:  Found an H-bonding O atom with three bonded atoms, atom serial number 5106
+
+
+
+/global/home/hpc4763/bin/autogrid_install/bin/autogrid4: WARNING:  Found an H-bonding O atom with three bonded atoms, atom serial number 5107
+
+
+
+/global/home/hpc4763/bin/autogrid_install/bin/autogrid4: WARNING:  Found an H-bonding O atom with three bonded atoms, atom serial number 5107
+
+
+
+/global/home/hpc4763/bin/autogrid_install/bin/autogrid4: WARNING:  Found an H-bonding O atom with three bonded atoms, atom serial number 5107
+
+
+
+/global/home/hpc4763/bin/autogrid_install/bin/autogrid4: WARNING:  Found an H-bonding O atom with three bonded atoms, atom serial number 5213
+
+
+
+/global/home/hpc4763/bin/autogrid_install/bin/autogrid4: WARNING:  Found an H-bonding O atom with three bonded atoms, atom serial number 5213
+
+
+
+/global/home/hpc4763/bin/autogrid_install/bin/autogrid4: WARNING:  Found an H-bonding O atom with three bonded atoms, atom serial number 5213
+
+
+
+/global/home/hpc4763/bin/autogrid_install/bin/autogrid4: WARNING:  Found an H-bonding O atom with three bonded atoms, atom serial number 5214
+
+
+
+/global/home/hpc4763/bin/autogrid_install/bin/autogrid4: WARNING:  Found an H-bonding O atom with three bonded atoms, atom serial number 5214
+
+
+
+/global/home/hpc4763/bin/autogrid_install/bin/autogrid4: WARNING:  Found an H-bonding O atom with three bonded atoms, atom serial number 5214
+
+
+
+/global/home/hpc4763/bin/autogrid_install/bin/autogrid4: WARNING:  Found an H-bonding O atom with three bonded atoms, atom serial number 5220
+
+
+
+/global/home/hpc4763/bin/autogrid_install/bin/autogrid4: WARNING:  Found an H-bonding O atom with three bonded atoms, atom serial number 5220
+
+
+
+/global/home/hpc4763/bin/autogrid_install/bin/autogrid4: WARNING:  Found an H-bonding O atom with three bonded atoms, atom serial number 5220
+
+
+
+/global/home/hpc4763/bin/autogrid_install/bin/autogrid4: WARNING:  Found an H-bonding O atom with three bonded atoms, atom serial number 5222
+
+
+
+/global/home/hpc4763/bin/autogrid_install/bin/autogrid4: WARNING:  Found an H-bonding O atom with three bonded atoms, atom serial number 5222
+
+
+
+/global/home/hpc4763/bin/autogrid_install/bin/autogrid4: WARNING:  Found an H-bonding O atom with three bonded atoms, atom serial number 5222
+
+
+
+/global/home/hpc4763/bin/autogrid_install/bin/autogrid4: WARNING:  Found an H-bonding O atom with three bonded atoms, atom serial number 5223
+
+
+
+/global/home/hpc4763/bin/autogrid_install/bin/autogrid4: WARNING:  Found an H-bonding O atom with three bonded atoms, atom serial number 5223
+
+
+
+/global/home/hpc4763/bin/autogrid_install/bin/autogrid4: WARNING:  Found an H-bonding O atom with three bonded atoms, atom serial number 5223
+
+
+
+/global/home/hpc4763/bin/autogrid_install/bin/autogrid4: WARNING:  Found an H-bonding O atom with three bonded atoms, atom serial number 5226
+
+
+
+/global/home/hpc4763/bin/autogrid_install/bin/autogrid4: WARNING:  Found an H-bonding O atom with three bonded atoms, atom serial number 5226
+
+
+
+/global/home/hpc4763/bin/autogrid_install/bin/autogrid4: WARNING:  Found an H-bonding O atom with three bonded atoms, atom serial number 5226
+
+
+
+/global/home/hpc4763/bin/autogrid_install/bin/autogrid4: WARNING:  Found an H-bonding O atom with three bonded atoms, atom serial number 5632
+
+
+
+/global/home/hpc4763/bin/autogrid_install/bin/autogrid4: WARNING:  Found an H-bonding O atom with three bonded atoms, atom serial number 5632
+
+
+
+/global/home/hpc4763/bin/autogrid_install/bin/autogrid4: WARNING:  Found an H-bonding O atom with three bonded atoms, atom serial number 5632
+
+
+
+/global/home/hpc4763/bin/autogrid_install/bin/autogrid4: WARNING:  Found an H-bonding O atom with three bonded atoms, atom serial number 5634
+
+
+
+/global/home/hpc4763/bin/autogrid_install/bin/autogrid4: WARNING:  Found an H-bonding O atom with three bonded atoms, atom serial number 5634
+
+
+
+/global/home/hpc4763/bin/autogrid_install/bin/autogrid4: WARNING:  Found an H-bonding O atom with three bonded atoms, atom serial number 5634
+
+
+
+/global/home/hpc4763/bin/autogrid_install/bin/autogrid4: WARNING:  Found an H-bonding O atom with three bonded atoms, atom serial number 5743
+
+
+
+/global/home/hpc4763/bin/autogrid_install/bin/autogrid4: WARNING:  Found an H-bonding O atom with three bonded atoms, atom serial number 5743
+
+
+
+/global/home/hpc4763/bin/autogrid_install/bin/autogrid4: WARNING:  Found an H-bonding O atom with three bonded atoms, atom serial number 5743
+
+
+
+/global/home/hpc4763/bin/autogrid_install/bin/autogrid4: WARNING:  Found an H-bonding O atom with three bonded atoms, atom serial number 5744
+
+
+
+/global/home/hpc4763/bin/autogrid_install/bin/autogrid4: WARNING:  Found an H-bonding O atom with three bonded atoms, atom serial number 5744
+
+
+
+/global/home/hpc4763/bin/autogrid_install/bin/autogrid4: WARNING:  Found an H-bonding O atom with three bonded atoms, atom serial number 5744
+
+
+
+/global/home/hpc4763/bin/autogrid_install/bin/autogrid4: WARNING:  Found an H-bonding O atom with three bonded atoms, atom serial number 6271
+
+
+
+/global/home/hpc4763/bin/autogrid_install/bin/autogrid4: WARNING:  Found an H-bonding O atom with three bonded atoms, atom serial number 6271
+
+
+
+/global/home/hpc4763/bin/autogrid_install/bin/autogrid4: WARNING:  Found an H-bonding O atom with three bonded atoms, atom serial number 6271
+
+
+
+/global/home/hpc4763/bin/autogrid_install/bin/autogrid4: WARNING:  Found an H-bonding O atom with three bonded atoms, atom serial number 6272
+
+
+
+/global/home/hpc4763/bin/autogrid_install/bin/autogrid4: WARNING:  Found an H-bonding O atom with three bonded atoms, atom serial number 6272
+
+
+
+/global/home/hpc4763/bin/autogrid_install/bin/autogrid4: WARNING:  Found an H-bonding O atom with three bonded atoms, atom serial number 6272
+
+
+
+/global/home/hpc4763/bin/autogrid_install/bin/autogrid4: WARNING:  Found an H-bonding O atom with three bonded atoms, atom serial number 6278
+
+
+
+/global/home/hpc4763/bin/autogrid_install/bin/autogrid4: WARNING:  Found an H-bonding O atom with three bonded atoms, atom serial number 6518
+
+
+
+/global/home/hpc4763/bin/autogrid_install/bin/autogrid4: WARNING:  Found an H-bonding O atom with three bonded atoms, atom serial number 6518
+
+
+
+/global/home/hpc4763/bin/autogrid_install/bin/autogrid4: WARNING:  Found an H-bonding O atom with three bonded atoms, atom serial number 6518
+
+
+
+/global/home/hpc4763/bin/autogrid_install/bin/autogrid4: WARNING:  Found an H-bonding O atom with three bonded atoms, atom serial number 6520
+
+
+
+/global/home/hpc4763/bin/autogrid_install/bin/autogrid4: WARNING:  Found an H-bonding O atom with three bonded atoms, atom serial number 6520
+
+
+
+/global/home/hpc4763/bin/autogrid_install/bin/autogrid4: WARNING:  Found an H-bonding O atom with three bonded atoms, atom serial number 6520
+
+
+
+/global/home/hpc4763/bin/autogrid_install/bin/autogrid4: WARNING:  Found an H-bonding O atom with three bonded atoms, atom serial number 6570
+
+
+
+/global/home/hpc4763/bin/autogrid_install/bin/autogrid4: WARNING:  Found an H-bonding O atom with three bonded atoms, atom serial number 6570
+
+
+
+/global/home/hpc4763/bin/autogrid_install/bin/autogrid4: WARNING:  Found an H-bonding O atom with three bonded atoms, atom serial number 6570
+
+
+
+/global/home/hpc4763/bin/autogrid_install/bin/autogrid4: WARNING:  Found an H-bonding O atom with three bonded atoms, atom serial number 6571
+
+
+
+/global/home/hpc4763/bin/autogrid_install/bin/autogrid4: WARNING:  Found an H-bonding O atom with three bonded atoms, atom serial number 6571
+
+
+
+/global/home/hpc4763/bin/autogrid_install/bin/autogrid4: WARNING:  Found an H-bonding O atom with three bonded atoms, atom serial number 6571
+
+
+
+/global/home/hpc4763/bin/autogrid_install/bin/autogrid4: WARNING:  Found an H-bonding O atom with three bonded atoms, atom serial number 6576
+
+
+
+/global/home/hpc4763/bin/autogrid_install/bin/autogrid4: WARNING:  Found an H-bonding O atom with three bonded atoms, atom serial number 6577
+
+
+Beginning grid calculations.
+
+Calculating 9 grids over 132651 elements, around 6645 receptor atoms.
+
+                    Percent   Estimated Time  Time/this plane
+XY-plane  Z-coord   Done      Remaining       Real, User, System
+            /Ang              /sec            /sec
+________  ________  ________  ______________  __________________________
+
+    -25     17.426     2.0%           21.00s  Real= 0.42,  CPU= 3.38,  System= 0.00
+    -24     18.026     3.9%           20.58s  Real= 0.42,  CPU= 3.42,  System= 0.00
+    -23     18.626     5.9%           20.64s  Real= 0.43,  CPU= 3.45,  System= 0.00
+    -22     19.226     7.8%           20.21s  Real= 0.43,  CPU= 3.47,  System= 0.00
+    -21     19.826     9.8%           19.78s  Real= 0.43,  CPU= 3.48,  System= 0.00
+    -20     20.426    11.8%           19.35s  Real= 0.43,  CPU= 3.49,  System= 0.00
+    -19     21.026    13.7%           18.92s  Real= 0.43,  CPU= 3.50,  System= 0.00
+    -18     21.626    15.7%           18.49s  Real= 0.43,  CPU= 3.50,  System= 0.00
+    -17     22.226    17.6%           17.64s  Real= 0.42,  CPU= 3.38,  System= 0.00
+    -16     22.826    19.6%           17.63s  Real= 0.43,  CPU= 3.42,  System= 0.00
+    -15     23.426    21.6%           17.20s  Real= 0.43,  CPU= 3.45,  System= 0.00
+    -14     24.026    23.5%           17.16s  Real= 0.44,  CPU= 3.48,  System= 0.00
+    -13     24.626    25.5%           16.72s  Real= 0.44,  CPU= 3.49,  System= 0.00
+    -12     25.226    27.5%           16.28s  Real= 0.44,  CPU= 3.50,  System= 0.00
+    -11     25.826    29.4%           15.84s  Real= 0.44,  CPU= 3.49,  System= 0.00
+    -10     26.426    31.4%           15.40s  Real= 0.44,  CPU= 3.50,  System= 0.00
+     -9     27.026    33.3%           14.62s  Real= 0.43,  CPU= 3.40,  System= 0.00
+     -8     27.626    35.3%           14.19s  Real= 0.43,  CPU= 3.44,  System= 0.00
+     -7     28.226    37.3%           13.76s  Real= 0.43,  CPU= 3.46,  System= 0.00
+     -6     28.826    39.2%           13.33s  Real= 0.43,  CPU= 3.47,  System= 0.00
+     -5     29.426    41.2%           13.20s  Real= 0.44,  CPU= 3.47,  System= 0.00
+     -4     30.026    43.1%           12.76s  Real= 0.44,  CPU= 3.48,  System= 0.00
+     -3     30.626    45.1%           12.32s  Real= 0.44,  CPU= 3.50,  System= 0.00
+     -2     31.226    47.1%           11.88s  Real= 0.44,  CPU= 3.50,  System= 0.00
+     -1     31.826    49.0%           11.18s  Real= 0.43,  CPU= 3.41,  System= 0.00
+      0     32.426    51.0%           11.00s  Real= 0.44,  CPU= 3.44,  System= 0.00
+      1     33.026    52.9%           10.56s  Real= 0.44,  CPU= 3.46,  System= 0.00
+      2     33.626    54.9%           10.12s  Real= 0.44,  CPU= 3.48,  System= 0.00
+      3     34.226    56.9%            9.46s  Real= 0.43,  CPU= 3.47,  System= 0.00
+      4     34.826    58.8%            9.24s  Real= 0.44,  CPU= 3.49,  System= 0.00
+      5     35.426    60.8%            8.80s  Real= 0.44,  CPU= 3.48,  System= 0.00
+      6     36.026    62.7%            8.36s  Real= 0.44,  CPU= 3.50,  System= 0.00
+      7     36.626    64.7%            7.74s  Real= 0.43,  CPU= 2.33,  System= 0.00
+      8     37.226    66.7%            7.31s  Real= 0.43,  CPU= 2.25,  System= 0.01
+      9     37.826    68.6%            6.72s  Real= 0.42,  CPU= 2.19,  System= 0.01
+     10     38.426    70.6%            6.30s  Real= 0.42,  CPU= 2.13,  System= 0.01
+     11     39.026    72.5%            5.74s  Real= 0.41,  CPU= 2.08,  System= 0.01
+     12     39.626    74.5%            5.59s  Real= 0.43,  CPU= 2.16,  System= 0.00
+     13     40.226    76.5%            4.92s  Real= 0.41,  CPU= 2.06,  System= 0.00
+     14     40.826    78.4%            4.62s  Real= 0.42,  CPU= 2.14,  System= 0.00
+     15     41.426    80.4%            4.20s  Real= 0.42,  CPU= 2.08,  System= 0.00
+     16     42.026    82.4%            3.87s  Real= 0.43,  CPU= 2.11,  System= 0.00
+     17     42.626    84.3%            3.28s  Real= 0.41,  CPU= 2.05,  System= 0.00
+     18     43.226    86.3%            2.87s  Real= 0.41,  CPU= 2.07,  System= 0.00
+     19     43.826    88.2%            2.64s  Real= 0.44,  CPU= 2.15,  System= 0.00
+     20     44.426    90.2%            2.10s  Real= 0.42,  CPU= 2.09,  System= 0.00
+     21     45.026    92.2%            1.72s  Real= 0.43,  CPU= 2.12,  System= 0.00
+     22     45.626    94.1%            1.26s  Real= 0.42,  CPU= 1.66,  System= 0.00
+     23     46.226    96.1%            0.84s  Real= 0.42,  CPU= 1.67,  System= 0.00
+     24     46.826    98.0%            0.43s  Real= 0.43,  CPU= 1.70,  System= 0.00
+     25     47.426   100.0%            0.00s  Real= 0.43,  CPU= 1.68,  System= 0.00
+
+Grid	Atom	Minimum   	Maximum
+Map 	Type	Energy    	Energy 
+		(kcal/mol)	(kcal/mol)
+____	____	_____________	_____________
+ 1	 A	   -1.05	 5.00e+05
+ 2	 C	   -1.16	 5.00e+05
+ 3	 HD	   -0.74	 2.05e+05
+ 4	 N	   -1.10	 4.20e+05
+ 5	 OA	   -1.50	 4.10e+05
+ 6	 S	   -1.42	 5.00e+05
+ 7	 Zd	   -0.60	 1.00e+05
+ 8	 e	  -14.96	 2.09e+01	Electrostatic Potential
+ 9	 d	    0.00	 1.68e+00	Desolvation Potential
+
+
+ * Note:  Every pairwise-atomic interaction was clamped at 100000.00
+
+
+/global/home/hpc4763/bin/autogrid_install/bin/autogrid4: Successful Completion.
+Real= 3.64s,  CPU= 22.69s,  System= 0.01s

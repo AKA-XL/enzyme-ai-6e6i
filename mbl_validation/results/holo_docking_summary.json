@@ -1,0 +1,78 @@
+{
+  "variants": {
+    "NDM-1": {
+      "vina_holo": -8.763,
+      "ad4zn_holo": -9.68,
+      "n_zn": 2,
+      "align_rmsd": 0.881
+    },
+    "CcrA": {
+      "vina_holo": -8.694,
+      "ad4zn_holo": -9.177,
+      "n_zn": 2,
+      "align_rmsd": 0.583
+    },
+    "VIM-2": {
+      "vina_holo": -10.06,
+      "ad4zn_holo": -11.69,
+      "n_zn": 2,
+      "align_rmsd": 0.489
+    },
+    "IMP-1": {
+      "vina_holo": -9.572,
+      "ad4zn_holo": -10.24,
+      "n_zn": 2,
+      "align_rmsd": 0.578
+    },
+    "L1": {
+      "vina_holo": -8.245,
+      "ad4zn_holo": -10.22,
+      "n_zn": 2,
+      "align_rmsd": 2.619
+    },
+    "BcII": {
+      "vina_holo": -7.528,
+      "ad4zn_holo": -8.88,
+      "n_zn": 1,
+      "align_rmsd": 0.578
+    }
+  },
+  "kinetics": {
+    "NDM-1": {
+      "kcat_km": 2600000.0,
+      "log_kcat_km": 6.414973347970818,
+      "km_conf": "HIGH",
+      "kcat_conf": "HIGH"
+    },
+    "VIM-2": {
+      "kcat_km": 285714.28571428574,
+      "log_kcat_km": 5.455931955649724,
+      "km_conf": "HIGH",
+      "kcat_conf": "HIGH"
+    },
+    "IMP-1": {
+      "kcat_km": 200000.00000000003,
+      "log_kcat_km": 5.301029995663981,
+      "km_conf": "HIGH",
+      "kcat_conf": "MEDIUM"
+    },
+    "L1": {
+      "kcat_km": 1431818.1818181819,
+      "log_kcat_km": 6.155887872967394,
+      "km_conf": "HIGH",
+      "kcat_conf": "HIGH"
+    },
+    "BcII": {
+      "kcat_km": 100000.00000000001,
+      "log_kcat_km": 5.0,
+      "km_conf": "MEDIUM",
+      "kcat_conf": "MEDIUM"
+    },
+    "CcrA": {
+      "kcat_km": 428571.4285714286,
+      "log_kcat_km": 5.632023214705406,
+      "km_conf": "MEDIUM",
+      "kcat_conf": "MEDIUM"
+    }
+  }
+}

@@ -1,0 +1,16 @@
+Representative Frame — 6E6I_T100_d0_s3 (prod_v2.dcd)
+====================================================
+Frame index : 167
+Time        : 8.40 ns
+
+RMSD to ensemble mean (active-site): 1.7033 Å
+Mean RMSD across all frames         : 4.4313 Å
+Frame 0 RMSD to mean                : 5.8469 Å
+
+Active-site selection for RMSD:
+  backbone + Zn + His[36, 141, 188] heavy atoms
+
+Method: Kabsch backbone alignment + active-site RMSD to ensemble mean.
+Frame 0 RMSD != 0 because RMSD is vs. the time-averaged structure.
+
+Output PDB: /global/home/hpc4763/RFdiffusion2/namd_md/systems/6E6I_T100_d0_s3/rep_frame.pdb

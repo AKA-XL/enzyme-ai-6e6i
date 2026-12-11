@@ -1,0 +1,310 @@
+
+       _______________________________________________________
+
+__________//____________________________/////_________________/________
+_________/__/____________/_____________/______________/_______/________
+________/____/___________/_____________/______________________/________
+________/____/__/_____/_/////___/////__/__////_/_///__/__////_/________
+_______/______/_/_____/__/_____/_____/_/_____/_//___/_/_/____//________
+_______////////_/_____/__/_____/_____/_/_____/_/______/_/_____/________
+_______/______/_/____//__/___/_/_____/_/_____/_/______/_/____//________
+_______/______/__////_/___///___/////___/////__/______/__////_/________
+
+       _______________________________________________________
+
+                                ______
+                               /      \
+                              /        \
+                             /          \
+                             \    /\    /
+                              \  /  \  /
+                               \/ /\ \/
+                                 /  \
+                                /____\
+
+
+                ______________________________________ 
+               |                                      |
+               |            AutoGrid 4.2.7.x          |
+               |                                      |
+               |        Garrett M. Morris, TSRI       |
+               |            Ruth Huey, TSRI           |
+               |        David S. Goodsell, TSRI       |
+               |         Arthur J. Olson, TSRI        |
+               |                                      |
+               |        (C) 1989-2020, TSRI           |
+               |   The Scripps Research Institute     |
+               |______________________________________|
+
+                ______________________________________ 
+               |                                      |
+               | Calculation of van der Waals, H-Bond,|
+               |   Electrostatic Potential Energy, &  |
+               |   Desolvation Free Energy Grid Maps  |
+               |             for AutoDock             |
+               | For help, email autodock@scripps.edu |
+               |______________________________________|
+
+
+
+
+                           $Revision: 1.160 $
+Compilation parameters:  NUM_RECEPTOR_TYPES=20 NEINT=1024
+  AG_MAX_ATOMS=100000  AG_MAX_NBONDS=4 MAX_MAPS=128 NDIEL=8192 MAX_ATOM_TYPES=126
+        e_vdW_Hb table allows    15876 entries of size 1024
+Maximum number of maps that can be computed = 128 (defined by MAX_MAPS in "autocomm.h").
+  Non-bond cutoff for internal energy calculation (SOFTNBC): 8.00
+  Optimize internal energy scoring (USE_8A_NBCUTOFF):  yes
+  Faster search for nearby atoms (USE_BHTREE):  no
+  Run calculations in parallel if possible (_OPENMP):  yes
+  Maximum number of parallel threads (MAXTHREADS): 32
+This file was created at:			11:43 59" p.m., 07/15/2026
+                   using:			"unknown_host"
+
+
+GPF> npts 40 40 40
+
+Number of grid points in x-direction:	41
+Number of grid points in y-direction:	41
+Number of grid points in z-direction:	41
+
+GPF> parameter_file /global/home/hpc4763/RFdiffusion2/pipeline_outputs/AD4.1_bound_Zd.dat
+Using read_parameter_library() to try to open and read "/global/home/hpc4763/RFdiffusion2/pipeline_outputs/AD4.1_bound_Zd.dat".
+
+GPF> gridfld receptor_ad4zn.maps.fld
+
+Creating (AVS-readable) grid maps file : receptor_ad4zn.maps.fld
+
+Creating (AVS-readable) grid-coordinates extrema file : receptor_ad4zn.maps.xyz
+
+GPF> spacing 0.600
+Grid Spacing :			0.600 Angstrom
+
+GPF> receptor_types A C HD N NA OA S Zd Zn
+GPF> ligand_types C A OA HD Zd
+0 'C' ->'C' vdW/Hb/cov
+1 'A' ->'A' vdW/Hb/cov
+2 'OA' ->'OA' vdW/Hb/cov
+3 'HD' ->'HD' vdW/Hb/cov
+4 'Zd' ->'Zd' vdW/Hb/cov
+Allocated space for 7 gridmap objects
+24 CPU threads will be used for calculation
+
+Atom type names for ligand atom types 1-5 used for ligand-atom affinity grid maps:
+
+			Atom type number 1 corresponds to atom type name "C".
+			Atom type number 2 corresponds to atom type name "A".
+			Atom type number 3 corresponds to atom type name "OA".
+			Atom type number 4 corresponds to atom type name "HD".
+			Atom type number 5 corresponds to atom type name "Zd".
+
+
+GPF> receptor /global/home/hpc4763/RFdiffusion2/pipeline_outputs/vina_docking_ad4zn/6E6I_T100_d1_s1/receptor_ad4zn.pdbqt
+
+Receptor Input File :	/global/home/hpc4763/RFdiffusion2/pipeline_outputs/vina_docking_ad4zn/6E6I_T100_d1_s1/receptor_ad4zn.pdbqt
+
+Receptor Atom Type Assignments:
+
+
+Maximum partial atomic charge found = +2.000 e
+Minimum partial atomic charge found = -0.388 e
+
+Atom	Atom	Number of this Type
+Type	 ID 	 in Receptor
+____	____	___________________
+ 0	 A		    63
+ 1	 C		  1073
+ 2	 HD		   391
+ 3	 N		   293
+ 4	 NA		    36
+ 5	 OA		   347
+ 6	 S		     3
+ 7	 Zd		     2
+ 8	 Zn		     1
+
+Total number of atoms :		2209 atoms 
+Total charge :			2.13 e
+
+
+Receptor coordinates fit within the following volume:
+
+                   _______(19.5, 24.1, 31.8)
+                  /|     /|
+                 / |    / |
+                /______/  |
+                |  |___|__| Midpoint = (-1.1, -2.9, 3.6)
+                |  /   |  /
+                | /    | /
+                |/_____|/
+(-21.6, -29.8, -24.6)      
+
+Maximum coordinates :		(19.452, 24.120, 31.821)
+Minimum coordinates :		(-21.593, -29.837, -24.575)
+
+
+GPF> gridcenter 7.073 -3.782 4.479
+
+Grid maps will be centered on user-defined coordinates:
+
+		(7.073, -3.782, 4.479)
+
+Grid maps will cover the following volume:
+
+                   _______(19.1, 8.2, 16.5)
+                  /|     /|
+                 / |    / |
+                /______/  |
+                |  |___|__| Midpoint = (7.1, -3.8, 4.5)
+                |  /   |  /
+                | /    | /
+                |/_____|/
+(-4.9, -15.8, -7.5)      
+
+Grid map x-dimension :		24.0 Angstroms
+Grid map y-dimension :		24.0 Angstroms
+Grid map z-dimension :		24.0 Angstroms
+
+Maximum coordinates :		(19.073, 8.218, 16.479)
+Minimum coordinates :		(-4.927, -15.782, -7.521)
+
+GPF> smooth 0.5
+
+Potentials will be smoothed by: 0.500 Angstrom
+
+GPF> map receptor_ad4zn.C.map
+
+Output Grid Map 1:   receptor_ad4zn.C.map
+
+GPF> map receptor_ad4zn.A.map
+
+Output Grid Map 2:   receptor_ad4zn.A.map
+
+GPF> map receptor_ad4zn.OA.map
+
+Output Grid Map 3:   receptor_ad4zn.OA.map
+
+GPF> map receptor_ad4zn.HD.map
+
+Output Grid Map 4:   receptor_ad4zn.HD.map
+
+GPF> map receptor_ad4zn.Zd.map
+
+Output Grid Map 5:   receptor_ad4zn.Zd.map
+
+GPF> elecmap receptor_ad4zn.e.map
+
+Output Electrostatic Potential Energy Grid Map: receptor_ad4zn.e.map
+
+GPF> dsolvmap receptor_ad4zn.d.map
+
+Output Desolvation Free Energy Grid Map: receptor_ad4zn.d.map
+
+GPF> dielectric -0.1465
+
+Using *distance-dependent* dielectric function of Mehler and Solmajer, Prot.Eng.4, 903-910.
+
+
+>>> Closing the grid parameter file (GPF)... <<<
+
+________________________________________________________________________________
+
+
+
+No Floating Grid was requested.
+
+
+No Constriction Grid was requested.
+
+
+Calculating Pairwise Interaction Energies
+
+/global/home/hpc4763/bin/autogrid_install/bin/autogrid4: WARNING:  Nitrogen atom found with no bonded atoms, atom serial number 2208
+
+
+
+/global/home/hpc4763/bin/autogrid_install/bin/autogrid4: WARNING:  At atom 2208 N with 0 bonds:
+Attempt to divide by zero was just prevented.
+Are atoms 2208 and its bonded atoms co-planar?
+
+
+
+
+/global/home/hpc4763/bin/autogrid_install/bin/autogrid4: WARNING:  Nitrogen atom found with no bonded atoms, atom serial number 2209
+
+
+
+/global/home/hpc4763/bin/autogrid_install/bin/autogrid4: WARNING:  At atom 2209 N with 0 bonds:
+Attempt to divide by zero was just prevented.
+Are atoms 2209 and its bonded atoms co-planar?
+
+
+
+Beginning grid calculations.
+
+Calculating 7 grids over 68921 elements, around 2209 receptor atoms.
+
+                    Percent   Estimated Time  Time/this plane
+XY-plane  Z-coord   Done      Remaining       Real, User, System
+            /Ang              /sec            /sec
+________  ________  ________  ______________  __________________________
+
+    -20     -7.521     2.4%            4.00s  Real= 0.10,  CPU= 1.10,  System= 0.03
+    -19     -6.921     4.9%            3.90s  Real= 0.10,  CPU= 1.13,  System= 0.03
+    -18     -6.321     7.3%            4.18s  Real= 0.11,  CPU= 1.15,  System= 0.03
+    -17     -5.721     9.8%            4.07s  Real= 0.11,  CPU= 1.16,  System= 0.03
+    -16     -5.121    12.2%            3.96s  Real= 0.11,  CPU= 1.16,  System= 0.03
+    -15     -4.521    14.6%            3.85s  Real= 0.11,  CPU= 1.14,  System= 0.01
+    -14     -3.921    17.1%            3.74s  Real= 0.11,  CPU= 1.17,  System= 0.03
+    -13     -3.321    19.5%            3.63s  Real= 0.11,  CPU= 1.18,  System= 0.03
+    -12     -2.721    22.0%            3.52s  Real= 0.11,  CPU= 1.20,  System= 0.03
+    -11     -2.121    24.4%            3.41s  Real= 0.11,  CPU= 1.18,  System= 0.01
+    -10     -1.521    26.8%            3.30s  Real= 0.11,  CPU= 1.21,  System= 0.03
+     -9     -0.921    29.3%            3.19s  Real= 0.11,  CPU= 1.00,  System= 0.01
+     -8     -0.321    31.7%            2.80s  Real= 0.10,  CPU= 1.04,  System= 0.01
+     -7      0.279    34.1%            2.70s  Real= 0.10,  CPU= 1.05,  System= 0.01
+     -6      0.879    36.6%            2.60s  Real= 0.10,  CPU= 1.05,  System= 0.01
+     -5      1.479    39.0%            2.75s  Real= 0.11,  CPU= 1.04,  System= 0.01
+     -4      2.079    41.5%            2.64s  Real= 0.11,  CPU= 1.05,  System= 0.01
+     -3      2.679    43.9%            2.53s  Real= 0.11,  CPU= 1.03,  System= 0.01
+     -2      3.279    46.3%            2.42s  Real= 0.11,  CPU= 1.07,  System= 0.01
+     -1      3.879    48.8%            2.31s  Real= 0.11,  CPU= 1.07,  System= 0.01
+      0      4.479    51.2%            2.40s  Real= 0.12,  CPU= 1.19,  System= 0.02
+      1      5.079    53.7%            1.90s  Real= 0.10,  CPU= 0.95,  System= 0.02
+      2      5.679    56.1%            1.98s  Real= 0.11,  CPU= 1.01,  System= 0.02
+      3      6.279    58.5%            1.87s  Real= 0.11,  CPU= 1.02,  System= 0.02
+      4      6.879    61.0%            1.76s  Real= 0.11,  CPU= 1.03,  System= 0.02
+      5      7.479    63.4%            1.50s  Real= 0.10,  CPU= 1.02,  System= 0.02
+      6      8.079    65.9%            1.40s  Real= 0.10,  CPU= 1.02,  System= 0.02
+      7      8.679    68.3%            1.30s  Real= 0.10,  CPU= 1.00,  System= 0.02
+      8      9.279    70.7%            1.32s  Real= 0.11,  CPU= 1.07,  System= 0.01
+      9      9.879    73.2%            1.21s  Real= 0.11,  CPU= 1.09,  System= 0.02
+     10     10.479    75.6%            1.10s  Real= 0.11,  CPU= 1.08,  System= 0.01
+     11     11.079    78.0%            0.81s  Real= 0.09,  CPU= 0.93,  System= 0.01
+     12     11.679    80.5%            0.80s  Real= 0.10,  CPU= 0.98,  System= 0.01
+     13     12.279    82.9%            0.70s  Real= 0.10,  CPU= 0.96,  System= 0.01
+     14     12.879    85.4%            0.60s  Real= 0.10,  CPU= 0.98,  System= 0.01
+     15     13.479    87.8%            0.55s  Real= 0.11,  CPU= 0.99,  System= 0.01
+     16     14.079    90.2%            0.44s  Real= 0.11,  CPU= 0.99,  System= 0.01
+     17     14.679    92.7%            0.33s  Real= 0.11,  CPU= 1.02,  System= 0.01
+     18     15.279    95.1%            0.22s  Real= 0.11,  CPU= 0.94,  System= 0.01
+     19     15.879    97.6%            0.11s  Real= 0.11,  CPU= 0.93,  System= 0.01
+     20     16.479   100.0%            0.00s  Real= 0.11,  CPU= 0.88,  System= 0.01
+
+Grid	Atom	Minimum   	Maximum
+Map 	Type	Energy    	Energy 
+		(kcal/mol)	(kcal/mol)
+____	____	_____________	_____________
+ 1	 C	   -1.02	 2.02e+05
+ 2	 A	   -0.92	 2.02e+05
+ 3	 OA	   -1.16	 2.00e+05
+ 4	 HD	   -0.72	 1.06e+05
+ 5	 Zd	   -0.52	 1.00e+05
+ 6	 e	  -14.26	 1.86e+02	Electrostatic Potential
+ 7	 d	    0.00	 1.51e+00	Desolvation Potential
+
+
+ * Note:  Every pairwise-atomic interaction was clamped at 100000.00
+
+
+/global/home/hpc4763/bin/autogrid_install/bin/autogrid4: Successful Completion.
+Real= 0.55s,  CPU= 4.77s,  System= 0.09s

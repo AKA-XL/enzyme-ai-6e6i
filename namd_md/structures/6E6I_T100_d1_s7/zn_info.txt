@@ -1,0 +1,7 @@
+design: 6E6I_T100_d1_s7
+zn_xyz: 9.003 3.291 2.747
+n_coord_his: 3
+coordinating_his:
+  resnum=236 atom=NE2 dist=7.10A -> HSD protonation
+  resnum=28 atom=NE2 dist=9.25A -> HSD protonation
+  resnum=58 atom=NE2 dist=9.68A -> HSD protonation

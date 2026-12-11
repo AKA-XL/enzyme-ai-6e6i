@@ -1,0 +1,13 @@
+Plateau Representative Frame — 6E6I_T100_d0_s3 (prod_v2.dcd)
+========================================================
+Frame index : 608
+Time        : 30.45 ns
+
+RMSD to plateau mean (25.0–50 ns): 2.0971 A
+Plateau RMSD: mean=3.809 A  sigma=1.318 A
+
+Active-site selection for RMSD:
+  backbone + Zn + His[36, 141, 188] heavy atoms
+
+Method: Kabsch backbone alignment, mean computed from plateau frames only.
+Output PDB: /global/home/hpc4763/RFdiffusion2/namd_md/systems/6E6I_T100_d0_s3/rep_frame_plateau.pdb

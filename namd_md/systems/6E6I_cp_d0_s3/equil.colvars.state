@@ -1,0 +1,28 @@
+configuration {
+  step      1000000
+  dt 2.000000e+00
+  version 2024-06-04
+}
+
+colvar {
+  name Zn_HSD6_NE2
+  x       4.0417244074376
+}
+
+colvar {
+  name Zn_HSD43_NE2
+  x       4.1709141453918
+}
+
+colvar {
+  name Zn_HSD69_NE2
+  x       2.2424166854397
+}
+
+restraint {
+  configuration {
+    step 1000000
+    name harmonic1
+  }
+}
+

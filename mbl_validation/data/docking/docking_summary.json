@@ -1,0 +1,90 @@
+{
+  "NDM-1": {
+    "km_nitrocefin_uM": 4.0,
+    "confidence": "HIGH",
+    "vina_dg": -8.15,
+    "status": "ok",
+    "ad4zn_dg": -8.708,
+    "ad4_status": "ok"
+  },
+  "NDM-4": {
+    "km_nitrocefin_uM": 5.0,
+    "confidence": "MEDIUM",
+    "vina_dg": -8.626,
+    "status": "ok",
+    "ad4zn_dg": -10.58,
+    "ad4_status": "ok"
+  },
+  "VIM-2": {
+    "km_nitrocefin_uM": 105.0,
+    "confidence": "HIGH",
+    "vina_dg": -7.908,
+    "status": "ok",
+    "ad4zn_dg": -9.103,
+    "ad4_status": "ok"
+  },
+  "VIM-1": {
+    "km_nitrocefin_uM": 120.0,
+    "confidence": "MEDIUM",
+    "vina_dg": -10.5,
+    "status": "ok",
+    "ad4zn_dg": -11.32,
+    "ad4_status": "ok"
+  },
+  "IMP-1": {
+    "km_nitrocefin_uM": 130.0,
+    "confidence": "HIGH",
+    "vina_dg": -7.541,
+    "status": "ok",
+    "ad4zn_dg": -8.501,
+    "ad4_status": "ok"
+  },
+  "L1": {
+    "km_nitrocefin_uM": 22.0,
+    "confidence": "HIGH",
+    "vina_dg": -7.631,
+    "status": "ok",
+    "ad4zn_dg": -10.32,
+    "ad4_status": "ok"
+  },
+  "BcII": {
+    "km_nitrocefin_uM": 200.0,
+    "confidence": "HIGH",
+    "vina_dg": -6.982,
+    "status": "ok",
+    "ad4zn_dg": -8.237,
+    "ad4_status": "ok"
+  },
+  "SPM-1": {
+    "km_nitrocefin_uM": 13.0,
+    "confidence": "MEDIUM",
+    "vina_dg": -6.064,
+    "status": "ok",
+    "ad4zn_dg": -10.04,
+    "ad4_status": "ok"
+  },
+  "GIM-1": {
+    "km_nitrocefin_uM": 40.0,
+    "confidence": "MEDIUM",
+    "vina_dg": -7.274,
+    "status": "ok",
+    "ad4zn_dg": -12.82,
+    "ad4_status": "ok"
+  },
+  "CcrA": {
+    "km_nitrocefin_uM": 7.0,
+    "confidence": "MEDIUM",
+    "vina_dg": -7.603,
+    "status": "ok",
+    "ad4zn_dg": -8.384,
+    "ad4_status": "ok"
+  },
+  "VIM-4": {
+    "km_nitrocefin_uM": 120.0,
+    "confidence": "MEDIUM",
+    "vina_dg": -6.819,
+    "status": "ok",
+    "ad4zn_dg": -9.81,
+    "ad4_status": "ok"
+  }
+}

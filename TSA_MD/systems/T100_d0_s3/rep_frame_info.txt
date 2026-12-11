@@ -1,0 +1,14 @@
+Representative Frame — 6E6I systems
+==================================================
+Frame index : 759
+Time        : 38.00 ns
+
+RMSD to ensemble mean TSA structure: 0.1496 Å
+Mean RMSD across all frames        : 0.4940 Å
+Frame 0 RMSD to mean               : 2.2424 Å
+
+Method: Kabsch backbone alignment + Zn-centred TSA RMSD to time-average structure.
+Frame 0 is NOT the minimum because RMSD is relative to the ensemble average,
+not to frame 0 itself.
+
+Output PDB: /global/home/hpc4763/RFdiffusion2/TSA_MD/systems/T100_d0_s3/rep_frame.pdb

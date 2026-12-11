@@ -1,0 +1,48 @@
+AutoDock Vina v1.2.7
+#################################################################
+# If you used AutoDock Vina in your work, please cite:          #
+#                                                               #
+# J. Eberhardt, D. Santos-Martins, A. F. Tillack, and S. Forli  #
+# AutoDock Vina 1.2.0: New Docking Methods, Expanded Force      #
+# Field, and Python Bindings, J. Chem. Inf. Model. (2021)       #
+# DOI 10.1021/acs.jcim.1c00203                                  #
+#                                                               #
+# O. Trott, A. J. Olson,                                        #
+# AutoDock Vina: improving the speed and accuracy of docking    #
+# with a new scoring function, efficient optimization and       #
+# multithreading, J. Comp. Chem. (2010)                         #
+# DOI 10.1002/jcc.21334                                         #
+#                                                               #
+# Please see https://github.com/ccsb-scripps/AutoDock-Vina for  #
+# more information.                                             #
+#################################################################
+
+Scoring function : vina
+Rigid receptor: /global/home/hpc4763/RFdiffusion2/mbl_validation/data/docking/VIM-1/receptor_vina.pdbqt
+Ligand: /global/home/hpc4763/RFdiffusion2/mbl_validation/data/ligand/nitrocefin.pdbqt
+Grid center: X -6.233 Y -11.282 Z 53.524
+Grid size  : X 25 Y 25 Z 25
+Grid space : 0.375
+Exhaustiveness: 16
+CPU: 0
+Verbosity: 1
+
+Computing Vina grid ... done.
+Performing docking (random seed: 506693630) ... 
+0%   10   20   30   40   50   60   70   80   90   100%
+|----|----|----|----|----|----|----|----|----|----|
+***************************************************
+
+mode |   affinity | dist from best mode
+     | (kcal/mol) | rmsd l.b.| rmsd u.b.
+-----+------------+----------+----------
+   1        -10.5          0          0
+   2       -9.541      1.831      2.347
+   3       -9.364      1.287      2.081
+   4       -9.049       3.28      10.81
+   5       -9.042      2.845       10.6
+   6       -9.038      3.717      11.09
+   7       -8.741      2.548      4.186
+   8       -8.707      4.901      11.94
+   9       -8.222      4.011      7.133
+WARNING: At low exhaustiveness, it may be impossible to utilize all CPUs.

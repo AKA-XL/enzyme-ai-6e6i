@@ -1,0 +1,31 @@
+# bulk trajectory / checkpoint data (see README)
+*.dcd
+*.coor
+*.vel
+*.xsc
+*.xst
+*.restart.*
+*.BAK
+*.old
+*_BACKUP
+*.bak_geometry_bug
+
+# downloaded weights & containers
+*.pt
+*.sif
+chai_weights/
+LigandMPNN/model_params/
+
+# regenerable build products
+*.psf
+*.map
+*.apkl
+
+# scheduler noise
+*.err
+*.out
+
+# python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/

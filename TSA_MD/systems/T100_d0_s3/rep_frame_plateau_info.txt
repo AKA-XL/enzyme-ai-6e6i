@@ -1,0 +1,11 @@
+Plateau Representative Frame — TSA T100_d0_s3 (prod.dcd)
+======================================================
+Frame index : 628
+Time        : 31.45 ns
+
+RMSD to plateau mean (25.0–50 ns): 0.6339 A
+Plateau RMSD: mean=0.970 A  sigma=0.228 A
+
+Active-site selection: backbone + TSA heavy atoms (Zn-centred) + Zn
+Method: Kabsch backbone alignment, mean from plateau frames only.
+Output PDB: /global/home/hpc4763/RFdiffusion2/TSA_MD/systems/T100_d0_s3/rep_frame_plateau.pdb

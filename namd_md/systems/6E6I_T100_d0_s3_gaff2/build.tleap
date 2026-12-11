@@ -1,0 +1,55 @@
+# build.tleap
+# Build GAFF2 TSA-MD system for T100_d0_s3 using ff14SB + GAFF2 + TIP3P.
+#
+# Run from the system directory:
+#   module load ambertools/25.0
+#   tleap -f build.tleap
+#
+# Prerequisites (must exist in this directory):
+#   chain_A_amber.pdb    : protein, HIS->HID
+#   chain_C_zn.pdb       : Zn2+ ion
+#   ../../../toppar/tsa_gaff2/tsa_gaff2.mol2
+#   ../../../toppar/tsa_gaff2/tsa_gaff2.frcmod
+
+# ── Force fields ──────────────────────────────────────────────────────────────
+source leaprc.protein.ff14SB
+source leaprc.gaff2
+source leaprc.water.tip3p
+
+# Zn2+: atomic_ions.lib and frcmod.ions234lm_126_tip3p are already loaded
+# by leaprc.water.tip3p above. The ZN residue is available from atomic_ions.lib.
+
+# ── TSA GAFF2 parameters ──────────────────────────────────────────────────────
+# tsa_gaff2_site.mol2 has GAFF2 types + AM1-BCC charges AND binding-site coords.
+loadamberparams ../../toppar/tsa_gaff2/tsa_gaff2.frcmod
+TSA = loadmol2   ../../toppar/tsa_gaff2/tsa_gaff2_site.mol2
+
+# ── Load components ───────────────────────────────────────────────────────────
+prot = loadpdb chain_A_amber.pdb
+zn   = loadpdb chain_C_zn.pdb
+
+# ── Combine into one unit ─────────────────────────────────────────────────────
+system = combine { prot TSA zn }
+
+# Report charge before ionization
+charge system
+
+# ── Solvate (TIP3P, 12 Å buffer) ─────────────────────────────────────────────
+solvatebox system TIP3PBOX 12.0
+
+# ── Neutralize then add ~0.15 M NaCl ─────────────────────────────────────────
+# First neutralize (addIons adds minimum ions to reach neutral)
+addIons system Na+ 0
+addIons system Cl- 0
+
+# Then add explicit salt for ~0.15 M ionic strength
+# 28 additional ion pairs for a ~58x80x68 Å box (~315,000 Å³, ~85% water)
+addIonsRand system Na+ 14 Cl- 14
+
+# ── Save ──────────────────────────────────────────────────────────────────────
+saveamberparm system system.prmtop system.inpcrd
+savepdb       system system.pdb
+
+check system
+
+quit

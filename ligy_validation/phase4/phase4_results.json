@@ -1,0 +1,30 @@
+[
+  {
+    "variant": "LigY_WT",
+    "ca_rmsd_A": 5.88,
+    "lig_rmsd_A": 7.72,
+    "vina_kcal_mol": -7.8,
+    "status": "ok"
+  },
+  {
+    "variant": "LigY_S222A",
+    "ca_rmsd_A": 5.42,
+    "lig_rmsd_A": 7.08,
+    "vina_kcal_mol": -6.9,
+    "status": "ok"
+  },
+  {
+    "variant": "LigY_H223Q",
+    "ca_rmsd_A": 5.8,
+    "lig_rmsd_A": 6.65,
+    "vina_kcal_mol": -7.0,
+    "status": "ok"
+  },
+  {
+    "variant": "LigY_R234K",
+    "ca_rmsd_A": 7.69,
+    "lig_rmsd_A": 7.12,
+    "vina_kcal_mol": -7.2,
+    "status": "ok"
+  }
+]

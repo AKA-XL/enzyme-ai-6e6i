@@ -1,0 +1,24 @@
+{
+    "6E6I_crossprotomer_rfd3": {
+        "input": "/mnt/d/RFdiffusion2/pipeline_outputs/6E6I_chainC_crossprotomer.pdb",
+        "ligand": "HVS,ZN",
+        "allow_ligand_on_existing_chain": true,
+        "unindex": "C6,C8,C72,C179,C190,C223,C282,C285,C286,D29,B234",
+        "length": "150-250",
+        "select_fixed_atoms": {
+            "C6":   "NE2,CD2,CE1",
+            "C8":   "NE2,CD2,CE1",
+            "C72":  "NH1,CZ,NE,NH2",
+            "C179": "NE2,CD2,CE1",
+            "C190": "OH,CZ,CE1,CE2",
+            "C223": "NE2,CD2,CE1",
+            "C282": "OE1,CD,OE2",
+            "C285": "N,CA,C",
+            "C286": "CB,CA",
+            "D29":  "NE2,CD2,CE1",
+            "B234": "NH1,CZ,NE,NH2",
+            "HVS":  "O08,C06,O07,O05,C04,C03",
+            "ZN":   "ZN"
+        }
+    }
+}

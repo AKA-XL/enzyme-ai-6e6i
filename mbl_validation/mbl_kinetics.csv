@@ -1,0 +1,12 @@
+variant,class,organism,pdb_id,pdb_confidence,km_nitrocefin_uM,km_confidence,kcat_nitrocefin_s,kcat_confidence,reference,notes
+NDM-1,B1,Klebsiella pneumoniae,3SPU,HIGH,4.0,HIGH,10.4,HIGH,Zhang & Hao 2011 J Med Chem 54:3225,binuclear Zn; widely confirmed across labs
+NDM-4,B1,Escherichia coli,4TYF,HIGH,5.0,MEDIUM,8.0,LOW,Tada 2014 Antimicrob Agents Chemother 58:5627,PDB confirmed RCSB; KM single paper; kcat estimated similar to NDM-1 — verify SKiD
+VIM-2,B1,Pseudomonas aeruginosa,1KO3,HIGH,105.0,HIGH,30.0,HIGH,Poirel 2000 Antimicrob Agents Chemother 44:891,original VIM-2 characterisation; kcat range 27-34 across labs
+VIM-1,B1,Pseudomonas aeruginosa,5N5G,HIGH,120.0,MEDIUM,24.0,LOW,Lauretti 1999 FEMS Microbiol Lett 182:141,PDB confirmed VIM-1 di-zinc per RCSB; KM single paper; kcat estimated — verify SKiD
+IMP-1,B1,Serratia marcescens,1DDK,HIGH,130.0,HIGH,26.0,MEDIUM,Watanabe 1991 Antimicrob Agents Chemother 35:147,original IMP-1 characterisation; kcat 20-30 range across labs
+L1,B3,Stenotrophomonas maltophilia,1SML,HIGH,22.0,HIGH,31.5,HIGH,Crowder 1998 Biochemistry 37:14526,tetrameric B3; ASU is monomer; kcat 31.5 directly from Crowder 1998
+BcII,B1,Bacillus cereus,1BMC,HIGH,200.0,MEDIUM,20.0,MEDIUM,Carfi 1995 EMBO J 14:4914,1BMC is mononuclear form; KM range 150-400 uM across studies; kcat 20-85 range — using mononuclear estimates
+SPM-1,B1,Pseudomonas aeruginosa,2FHX,HIGH,13.0,MEDIUM,20.0,LOW,Toleman 2002 Antimicrob Agents Chemother 46:1985,KM single paper; kcat estimated — verify KM and kcat against SKiD
+GIM-1,B1,Pseudomonas aeruginosa,2YNT,HIGH,40.0,MEDIUM,10.0,LOW,Castanheira 2004 Antimicrob Agents Chemother 48:4654,KM single paper; kcat estimated — verify KM and kcat against SKiD
+CcrA,B1,Bacteroides fragilis,1ZNB,HIGH,7.0,MEDIUM,3.0,MEDIUM,Bush 1993 Antimicrob Agents Chemother 37:938,KM range 5-10 uM across studies; slow turnover kcat ~3 s-1 from Bush 1993 — verify SKiD
+VIM-4,B1,Pseudomonas aeruginosa,2WHG,HIGH,120.0,MEDIUM,28.0,LOW,Pournaras 2002 J Antimicrob Chemother 50:441,PDB confirmed RCSB as VIM-4; KM single paper; kcat estimated similar to VIM-2 — verify SKiD

@@ -1,0 +1,4 @@
+# Zn-His NE2 harmonic restraints: k=20 kcal/mol/A^2, r0=2.1 A
+bond 3579 527 20 2.1
+bond 3579 2114 20 2.1
+bond 3579 2815 20 2.1

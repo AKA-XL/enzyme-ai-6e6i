@@ -1,0 +1,16 @@
+rep,acceptor,acceptor_label,n_frames,n_hbond,occupancy
+rep1,O2,O05 (α-keto),500,150,30.0
+rep1,O,O07 (COO⁻),500,34,6.800000000000001
+rep1,O1,O08 (COO⁻),500,500,100.0
+rep1,O3,O11 (gem-diol),500,203,40.6
+rep1,O4,O12 (gem-diol),500,478,95.6
+rep2,O2,O05 (α-keto),500,7,1.4000000000000001
+rep2,O,O07 (COO⁻),500,428,85.6
+rep2,O1,O08 (COO⁻),500,498,99.6
+rep2,O3,O11 (gem-diol),500,475,95.0
+rep2,O4,O12 (gem-diol),500,460,92.0
+rep3,O2,O05 (α-keto),500,23,4.6
+rep3,O,O07 (COO⁻),500,102,20.4
+rep3,O1,O08 (COO⁻),500,440,88.0
+rep3,O3,O11 (gem-diol),500,469,93.8
+rep3,O4,O12 (gem-diol),500,421,84.2

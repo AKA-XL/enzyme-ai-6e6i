@@ -1,0 +1,42 @@
+# --- Basic setup ---
+bg_color white
+hide everything
+
+# --- Protein: cartoon + active-site sticks ---
+show cartoon, 5VN5_chainC_clean
+color grey80, 5VN5_chainC_clean
+show sticks, 5VN5_chainC_clean and resi 6+8+72+179+190+222+223+234+282
+util.cbaw 5VN5_chainC_clean and resi 6+8+72+179+190+222+223+234+282
+
+# --- Color key residues individually ---
+color slate,    5VN5_chainC_clean and resi 6+8+179      # Zn-coordinating His
+color firebrick,5VN5_chainC_clean and resi 282           # Glu282
+color forest,   5VN5_chainC_clean and resi 72            # Arg72
+color purple,   5VN5_chainC_clean and resi 190           # Tyr190
+color orange,   5VN5_chainC_clean and resi 222           # Ser222
+color cyan,     5VN5_chainC_clean and resi 223           # His223
+color limegreen,5VN5_chainC_clean and resi 234           # Arg234
+
+# --- Zn2+ as a sphere ---
+show spheres, 5VN5_chainC_clean and resn ZN
+color slate, 5VN5_chainC_clean and resn ZN
+set sphere_scale, 0.5, 5VN5_chainC_clean and resn ZN
+
+# --- Ligand ---
+show sticks, pose_best
+color yellow, pose_best and elem C
+color red,    pose_best and elem O
+color blue,   pose_best and elem N
+set stick_radius, 0.15, pose_best
+
+# --- H-bond distances ---
+distance hbond1, (5VN5_chainC_clean and resi 72 and name NH1), (pose_best and elem O)
+distance hbond2, (5VN5_chainC_clean and resi 282 and name OE1), (pose_best and elem O)
+
+# --- Residue labels ---
+label 5VN5_chainC_clean and resi 6+8+72+179+190+222+223+234+282 and name CA, "%s%s" % (resn,resi)
+set label_size, 14
+set label_color, black
+
+# --- Zoom to active site ---
+zoom (5VN5_chainC_clean and resi 6+8+72+179+190+222+223+234+282) or pose_best
